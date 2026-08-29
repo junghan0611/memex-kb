@@ -41,6 +41,35 @@ Present the plan and current facts before execution. Do not turn “translate th
 Sonnet assignment, and do not infer that existing `output_chunk*.md` files are translated without
 checking their language/content. The PM remains the routing point throughout the book.
 
+## Book charter — canonical before throughput
+
+**Before advancing past a provisional calibration, the PM and GLG set the book's core direction
+explicitly.** A readable EPUB is not enough when its title, vocabulary, metadata, or final home was
+never decided; later workers then make locally plausible choices that bend the whole book.
+
+Create a private, book-local `CANONICAL.md` in the intended delivery directory before a sequential
+run begins. It is the reproducible book charter, not another translation body or a replacement
+for upstream state. It must name:
+
+- the canonical source EPUB/PDF beside the final delivery, with SHA-256; any Downloads copy used
+  for conversion must be verified byte-identical or rejected;
+- the eventual canonical delivery filename and EPUB metadata (title, author, language), and the
+  ignored upstream temp directory that owns chunks/output/meta/run-state while translating;
+- any reference translation as **comparison-only**, never an input to blend into the result;
+- the confirmed Korean title and the first-display/source-anchor convention;
+- scope decisions (front matter, notes, bibliography, index) and the actual listening target;
+- the small set of **core terms/translation stances GLG has approved** before scale.
+
+`glossary.json` v2 remains the execution SSOT for individual source→target mappings. `CANONICAL.md`
+records only the compact, human-reviewed core decisions and points to that glossary; do not make a
+second competing term table. After GLG approves a core term, encode it in v2 glossary, run
+`glossary.py count-frequencies`, and let the selective retranslation plan expose affected chunks.
+
+A new book may use one calibration chunk to reveal decisions that were not visible initially, but
+**do not push sequential throughput** until the charter's open core questions are reviewed with
+GLG. Record the exact provisional output that exposed each question; it is evidence, not a mandate
+to adopt the worker's wording.
+
 ## Goal and stop rule
 
 The immediate goal is a Korean EPUB that GLG can put on his phone and understand by listening.
@@ -68,6 +97,18 @@ Do not let the long direction prevent today's readable EPUB.
 
 Use upstream's `glossary.json` v2 and meta workflow as the translation-time interface. Do not
 invent a second glossary system before the book is complete.
+
+### GLG source-anchor display
+
+GLG reads Korean technical and philosophical terms more confidently when their source form is
+visible once. Within **each assigned translation turn/chunk**, render a glossary-backed term at its
+first meaningful occurrence as `한국어(source form)`; render later occurrences in that same chunk as
+Korean only. Preserve the source spelling/case/abbreviation inside the parentheses. Apply this to
+meaning-bearing terms, not routine prose; person-name romanization remains a separate judgment.
+
+The glossary's `target` remains Korean only. The parenthetical is an output-display policy carried
+in every worker prompt, not a second target or an alias. This keeps the EPUB readable while the
+source chunks alongside it remain the full return path.
 
 ### Preserve source surface form
 

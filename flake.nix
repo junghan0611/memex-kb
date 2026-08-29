@@ -27,6 +27,7 @@
           # 문서 처리
           markdown
           beautifulsoup4
+          pypandoc  # upstream translate-book EPUB → Markdown conversion
           pyyaml
           python-slugify
           python-dotenv

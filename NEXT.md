@@ -10,25 +10,31 @@ per-book `mineru/README.md` 로 옮긴다. 이 파일은 "지금 다음 한 걸�
 # RAIL — 현재 좌표
 
 - [x] **1. booktrans upstream-first 경계 확정** — 자체 프레임워크 폐기, PM 스킬을 main에 고정
-- [x] **2. 번역 단위 1차 calibration** — fresh Sonnet이 `chunk0010` 번역, PM 기계·의미 검수 PASS
-- [ ] **3. calibration barrier 닫기** ← **CURRENT: McCulloch 역어 결정 → record/meta merge → 다음 1-chunk 실측**
-- [ ] **4. Chapter 1 EPUB/TTS 실청취** — 실측 뒤에만 작업 단위 확대·병렬 여부 결정
+- [x] **2. *The Tao of Physics* 전처리·Sonnet 1-chunk calibration** — 114 chunks, `chunk0004` 구조·의미·meta barrier PASS
+- [ ] **3. book charter·core glossary 고정 → OMP subagent 순차 번역** ← **CURRENT: GLG와 core terms/translation stance를 확정**
+- [ ] **4. Chapter 1 EPUB/TTS 실청취** — 대표 chapter를 실제 듣고 작업 단위·병렬 여부를 GLG가 판정
 
-현재 좌표: 운영 계약 완료 → `chunk0010` 품질 PASS/context 11% → glossary barrier 미완료 → 오늘 중단.
+현재 좌표: Tao calibration 2/114 (`chunk0004`, `chunk0001`) 완료 → GLG core glossary gate → 그 뒤 OMP 순차 재개. 실청취 전까지 병렬 금지.
 
-# NOW — booktrans calibration detour (issue #6)
+# NOW — booktrans: *The Tao of Physics*
 
-- **Stem**: scanbook 엔진 판정(이슈 #5)은 아래 복귀 좌표에 보존. GLG가 booktrans 실물을 먼저 듣기 위해 잠시 detour.
-- **Current**: 실제 번역은 `chunk0008`–`0010` 3개. `chunk0010`은 39줄/18문단, 이미지 5·blockquote 6,
-  팽창률 1.22x, 누락·환각·의미역전 없음. worker `20260813T173601-b78e8e` context 11%에서 종료.
-- **Next**: (1) `McCulloch`을 기존 GLG 어휘 `맥컬록`으로 맞출지 결정 → (2) 필요 시 같은 output/meta만 교정
-  → (3) PM이 `record → prepare-merge → apply-merge` → (4) fresh Sonnet에 `chunk0011` 하나를 맡겨 context 증가량 재측정.
-- **Scale rule**: calibration 중 한 worker/한 chunk부터 시작하고 검수·barrier 뒤 context <300k이며 다음 완료가
-  400k 미만일 때만 같은 worker에 다음 chunk. 병렬은 대표 실측이 쌓인 뒤 GLG가 명시적으로 phase 전환할 때만.
-- **Blocker**: 없음. GLG가 퇴근을 위해 오늘 작업을 닫음.
-- **Read**: `.claude/skills/booktrans/SKILL.md` → 이슈 #6 → upstream `SKILL.md`. 산출물은 upstream ignored temp.
-- **Do not touch**: 영어 passthrough 204개를 완료로 record 금지(`--retranslate-untracked`). upstream 수정/fork,
-  `git clean`, 병렬 선개시, 번역 본문 PUBLIC commit 금지.
+- **Stem**: GLG가 직접 듣고 읽을 수 있는 한국어 EPUB. scanbook 엔진 판정은 아래 RETURN 좌표에 보존.
+- **Artifact**: `/home/junghan/repos/3rd/translate-book/tests/.artifacts/The_Tao_of_Physics_Fritjof_Capra_temp/`
+  (114 chunks; `chunk0004`·`chunk0001` 완료·tracked·meta consumed). 원본·final delivery·Luna 비교선·표제/병기 정책은
+  `/home/junghan/sync/family/books/capra/CANONICAL.md`가 정본이다.
+- **Next**: 다음 worker보다 먼저 GLG와 `CANONICAL.md`의 core glossary gate를 닫는다. 확정 항목을 `glossary.json` v2에 반영하고
+  `count-frequencies`를 실행한다. `chunk0001`의 표제는 `물리학의 도(The Tao of Physics)` 첫 표기·이후 한국어만으로 고친 뒤 record를 갱신한다.
+  그 뒤 context usage 미관측 Terra는 재사용하지 않고 OMP fresh worker에게 `chunk0002` 하나만 배정한다.
+  Entwurf로 이 책의 번역자를 다시 열지 말 것 — 종료/정리 스위치가 없는 rail이다.
+- **Display policy**: 한 번의 assigned chunk 안에서 의미 있는 기술·철학 용어는 첫 등장만 `한국어(source form)`, 이후는 한국어만.
+  glossary target은 한국어만; parenthetical은 worker prompt의 표시 정책이다. 사람 이름·일상 산문은 무차별 병기 금지.
+- **Luna baseline**: `/home/junghan/sync/family/books/capra/물리학의도_ko_gpt56_luna.epub`.
+  문체·용어 비교 기준일 뿐 산출물을 섞지 않는다. Luna metadata는 Author Unknown/language eng이라 최종 own EPUB의 기준이 아니다.
+- **Barrier**: worker output → PM 구조·의미·용어·display 검수 → `run_state record` → `prepare-merge` → 근거 기반 결정 → `apply-merge`.
+  merge/검수 전 다음 worker 금지. 매 실측 뒤 GLG와 다음 배정을 결정하며, context usage가 300k 미만으로 관측되지 않으면 fresh worker만 연다.
+- **Verify**: source/output nonempty, 문단·Markdown/image path/footnote·순서 보존, output/meta schema, `run_state status`, `merge_meta status`.
+- **Read**: `/home/junghan/sync/family/books/capra/CANONICAL.md`의 `Core glossary gate` → `PHILOSOPHY.md` 두 번째 기둥 → `.claude/skills/booktrans/SKILL.md` → `~/repos/3rd/translate-book/SKILL.md`.
+- **Do not touch**: upstream 수정/fork·`git clean -xdf`·병렬 선개시·번역 본문 PUBLIC commit. 기존 `output_chunk*.md`가 있어도 record 없이 완료로 보지 말 것.
 
 ## RETURN — scanbook 엔진 판정
 
@@ -46,15 +52,6 @@ per-book `mineru/README.md` 로 옮긴다. 이 파일은 "지금 다음 한 걸�
 - **Do not touch**: 도식 실린 문서를 `chart_recognition` 켠 채로 재지 말 것(환각). API 키 출력 금지.
   저작권 원문·raw 대량 산출물은 private `scanpdf/` 밖으로 내보내지 말 것. Opus vision 전사 복귀 금지.
   푸시는 **GLG 가 그 세션에서 명시 요청할 때만**.
-
----
-
-## 작업축 — booktrans (외부 도구 1차 채택) → **이슈 #6**
-
-RAIL·실측·간극·회수 트리거·금지선 전부 **이슈 #6 이 SSOT**. 관점은 `PHILOSOPHY.md` 두 번째 기둥.
-- **Current**: RAIL 3 = fresh Sonnet 으로 `chunk0009` 1개 파일럿 → Opus `chunk0008` 과 문체·용어 연속성 검수 → PASS 면 2 → 4 chunks.
-- **Blocker**: 없음. memex-kb 코드 0줄이 정상이다(upstream `deusyu/translate-book` pin `5d07e73` 직접 사용).
-- **Do not touch**: upstream 수정·`git clean -xdf` 금지(유일 산출물이 그 `tests/.artifacts/` 안). 번역 본문을 이 PUBLIC 리포에 커밋 금지.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: booktrans
-description: "PM/coordinator skill for translating a foreign-language book into Korean for GLG's personal reading and audiobook listening. Discuss the book and division of work with GLG, calibrate with one Sonnet on one chunk, review quality and context cost, close the upstream glossary/meta barrier, then decide the next bounded assignment; scale only after evidence and GLG approval. Uses ~/repos/3rd/translate-book unchanged; preserves voice and source surface forms; finishes the EPUB before ontology or platform work. Triggers: booktrans, 책 번역, 영어책 번역, 번역 EPUB, 오디오북 번역, translate-book, Why Machines Learn."
+description: "PM/coordinator skill for translating a foreign-language book into Korean for GLG's personal reading and audiobook listening. Discuss the book and division of work with GLG, calibrate with one controllable worker on one chunk, review quality and context cost, close the upstream glossary/meta barrier, then decide the next bounded assignment; scale only after evidence and GLG approval. Uses ~/repos/3rd/translate-book unchanged; preserves voice and source surface forms; finishes the EPUB before ontology or platform work. Triggers: booktrans, 책 번역, 영어책 번역, 번역 EPUB, 오디오북 번역, translate-book, Why Machines Learn."
 user_invocable: true
 ---
 
@@ -14,7 +14,7 @@ This is a **PM/coordinator skill**, not a translation engine and not a bulk-agen
 agent reading it may be Opus, GPT, or another capable model. That agent owns the conversation with
 GLG, the work plan, sequential dispatch, review, glossary/meta barriers, and final EPUB acceptance.
 It delegates conversion, chunking, glossary/meta feedback, resume state, and EPUB build to upstream,
-and delegates bounded translation assignments to Sonnet workers under a measured PM loop.
+and delegates bounded translation assignments to controllable workers under a measured PM loop.
 
 ## Read order
 
@@ -35,10 +35,10 @@ Before opening a translator, talk with GLG and establish:
 - what already exists and what is real translation versus passthrough output;
 - how upstream chunks map to chapters and today's practical stopping point;
 - the quality policy, terminology exceptions, and listening target;
-- which exact chunk goes to the **first** fresh Sonnet.
+- which exact chunk goes to the **first** fresh translation worker and on which controllable rail.
 
 Present the plan and current facts before execution. Do not turn “translate this book” into one giant
-Sonnet assignment, and do not infer that existing `output_chunk*.md` files are translated without
+translator assignment, and do not infer that existing `output_chunk*.md` files are translated without
 checking their language/content. The PM remains the routing point throughout the book.
 
 ## Book charter — canonical before throughput
@@ -152,10 +152,10 @@ Do not assume the right allocation before observing this book. Start in **calibr
 
 ```text
 inspect plan and choose exactly one representative chunk
-→ open one fresh visible Sonnet
+→ open one fresh, controllable translation worker on the GLG-approved model rail
 → give that chunk, the current term table, neighbor context, and this book's policy
-→ Sonnet writes one output_chunkNNNN.md and one honest .meta.json
-→ Sonnet immediately reports completion and its current context usage
+→ worker writes one output_chunkNNNN.md and one honest .meta.json
+→ worker reports completion and its current context usage, then stops
 → PM compares source/output: structure, meaning, terminology, voice, and boundary continuity
 → if PASS, record the output against the glossary actually used
 → prepare-merge → resolve evidence-backed findings → apply-merge
@@ -167,11 +167,19 @@ During calibration there is **one active translation worker** and no parallel di
 the next chunk while the current output is unreviewed, unrecorded, or has unmerged meta. A failed
 chunk is corrected or reassigned before advancing.
 
-One calibration assignment is one chunk, but that does not mean every Sonnet must be discarded
-after one chunk forever. After the barrier closes, the PM may give the **same** Sonnet one more
+### Worker lifecycle and model rail
+
+Use the active harness's **controllable subagent** surface when the translation worker must be
+stopped, inspected, or retired after a bounded assignment. The model is GLG's choice and rail
+availability may override a preferred model; a fresh Terra calibration can be valid evidence when
+Sonnet quota is unavailable. Do not use Entwurf for this worker role when its lifecycle has no
+close/cleanup switch.
+
+One calibration assignment is one chunk, but that does not mean every worker must be discarded
+after one chunk forever. After the barrier closes, the PM may give the **same** worker one more
 chunk when its observed context is below 300k tokens and the next assignment is expected to remain
-below 400k (40% of a 1M context). If either condition is uncertain, open a fresh Sonnet. Never make
-a worker carry the whole book or continue merely to avoid opening a replacement.
+below 400k (40% of a 1M context). If numeric context use is unavailable, open a fresh worker. Never
+make a worker carry the whole book or continue merely to avoid opening a replacement.
 
 After enough representative chunks establish real quality, context cost, and review load, GLG and
 the PM may explicitly leave calibration mode and choose larger bounded assignments or a controlled
@@ -202,6 +210,23 @@ explicit phase change—a measured wave.
 Use upstream state deliberately: when passthrough `output_chunk*.md` files exist without records,
 plan with `--retranslate-untracked` so byte-identical English placeholders are not accepted as
 completed translations. Keep meta honest: empty arrays are better than invented entities.
+
+### Quality calibration verdict — route evidence, not throughput
+
+When GLG wants to judge a translation route before spending it on a more important book, stop after
+**2–3 varied chunks** rather than translating by inertia: one front-matter/title sample, one dense
+argumentative prose sample, and one sample carrying domain terms, quotation, footnote, equation, or
+image when the book has them. Inspect both source and output, not only the worker's report.
+
+If GLG supplies an existing machine translation, compare the **same source passage** for omitted or
+reordered meaning, terminology, discourse continuity, and reading rhythm. It is a benchmark only:
+never blend its prose into the canonical output. Mechanical PASS requires line/paragraph order and
+Markdown assets to survive; reading PASS requires no hallucination, omission, reversed meaning, or
+term drift. Record minor calques separately from blocking defects.
+
+A clean small sample proves that the worker/PM/upstream loop is viable; it never certifies a whole
+book. If the purpose was route evaluation, preserve the artifacts and explicitly pause. Do not turn
+a successful calibration into automatic throughput.
 
 ## Acceptance — enough to take home
 

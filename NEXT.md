@@ -11,20 +11,19 @@ per-book `mineru/README.md` 로 옮긴다. 이 파일은 "지금 다음 한 걸�
 
 - [x] **1. booktrans upstream-first 경계 확정** — 자체 프레임워크 폐기, PM 스킬을 main에 고정
 - [x] **2. *The Tao of Physics* 전처리·Sonnet 1-chunk calibration** — 114 chunks, `chunk0004` 구조·의미·meta barrier PASS
-- [ ] **3. book charter·core glossary 고정 → OMP subagent 순차 번역** ← **CURRENT: GLG와 core terms/translation stance를 확정**
-- [ ] **4. Chapter 1 EPUB/TTS 실청취** — 대표 chapter를 실제 듣고 작업 단위·병렬 여부를 GLG가 판정
+- [x] **3. book charter·core glossary·OMP quality calibration** — Terra `chunk0001`·`0002`, Sonnet `0004`을 검수해 품질·양식·merge loop를 확인
+- [ ] **4. 이 책 재개 또는 Chapter 1 EPUB/TTS 실청취** ← **CURRENT: PAUSED — GLG가 OMP 번역 품질 판단까지만 하고 throughput을 멈춤**
 
-현재 좌표: Tao calibration 2/114 (`chunk0004`, `chunk0001`) 완료 → GLG core glossary gate → 그 뒤 OMP 순차 재개. 실청취 전까지 병렬 금지.
+현재 좌표: Tao calibration 3/114 완료 → own pipeline이 Luna 비교선보다 나은지 판정 → 더 중요한 책을 위해 의도적으로 중단.
 
 # NOW — booktrans: *The Tao of Physics*
 
 - **Stem**: GLG가 직접 듣고 읽을 수 있는 한국어 EPUB. scanbook 엔진 판정은 아래 RETURN 좌표에 보존.
 - **Artifact**: `/home/junghan/repos/3rd/translate-book/tests/.artifacts/The_Tao_of_Physics_Fritjof_Capra_temp/`
-  (114 chunks; `chunk0004`·`chunk0001` 완료·tracked·meta consumed). 원본·final delivery·Luna 비교선·표제/병기 정책은
+  (114 chunks; `chunk0004`·`chunk0001`·`chunk0002` 완료·tracked·meta consumed). 원본·final delivery·Luna 비교선·표제/병기 정책은
   `/home/junghan/sync/family/books/capra/CANONICAL.md`가 정본이다.
-- **Next**: 다음 worker보다 먼저 GLG와 `CANONICAL.md`의 core glossary gate를 닫는다. 확정 항목을 `glossary.json` v2에 반영하고
-  `count-frequencies`를 실행한다. `chunk0001`의 표제는 `물리학의 도(The Tao of Physics)` 첫 표기·이후 한국어만으로 고친 뒤 record를 갱신한다.
-  그 뒤 context usage 미관측 Terra는 재사용하지 않고 OMP fresh worker에게 `chunk0002` 하나만 배정한다.
+- **Current**: quality calibration은 여기서 닫는다. `chunk0001`·`0002`·`0004`의 source/output/meta/run-state는 다음 책의 OMP 검수 기준으로 보존한다.
+- **Resume only if GLG decides**: fresh OMP worker 하나로 `chunk0003`을 열거나, 1장을 끝내 EPUB/TTS 실청취한다. throughput을 관성으로 재개하지 않는다.
   Entwurf로 이 책의 번역자를 다시 열지 말 것 — 종료/정리 스위치가 없는 rail이다.
 - **Display policy**: 한 번의 assigned chunk 안에서 의미 있는 기술·철학 용어는 첫 등장만 `한국어(source form)`, 이후는 한국어만.
   glossary target은 한국어만; parenthetical은 worker prompt의 표시 정책이다. 사람 이름·일상 산문은 무차별 병기 금지.
@@ -33,7 +32,7 @@ per-book `mineru/README.md` 로 옮긴다. 이 파일은 "지금 다음 한 걸�
 - **Barrier**: worker output → PM 구조·의미·용어·display 검수 → `run_state record` → `prepare-merge` → 근거 기반 결정 → `apply-merge`.
   merge/검수 전 다음 worker 금지. 매 실측 뒤 GLG와 다음 배정을 결정하며, context usage가 300k 미만으로 관측되지 않으면 fresh worker만 연다.
 - **Verify**: source/output nonempty, 문단·Markdown/image path/footnote·순서 보존, output/meta schema, `run_state status`, `merge_meta status`.
-- **Read**: `/home/junghan/sync/family/books/capra/CANONICAL.md`의 `Core glossary gate` → `PHILOSOPHY.md` 두 번째 기둥 → `.claude/skills/booktrans/SKILL.md` → `~/repos/3rd/translate-book/SKILL.md`.
+- **Read on resume**: `/home/junghan/sync/family/books/capra/CANONICAL.md` → `PHILOSOPHY.md` 두 번째 기둥 → `.claude/skills/booktrans/SKILL.md` → `~/repos/3rd/translate-book/SKILL.md`.
 - **Do not touch**: upstream 수정/fork·`git clean -xdf`·병렬 선개시·번역 본문 PUBLIC commit. 기존 `output_chunk*.md`가 있어도 record 없이 완료로 보지 말 것.
 
 ## RETURN — scanbook 엔진 판정

@@ -151,6 +151,15 @@ does not cover the remote server orchestration or the correction judgment.
 
 Together: scanned PDF → Org → EPUB. `epub2org/` is the reverse (EPUB → Org, conventions in `PATTERNS.org`).
 
+#### Source-independent Org rendering — **see the `org-rendering` skill**
+
+For a book or long-form document entering Org from **PDF, EPUB, or HTML**, read
+`.claude/skills/org-rendering/SKILL.md` after extraction and before flattening
+text.  It defines the shared output contract: classify structure first; reflow
+only ordinary prose; preserve and validate footnotes, bibliography, index,
+figures, columns, and uncertain material.  `scanbook` remains the OCR/acquisition
+procedure; `org-rendering` is the source-independent Org rendering procedure.
+
 #### Book translation (booktrans) — **read the repo-local `booktrans` skill first**
 
 The operating SSOT is `.claude/skills/booktrans/SKILL.md`; it begins with `PHILOSOPHY.md`

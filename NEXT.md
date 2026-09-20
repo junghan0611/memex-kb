@@ -9,12 +9,12 @@ per-book `mineru/README.md` 로 옮긴다. 이 파일은 "지금 다음 한 걸�
 
 # RAIL — 현재 좌표
 
-- [x] **1. booktrans upstream-first 경계 확정** — 자체 프레임워크 폐기, PM 스킬을 main에 고정
-- [x] **2. *The Tao of Physics* 전처리·Sonnet 1-chunk calibration** — 114 chunks, `chunk0004` 구조·의미·meta barrier PASS
-- [x] **3. book charter·core glossary·OMP quality calibration** — Terra `chunk0001`·`0002`, Sonnet `0004`을 검수해 품질·양식·merge loop를 확인
-- [ ] **4. 이 책 재개 또는 Chapter 1 EPUB/TTS 실청취** ← **CURRENT: PAUSED — GLG가 OMP 번역 품질 판단까지만 하고 throughput을 멈춤**
+- [ ] **이 책 재개 또는 Chapter 1 EPUB/TTS 실청취** ← **CURRENT: PAUSED — GLG가 OMP 번역 품질 판단까지만 하고 throughput을 멈춤**
 
-현재 좌표: Tao calibration 3/114 완료 → own pipeline이 Luna 비교선보다 나은지 판정 → 더 중요한 책을 위해 의도적으로 중단.
+upstream-first 경계, *The Tao of Physics* 전처리·Sonnet 1-chunk calibration,
+book charter·core glossary·OMP quality calibration은 `v2026.9.20` CHANGELOG로
+이관했다. 현재 좌표: Tao calibration 3/114 완료 → own pipeline이 Luna
+비교선보다 나은지 판정 → 더 중요한 책을 위해 의도적으로 중단.
 
 # NOW — booktrans: *The Tao of Physics*
 

@@ -4,6 +4,42 @@ All notable changes, tracked by CalVer date tags.
 
 ## Unreleased
 
+## v2026.9.20 — Book translation calibration + source-independent Org rendering
+
+### Org rendering
+
+- Added the repo-local `org-rendering` skill for PDF, EPUB, and HTML sources:
+  source evidence is classified into a structural intermediate representation
+  before common Org rendering, so prose reflow cannot flatten footnotes,
+  bibliography, index, figures, lists, or uncertain material.
+- Documented reusable `F4` page-footnote, `B1` hanging-indent bibliography,
+  and `X1` multi-column index patterns, including the requirement to compare
+  PDF indentation against a page/column baseline rather than an absolute x
+  coordinate on facing pages.
+- Added an AGENTS entry making `org-rendering` the output-structure companion
+  to `scanbook` acquisition and the existing `epub2org` conventions.
+
+### Book translation
+
+- Established the upstream-first book translation boundary: translation work
+  remains in the pinned `translate-book` application and private artifacts,
+  while memex-kb owns the operating philosophy, book charter, vocabulary
+  handoff, and quality decision surface.
+- Added the canonical book charter and sequential translation PM skill, then
+  recorded OMP calibration policy from the first *The Tao of Physics* chunks.
+  The throughput rail remains deliberately paused pending GLG's quality
+  judgment or a real Chapter 1 EPUB/TTS listening pass.
+
+### Document ingestion and QA
+
+- Added Naver Blog category hierarchy collection and focused image-root
+  capture; fixed resume matching, legacy pre-2015 body fallback, entity
+  handling, and empty-paragraph cleanup.
+- Corrected asymmetric normalization in `diff-review` and separated measured
+  CER evaluation from transcription conflict review.
+- Refreshed the Threads aphorisms archive and added token-expiry recording and
+  remaining-days warning.
+
 ## v2026.7.28 — Interactive paper capsules + nixpkgs 26.05 + HWPX retirement
 
 ### Anthropic paper2org — interactive capsules

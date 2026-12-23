@@ -4,6 +4,12 @@ All notable changes, tracked by CalVer date tags.
 
 ## Unreleased
 
+## v2026.12.23 — Chapter-based book translation + NixOS 26.11
+
+- Documented chapter-sized translation assignments with per-chunk output and repair, and added a README entry point for `booktrans`.
+- Added a bounded partial EPUB review path with chapter navigation, footnote validation, and listening in a phone reader. Book sources and translated artifacts remain private.
+- Aligned the root development flake's nixpkgs revision with NixOS 26.11.
+
 ## v2026.9.20 — Book translation calibration + source-independent Org rendering
 
 ### Org rendering

@@ -51,6 +51,8 @@ memex-kb is useful when you want to:
 | `proposal-pipeline/` | Google Docs → Markdown → Org-mode → ODT/DOC proposal workflow |
 | `.claude/skills/syndicate/` + `scripts/syndicate.py` / `./run.sh syndicate` | **ROSSE syndication** (issue #4): one garden canonical note → one copy-paste bundle per surface (raw / full / summary classes) for Facebook, LinkedIn, Naver Blog, Tistory, Threads, X, Bluesky, Instagram. Copy-paste / browser-Claude first, not full API automation |
 | `.claude/skills/scanbook/` | Repo-local operating manual for scanned-book work. New agents should read this first for MinerU server checks, per-book config, correction strategy, and EPUB gotchas |
+| [`booktrans` skill](.claude/skills/booktrans/SKILL.md) | Foreign-language books → private Korean EPUBs, with chapter-sized translation assignments and phone-reader listening checks |
+| [`org-rendering` skill](.claude/skills/org-rendering/SKILL.md) | Shared Org rendering rules for extracted PDF, EPUB, and HTML, including footnotes, figures, and indexes |
 | `./run.sh mineru-setup` / `mineru-parse` | Scanned PDF → MinerU VLM Markdown + `content_list.json` + images, using the remote gpu2i vLLM server through an SSH tunnel |
 | `scripts/mineru2org.py` + `scripts/corrections/*.json` | MinerU Markdown → clean Org: structure recovery, footnotes, images, LaTeX, EPUB metadata, and book-specific corrections |
 | `./run.sh diff-review` | Engine-agnostic QA helper for comparing two transcriptions and surfacing only conflicts |
@@ -72,6 +74,7 @@ memex-kb/
 ├── flake.nix                      # Reproducible dev environment
 ├── .claude/skills/syndicate/      # Repo-local ROSSE syndication operating manual
 ├── .claude/skills/scanbook/       # Repo-local scanned-book → EPUB operating manual
+├── .claude/skills/booktrans/      # Repo-local book translation operating manual
 ├── .claude/skills/anthropic-paper2org/ # Anthropic Distill paper capture/export manual
 ├── .pi/settings.json              # Loads repo-local skills for pi sessions
 ├── config/                        # Local env/config templates
@@ -94,7 +97,6 @@ memex-kb/
 ├── scanpdf2org/                  # Older scanned PDF → page render → vision fallback
 ├── epub2org/                     # EPUB → Org (reverse direction)
 ├── orgadoc2odt/                  # AsciiDoc/ODT conversion utilities
-├── office/                       # Real project working materials and samples
 ├── docs/                         # Converted output and project notes
 └── logs/                         # Execution logs
 ```
@@ -107,14 +109,13 @@ memex-kb/
 - **`.claude/skills/scanbook/`**: the durable operating guide for scanned-book → EPUB work; read before touching `scanpdf/work/<book>/`
 - **`.claude/skills/anthropic-paper2org/`**: the durable operating guide for Anthropic Distill HTML paper → Org / HTML / PDF work
 - **`mineru-client/`, `scripts/mineru2org.py`, `scripts/corrections/*.json`**: the current MinerU → Org → EPUB path
-- **`office/`**: practical working examples and proposal artifacts
 - **`orgadoc2odt/`**: Org + AsciiDoc merged-cell tables → ODT, the entry point for Korean HWP deliverables
 
 ---
 
 ## Development environment
 
-This project uses **Nix Flakes**.
+This project uses **Nix Flakes**. The root development shell is pinned to a NixOS 26.11 nixpkgs revision.
 
 Use one of the following:
 
@@ -175,13 +176,9 @@ direnv allow
 ./run.sh github-starred-export ~/org/resources/github-starred.bib
 ```
 
-### 6) Run the proposal pipeline
+### 6) Inspect the proposal pipeline
 
-```bash
-./run.sh proposal-build --export-md
-./run.sh proposal-merge --strip-hwpx-idx --org-tables
-./run.sh proposal-export-odt
-```
+See the [proposal pipeline guide](proposal-pipeline/README.md). `proposal-build` is a project-specific example that requires local proposal inputs; its `--export-md` step also needs a local exporter that is not included in a fresh clone.
 
 ### 7) Build the ArXiv ACM sample
 
@@ -198,6 +195,10 @@ URL="https://transformer-circuits.pub/2026/workspace/index.html"
 ./run.sh paper2org-html "$URL" --name jspace
 ./run.sh paper2org-pdf "$URL" --name jspace
 ```
+
+### 9) Translate a book into a private Korean EPUB
+
+Start with the [repo-local `booktrans` skill](.claude/skills/booktrans/SKILL.md), not `run.sh`. It uses the separate [translate-book](https://github.com/deusyu/translate-book) checkout for extraction, chunking, and the full-book build. Start with one sample; once accepted, assign a bounded range of chapters while retaining per-chunk outputs for review and repair. A partial EPUB can be checked in the phone's ebook reader using its built-in text-to-speech. Use lawfully obtained originals and keep source, translations, and EPUBs private.
 
 ---
 
@@ -242,6 +243,7 @@ See: [`templates/presentation-pptx/README.md`](templates/presentation-pptx/READM
 - Need **legacy Confluence exports cleaned up** → use `confluence-convert`
 - Need **citation-ready GitHub Stars** → use `github-starred-export`
 - Need **proposal submission artifacts** → use `proposal-pipeline/`
+- Need **a private Korean EPUB from a foreign-language book** → start with the [`booktrans` skill](.claude/skills/booktrans/SKILL.md)
 - Need **a paper PDF from Org** → use `templates/arxiv-acm/`
 - Need **an Anthropic Distill paper in Org/HTML/PDF** → use `paper2org`, `paper2org-html`, and `paper2org-pdf`
 - Need **HTML slides** → use `templates/presentation/`
@@ -258,7 +260,6 @@ See: [`templates/presentation-pptx/README.md`](templates/presentation-pptx/READM
 | [`DEVELOPMENT.md`](DEVELOPMENT.md) | Development guidance for extending the project |
 | [`DENOTE-RULES.md`](DENOTE-RULES.md) | Naming and structuring rules for Denote-style output |
 | [`proposal-pipeline/README.md`](proposal-pipeline/README.md) | Detailed proposal workflow documentation |
-| [`office/README.md`](office/README.md) | Real-world working context and example materials |
 
 ---
 

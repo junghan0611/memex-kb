@@ -228,6 +228,34 @@ A clean small sample proves that the worker/PM/upstream loop is viable; it never
 book. If the purpose was route evaluation, preserve the artifacts and explicitly pause. Do not turn
 a successful calibration into automatic throughput.
 
+## Chapter batches for an early listening EPUB
+
+Upstream normally assigns one source chunk (about 6,000 characters by default) to one fresh
+subagent and runs up to eight concurrently. A **chapter assignment** is a local, opt-in alternative
+when GLG accepts a calibration sample and requests a bounded listening edition. The chapter is the
+worker's assignment; the upstream chunk remains the unit of output, state, and repair.
+
+1. Map the requested chapters to actual body headings in the manifest's source chunks. Verify the
+   next chapter boundary; don't use repeated contents or endnote headings as chapter starts.
+2. Assign one worker per chapter, with disjoint exact chunk ranges and one read-only glossary
+   snapshot. Skip already accepted chunks, but let the chapter worker read them for continuity.
+   Each worker writes one `output_chunkNNNN.md` and one honest `.meta.json` per assigned chunk,
+   then reports and stops. Do not assume a harness's subagent tool picked Sonnet or used
+   `claude -p`; report the launch path and model only when observed.
+3. Check every requested output, heading, footnote reference/definition, and asset/link target;
+   spot-check meaning and cross-chapter terms. Record the outputs against the glossary used.
+   For a listening checkpoint GLG can defer glossary decisions: retain the unmerged meta and
+   report it explicitly; resolve it before the next wave. Do not block delivery on vocabulary
+   work alone or mark pending feedback consumed.
+4. If the full upstream manifest is incomplete, build a clearly labeled partial EPUB from only
+   the verified outputs with Pandoc (`--to=epub3`, `--toc`, `--metadata=lang:ko`). Verify the
+   chapter TOC and footnotes in the package and run `epubcheck`. Do not fill unfinished chunks
+   with English or rewrite the full manifest to make the build pass. Preserve upstream's full-book
+   build path for the finished book. The phone reader supplies TTS; no audio export is required.
+
+The partial EPUB is for GLG to listen to, not permission to start the next batch. Keep source,
+translation, and feedback private; leave the upstream checkout unmodified.
+
 ## Acceptance — enough to take home
 
 ### Mechanical gate

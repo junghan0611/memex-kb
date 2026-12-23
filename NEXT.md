@@ -9,7 +9,18 @@ per-book `mineru/README.md` 로 옮긴다. 이 파일은 "지금 다음 한 걸�
 
 # RAIL — 현재 좌표
 
-- [ ] **이 책 재개 또는 Chapter 1 EPUB/TTS 실청취** ← **CURRENT: PAUSED — GLG가 OMP 번역 품질 판단까지만 하고 throughput을 멈춤**
+- [x] **장 단위 배정으로 1–5장 검토용 EPUB 생성** — 목차·각주·EPUBCheck 통과
+- [ ] **휴대폰 리더 청취 피드백 반영** ← **CURRENT: GLG 피드백 대기**
+- [ ] **다음 장 배정** ← **PAUSED: 피드백·미병합 용어 관찰 검토 전에는 확장하지 않음**
+
+# NOW — booktrans 청취판
+
+- **Current**: 1–5장 부분 EPUB을 전달했다. 표본 교차검토에서 의미 반전은 발견하지 못했으나 전수 검토와 기기 청취는 미완료다.
+- **Next**: GLG의 원본 입수 경로 및 휴대폰 청취 피드백을 확인한다. 용어 혼용과 각주 낭독은 필요한 것만 고친 후 다시 EPUBCheck를 돌린다. 부분 EPUB/번역/검토 메타는 비공개 작업 폴더에 남긴다.
+- **Read**: [booktrans skill](.claude/skills/booktrans/SKILL.md), “Chapter batches for an early listening EPUB”; 이번 세션의 전달 경로와 교차검토.
+- **Do not touch**: 미승인 다음 장, 공개 릴리즈에 책/번역 첨부, 기존 용어 관찰 자동 병합.
+
+## PAUSED — earlier calibration checkpoint
 
 upstream-first 경계, *The Tao of Physics* 전처리·Sonnet 1-chunk calibration,
 book charter·core glossary·OMP quality calibration은 `v2026.9.20` CHANGELOG로

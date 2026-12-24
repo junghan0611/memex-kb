@@ -9,26 +9,17 @@ per-book `mineru/README.md` 로 옮긴다. 이 파일은 "지금 다음 한 걸�
 
 # RAIL — 현재 좌표
 
-- [x] **장 단위 배정으로 1–5장 검토용 EPUB 생성** — 목차·각주·EPUBCheck 통과
-- [x] **1–5장 청취 피드백 수령(긍정) + 6–10장 소넷 dispatch** — 2026-12-24, `claude -p` 워커 5개 병렬
-- [x] **1–10장 청취판 EPUB 전달** — EPUBCheck 0경고, 목차 10개, 각주 312쌍, sha256 `4e90d340…`
-- [x] **11–20장+에필로그+감사의 글 소넷 dispatch** — 100청크 2웨이브(6+5), 7분 소요
-- [x] **본문 전체 EPUB 전달** — `~/sync/man/shares/infinity-machine-ko-full.epub` 454K, EPUBCheck 0, TOC 22항목, 각주 633쌍, sha256 `d364f649…`
-- [x] **GLG 최종 스코프 결정 수령** — 서론 포함·1–5 통일 승인·merge_and_build 시험·워터마크 제거·기계학습 유지
-- [x] **서론(chunk0003–0006, `# 들어가며`) 소넷 번역·기록** — 각주 [^1]–[^6] 포함 무결
-- [x] **워터마크 23곳 제거 + 1–5 통일 4곳 적용** — 재기록 24+4청크 (14:14판 full.epub은 스테일 되어 shares에서 제거)
-- [x] **merge_and_build 전책 빌드 시험 PASS** — 234파일 merge → docx/epub/pdf 전 OK(Calibre book.epub EPUBCheck 0). 미번역 구간은 preserve_sections 시맨텍 원문 복사(0001–0002, 0183–0234, run_state 미기록 — 번역 아님)
-- [x] **최종 청취판 전달** — `~/sync/man/shares/infinity-machine-ko-final.epub` 464K, EPUBCheck 0, TOC 23항목, 각주 619쌍, 워터마크 0, sha256 `32c9940b…`
-- [x] **용어집 공개 커밋** — `290c18b` `docs/vocabularies/infinity-machine-ko.json` 67용어 (로컬, 푸시 대기)
-- [ ] **booktrans 스킬 개선 패치 — GLG 승인 대기** ← **CURRENT**
-- [ ] **푸시·최종 제목 확정** ← **PAUSED: GLG 결정 대기**
+완역·용어집 공개·푸시·릴리즈는 `v2026.12.24` CHANGELOG로 갈무리했다.
+
+- [ ] **booktrans 스킬 개선 패치 — GLG 승인 대기** ← **CURRENT: “반영해” 한마디면 패치 커밋**
+- [ ] **최종 한국어 제목 확정 + `vocabulary_handoff.json` dictcli/andenken 인계** ← **PAUSED: GLG 결정 대기**
 
 # NOW — booktrans 청취판
 
-- **Current**: 완역 마무리. 청취판=`infinity-machine-ko-final.epub`(pandoc, 서론 포함, 워터마크 0, sha `32c9940b`). 정식 전책 부산물=아티팩트 폴더 book.epub/docx/pdf(Calibre). 제목은 시행 “The Infinity Machine — 무한 기계”(title.txt) — 최종 한국어 제목 미정. 1–5장 실 필자는 코디(pi-durable) subagent gpt-6.2-sol, 6장·서론부터 전부 소넷 `claude -p`.
-- **Next**: ① 스킬 개선 패치 6건 반영 승인(claude -p 레시피·플래너 각주 노이즈 판별법·이름 사전검색 규칙·용어 띄어쓰기 정준·웨이브 시점 참조·빌드 전 통일 패스) ② glossary 커밋 푸시 여부 ③ 최종 제목 확정 ④ `vocabulary_handoff.json` dictcli/andenken 인계.
-- **Read**: [booktrans skill](.claude/skills/booktrans/SKILL.md); 이번 세션 worker_ch06–20·tail.log, verify 스크립트, `vocabulary_handoff.json`.
-- **Do not touch**: 1–5장 기청취 본문의 무허가 재번역, 공개 릴리즈에 책/번역 첨부, upstream 수정·fork.
+- **Current**: *The Infinity Machine* 완역 마무리(서론+1–20장+에필로그+감사의 글, 청취판 sha `32c9940b`). 용어집은 공개 자산 `docs/vocabularies/infinity-machine-ko.json`. 아티팩트 폴더(~/repos/3rd/translate-book/tests/.artifacts/infinity-full/…)에 전책 부산물 book.epub/docx/pdf + worker 로그 + handoff 보관.
+- **Next**: ① 스킬 개선 패치 6건 반영 승인(claude -p 레시피·플래너 각주 노이즈 판별법·이름 사전검색 규칙·용어 띄어쓰기 정준·웨이브 시점 참조·빌드 전 통일 패스) ② 최종 제목 확정(시행: “The Infinity Machine — 무한 기계”) ③ handoff 인계. 다음 책 선정도 GLG.
+- **Read**: [booktrans skill](.claude/skills/booktrans/SKILL.md); worker_ch06–20·tail·00intro.log, `vocabulary_handoff.json`, CHANGELOG `v2026.12.24`.
+- **Do not touch**: 번역 본문 공개 리포 첨부(금지 유지), upstream 수정·fork, 기청취 본문 재번역(완료).
 
 ## PAUSED — earlier calibration checkpoint
 

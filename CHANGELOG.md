@@ -4,6 +4,13 @@ All notable changes, tracked by CalVer date tags.
 
 ## Unreleased
 
+## v2026.12.24 — Infinity Machine Korean translation completed
+
+- Published the first booktrans vocabulary asset: the Korean glossary for Sebastian Mallaby's *The Infinity Machine* (67 terms, `docs/vocabularies/`), a reusable public term list covering person names, organizations, and recurring technical terms with full/short surface-form pairs preserved.
+- Completed the Infinity Machine Korean listening edition: introduction + chapters 1–20 + epilogue + acknowledgments, watermark-free, EPUBCheck-clean with 619 footnote pairs and a 23-entry TOC. Translation bodies stay in private artifacts; only the term list is public.
+- Verified the upstream `merge_and_build` full-book path end to end for the finished book: manifest-complete merge with preserve-semantics back-matter copies, and Calibre docx/epub/pdf all built clean.
+- Proved in practice (skill patch pending): chapter-batch dispatch via headless `claude -p` workers, footnote-citation planner-noise triage, cross-worker name-rendering presearch, and glossary spacing-canonical reconciliation before build.
+
 ## v2026.12.23 — Chapter-based book translation + NixOS 26.11
 
 - Documented chapter-sized translation assignments with per-chunk output and repair, and added a README entry point for `booktrans`.

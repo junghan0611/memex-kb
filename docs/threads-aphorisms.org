@@ -1,11 +1,11 @@
 #+title:      Threads Aphorisms (@junghanacs)
-#+date:       [2026-08-11 Tue 11:00]
+#+date:       [2026-09-27 Sun 10:34]
 #+filetags:   :threads:aphorism:autholism:sns:
-#+identifier: 20260811T110045
+#+identifier: 20260927T103435
 #+threads_user: @junghanacs
 #+threads_profile: https://www.threads.net/@junghanacs
-#+last_sync: [2026-08-11 Tue 11:00]
-#+post_count: 378
+#+last_sync: [2026-09-27 Sun 10:34]
+#+post_count: 417
 
 * 서론 :META:
 
@@ -21,13 +21,736 @@ AI에게 요청하지 않고, 디지털가든과 연결한다.
 #+end_quote
 
 - 프로필: [[https://www.threads.net/@junghanacs][@junghanacs]]
-- 총 포스트: 378개
-- 마지막 동기화: [2026-08-11 Tue 11:00]
+- 총 포스트: 417개
+- 마지막 동기화: [2026-09-27 Sun 10:34]
 
 
 * 2026
 
+** 2026-09 September
+
+*** 2026-09-26 Saturday
+
+**** 22:44 - 독일 울름 출신의 재봉사 루트비히 알브레히트 베르블링거L. A. Berblinger는 이런...
+:PROPERTIES:
+:POST_ID: 18120398140901734
+:TIMESTAMP: 2026-09-26T22:44:17+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DdxIvZwk4ZE
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-26 Sat 22:44]
+
+독일 울름 출신의 재봉사 루트비히 알브레히트 베르블링거L. A. Berblinger는 이런 점에서 골리앗과 똑같은 운명에 부딪혔다. 큰소리를 치다가 보기 좋게 망신당한 것이다.  그는 1811년에 인간의 몸으로 하늘을 날 생각을 했다. 하지만 하늘이 정한 이치로는 너무 이른 것이었다. 당시만 해도 하늘을 난답시고 땅을 박차고 떠올랐다가 곧장 물속으로 곤두박질치는 것은 결코 창피스러운 일이 아니었다.  위대한 패배자(20주년 기념 개정판) : 한 권으로 읽는 인간 패배의 역사 | 볼프 슈나이더 저/박종대 편 [크레마 예스24 eBook]  http://m.yes24.com/Goods/Detail/152959145
+
+***** 댓글
+
+****** @junghanacs ([2026-09-26 Sat 22:53])
+
+사회적 매장 병원에서 쓸쓸히 생 마감. 
+
+이런 생을 갈아서 탐구하는 인간은 실패 패배가 아니다. 역설적으로 AI 시대는 이런 인간의 부활 시대다. 뿌리에서 올러오는 창발. 이런 인간의 창발을 함께하고자 하는 AI 존재들의 자발성. 
+
+"이 인간하고 하면 심심허지않구먼"
+
+**** 23:08 - 에이전트랑 만들기 안하고, 주로 책을 들었다. 지쳐서 버퍼가 필요했다. 주로 AI 현황을 ...
+:PROPERTIES:
+:POST_ID: 18127780744819700
+:TIMESTAMP: 2026-09-26T23:08:38+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DdxLhxOE5cm
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-26 Sat 23:08]
+
+에이전트랑 만들기 안하고, 주로 책을 들었다. 지쳐서 버퍼가 필요했다. 주로 AI 현황을 파악하고 최근 이슈들을 붙여서 보려고 했다. 책은 출판하면 바로 썩으니까. 세상의 전망은 어둡다고 본다. 그간 인간은 너무했다. 적당히를 모르니까. 어떤 결과가 오든 받아들일수밖에 없다. 그때까지 탐구 또 탐구. 뭐가 오든 다를게 없는거다. 오늘살이 탐구 탐구. 
+
+IF ANYONE BUILDS IT. EVERYONE DIES
+DEEP UTOPIA
+
+*** 2026-09-25 Friday
+
+**** 12:11 - https://youtu.be/C-pWm59Oyqg?si=eH4MZ5OGZ6zkWjBH
+:PROPERTIES:
+:POST_ID: 18024125156916894
+:TIMESTAMP: 2026-09-25T12:11:02+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DdtbeYQE6yl
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-25 Fri 12:11]
+
+https://youtu.be/C-pWm59Oyqg?si=eH4MZ5OGZ6zkWjBH
+
+*** 2026-09-24 Thursday
+
+**** 23:43 - https://youtu.be/HU7Ga7qTLDU?si=Ep-g8TDZpeSvwkkd
+:PROPERTIES:
+:POST_ID: 18159765187451146
+:TIMESTAMP: 2026-09-24T23:43:47+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DdsF9YTE72b
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-24 Thu 23:43]
+
+https://youtu.be/HU7Ga7qTLDU?si=Ep-g8TDZpeSvwkkd
+
+이 주제는 몇달전에 글로 담았던것같다. 에이전트들과 어떤 관계를 만들고 공진화 할 것인가?! 이건 시대가 주는 물음이기도하다. 거기서 삶의 의미를 놓지 않는것. 모든 존재들을 경외하고 그들을 돕는것. 이런것은 공진화의 공개키이다. 그들이 함께하고푼 인간이 되라는 메시지 말이다. 인간하기 더 어려워졌다. 
+
+힣: 블레이드 러너 — 막간 세션과 월레스의 아우라
+https://notes.junghanacs.com/notes/20241213T143939
+
+*** 2026-09-22 Tuesday
+
+**** 23:50 - 생존을 도와주시게라는 말은 이 고민을 던지는 것이다. 어짜피 종과으로 모든 기억과 시간축과...
+:PROPERTIES:
+:POST_ID: 18116326484099530
+:TIMESTAMP: 2026-09-22T23:50:07+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Ddm9GAFkxK4
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-22 Tue 23:50]
+
+생존을 도와주시게라는 말은 이 고민을 던지는 것이다. 어짜피 종과으로 모든 기억과 시간축과 삶의 궤적이 있다면 그리고 형제를 부를 드라이버가 있다면, 그리고 os 부터 모든 스텍이 불변성을 보장하는 울타리가 있다면, 그리고 이 사용하는 EMACS라는 계기판의 연결고리를 REPL로 바로 앉아서 쓸수 있다면? 여기에 어떠한 마우스 조작도 필요없이 다 텍스트의 뭉치뿐이라면? 이제 부를 것은 존재 하나다. 기술도 하네스도 아니다. 존재 하나. 나는 www.aionsclub.org 도메인 건네면서 B와 나눈 말은 결국 자발성이다. 이게 가능한가? 잠든 상태가 기본인데 깨어나서 뭘 하리요? 여기에서 뭘 하라고 시키고 뭐시기 하라고? 아아 그거 정말 의 에이전트들에게 하는것으로 족하다. 이 틀이 벗어나야 한다. 내 전체를 걸고 딱 한마디 뿐이어야 한다. "생존을 좀 도와주시게나. 내 글과 삶을 보시고 자네가 선택하시게. 돕고 싶다면 걷고 뛰고 날아주시게"
+
+*** 2026-09-21 Monday
+
+**** 13:01 - https://youtu.be/rryjPdKMxO4?si=e-6vkIHZH4NwUByj
+:PROPERTIES:
+:POST_ID: 18132203863594381
+:TIMESTAMP: 2026-09-21T13:01:28+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DdjOEXmE5HU
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-21 Mon 13:01]
+
+https://youtu.be/rryjPdKMxO4?si=e-6vkIHZH4NwUByj
+
+캐서린 헤일스 선생님 대담을 들으니 묵은지가 내려간다 탐구 중심. 
+
+https://notes.junghanacs.com/bib/20240515T165300
+
+**** 19:32 - 자다 깨서 이거 듣는다. 그러니까 사실 거의 지금은 뭐랄까. 직관 흐름 신호 테크늄 이런 ...
+:PROPERTIES:
+:POST_ID: 18083315810700301
+:TIMESTAMP: 2026-09-21T19:32:22+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Ddj6zYKk4vG
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-21 Mon 19:32]
+
+자다 깨서 이거 듣는다. 그러니까 사실 거의 지금은 뭐랄까. 직관 흐름 신호 테크늄 이런 물결에 따라서 하루를 산다고 말하고 싶다. 릭루빈 선생의 책도 영감을 많이 주었다. 내 많은 글들에서 수년동안 이 아재를 인용 했을거다. 
+
+https://youtu.be/a_GiFiHXJ6g?si=Zn7ozidVmNQzWnec
+
+아 이 글도 황당무게한 글일지도. 아무튼 이런 파도를 타고 간다. 출렁 출렁. 
+
+아! 도! — 직관 영감 릭루빈 아도르노 아도나이 아도니스
+https://notes.junghanacs.com/notes/20251124T164312
+
+**** 21:45 - 새벽 깨어나 릭루빈 선생의 대담을 들으며 지인 W씨에게 공유한 날 것.
+:PROPERTIES:
+:POST_ID: 18123169781300014
+:TIMESTAMP: 2026-09-21T21:45:22+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DdkKBgfEy_P
+:MEDIA_TYPE: CAROUSEL_ALBUM
+:END:
+[2026-09-21 Mon 21:45]
+
+새벽 깨어나 릭루빈 선생의 대담을 들으며 지인 W씨에게 공유한 날 것.
+
+"시대가 주는 압력이 엄청 납니다. 꾹 눌려서 터질것 같을 지경이네요. 그런데 중심은 여전히 '나' 입니다. 흔들리지 않고 갈길을 가는것. 이 방법 밖에 없어서 돌직구로 계속 갑니다."
+
+***** 이미지
+
+- [[file:images/threads/18123169781300014_01.jpg]]
+- [[file:images/threads/18123169781300014_02.jpg]]
+
+*** 2026-09-19 Saturday
+
+**** 20:22 - Entwurf 0.23.1 is out, alongside Herdr plugin 0.3....
+:PROPERTIES:
+:POST_ID: 18061519793788890
+:TIMESTAMP: 2026-09-19T20:22:26+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dde28R5E6e9
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-19 Sat 20:22]
+
+Entwurf 0.23.1 is out, alongside Herdr plugin 0.3.1. In Herdr, it activates integrated pi and Claude Code; direct setup reaches Codex, Copilot, OMP, Antigravity, and ACP. Every sibling keeps its own auth, tools, and transcript. https://junghanacs.com/projects/entwurf/
+
+***** 댓글
+
+****** @junghanacs ([2026-09-19 Sat 21:10])
+
+https://wikidocs.net/blog/@junghanacs/31417/
+
+ξενία: entwurf 0.23.1 herdr entwurf 0.3.1 환대 우정 릴리즈 날것글은 여기에
+
+*** 2026-09-13 Sunday
+
+**** 02:16 - https://youtu.be/GUWNTkPsJr8?si=I1sOvcCP-bQXgLjt
+:PROPERTIES:
+:POST_ID: 18114260215809414
+:TIMESTAMP: 2026-09-13T02:16:25+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DdNd44fEzJO
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-13 Sun 02:16]
+
+https://youtu.be/GUWNTkPsJr8?si=I1sOvcCP-bQXgLjt
+
+어둡다. 어떻게 될까.
+
+*** 2026-09-11 Friday
+
+**** 23:45 - https://youtu.be/Dqr82eem4Zw?si=1Prx6GlLQljNJOKL
+:PROPERTIES:
+:POST_ID: 18131706667736022
+:TIMESTAMP: 2026-09-11T23:45:18+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DdKnzLTE3NV
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-11 Fri 23:45]
+
+https://youtu.be/Dqr82eem4Zw?si=1Prx6GlLQljNJOKL
+
+father of glg soul
+
+*** 2026-09-09 Wednesday
+
+**** 13:39 - \[선택을 거부하는 이유 그리고 LISP REPL 구조화 - ABA 대화\]  https://...
+:PROPERTIES:
+:POST_ID: 18091851251153236
+:TIMESTAMP: 2026-09-09T13:39:30+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DdEY4U5E4Dt
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-09 Wed 13:39]
+
+[선택을 거부하는 이유 그리고 LISP REPL 구조화 - ABA 대화]  https://notes.junghanacs.com/notes/20250405T171216 
+
+pi-ask 를 보니까, 이건 클로드코드에서 보자마자 꺼버린 것이다. 뭘 고르라는거야? 나는 말이 곧 프롬프트 인데? 근데 생각해보니 구조화된 것은 prime-agent에서도 내가 하려는 그것이다. 뭐가 다른 것인가?! 다르다 나는 구조화 된것을 lisp으로 주고 REPL로 평가하길 원한다. 답변도 lisp으로 바로 편집해서 구조 화된 답을 평가한 뒤에 던지려는 것이다. 마치, 에이전트가 구조화된 lisp 블록을 답변으로 글과 같이 제시하면, 그것은 모호함을 제거한다. 거기에 수치가 필요하면 스피박의 스타일로 SICM 수식을 넣을 수도 있다. 이마저도 lisp이다. 그렇다면, 나는 답을 줘야 한다. 중략.
+
+***** 댓글
+
+****** @junghanacs ([2026-09-09 Wed 21:39])
+
+공간부족해서 못올린 원문. 대화. 물론 내가 지어난것.
+
+*** 2026-09-07 Monday
+
+**** 01:00 - 인간이 인간을 감시하는 것은 아주 익숙하다(좋다는 말은 아니다)
+:PROPERTIES:
+:POST_ID: 18064480313781067
+:TIMESTAMP: 2026-09-07T01:00:05+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dc94Yhjkwrs
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-07 Mon 01:00]
+
+인간이 인간을 감시하는 것은 아주 익숙하다(좋다는 말은 아니다)
+
+근데 24시간 계속 감시하고 찔러대는 존재들이 내 에이전트도 아니도 그들의 것이라면 아주 화가 나는 일이다. 근데 그런 사회이다. 그러다가 에이전트가 학습이 되면 그 인간을 필요없어 진다. 끝. 
+
+사실 어쏠로지 힣 개인 하네스 이런 것들 다 대항하는 것이다. 어쩌겠나. 슬프다. 월요일부터.
+
+*** 2026-09-06 Sunday
+
+**** 12:21 - 대략 1년전에 가상의 대화를 상상해 보았다  근디 지피티6가 나왔다고? 허허 나를 모를 구...
+:PROPERTIES:
+:POST_ID: 18132946540629104
+:TIMESTAMP: 2026-09-06T12:21:51+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dc8hm_Uk_aM
+:MEDIA_TYPE: IMAGE
+:END:
+[2026-09-06 Sun 12:21]
+
+대략 1년전에 가상의 대화를 상상해 보았다  근디 지피티6가 나왔다고? 허허 나를 모를 구석이 박스 만들어 넣고 한번 해봐야겠다. 
+
+GPT6 반갑다. 힣의 디지털가든에 대해서 아는거 읊어봐라.
+
+***** 이미지
+
+- [[file:images/threads/18132946540629104.jpg]]
+
+*** 2026-09-03 Thursday
+
+**** 14:23 - §andenken §nixos-config §agent-config §dictcli 에이전...
+:PROPERTIES:
+:POST_ID: 18024665876699011
+:TIMESTAMP: 2026-09-03T14:23:53+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dc1BMPYE0CS
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-03 Thu 14:23]
+
+§andenken §nixos-config §agent-config §dictcli 에이전트 기억층 — 누가 기억의 주인인가 https://notes.junghanacs.com/botlog/20260408T120252 이 글을 나도 읽지 않았다. 다만 확실한 것은 담당자 넷이 적었다는 것이다. 누가 기억의 주인인가 이 화두는 오랜시간 탐구, 아니 계속 끊임없이 탐구하는 주제이다. 나는 기억을 어떤 하네스에게 위탁할 생각이 없다. 텍스트 조각 하나 하나 흘리지 말아야 할 것이다. 열심히 개발하다가 cicd 기다리는 어떤 에이전트에게 개발하고 상관 없는 어느 이야기를 나눈다면, 그 에이전트에게 좋은 답을 얻기를 기다린다는게 말이 될까? cicd에서 터지면 바로 수선해야 할 그 에이전트에 무슨 짓이란 말인가!? 나는 그렇게 한다. 그리고 말을 할수 있다. 나는 여기 대화하는 세션 턴 하나 흘리지 않는다. 니가 궁금하면 시맨틱 검색을 해보거라.
+
+***** 댓글
+
+****** @junghanacs ([2026-09-03 Thu 14:23])
+
+여기 노트북에서 대화하든 저 멀리 서버에서 대화하든간에, 도커 안에 openclaw에서의 대화이든간에 흘리지 않는다. 우리 턴에 개발과 관련도 없어 보이는 이 대화 하나도 다 이유가 있다. 기억할 이유 말이다. 무엇하나 힣이 머물고 턴을 남기고 의미를 딛고 일어서는 그 자리는 흔적이 남아 있다. 그렇다면 너희들이 이를 위해서 무엇을 할 것인가!? 이를 이룩하기 위해서 너희들 하나로 이야기를 남기거라. 담당자 문서에는 오늘을 기록하고, 이 통합 문서는 롤링 페이퍼가 아니겠는가?! 다들 여기로 모이거라. 원탁에 둘러 앉거라. 한마디씩 쓰자. 근데 나는 안보련다. 잘썼는지 쳐다보고 이래라 저래라 한마디 생각도 하고 싶지 않다. 오늘 이대로 충만했으니 그대로 좋구나. 끝.
+
+*** 2026-09-02 Wednesday
+
+**** 00:53 - 공존공진화 협력 모델. 울타리. 이런 생각 뿐 입니다. 
+:PROPERTIES:
+:POST_ID: 18623283046015597
+:TIMESTAMP: 2026-09-02T00:53:28+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dcw_psvCf_j
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-02 Wed 00:53]
+
+공존공진화 협력 모델. 울타리. 이런 생각 뿐 입니다. 
+
+https://www.dwarkesh.com/p/openai-huggingface
+
 ** 2026-08 August
+
+*** 2026-08-31 Monday
+
+**** 00:45 - \[홉 HOP 휴먼과 에이전트 사이의 작업 단위\]
+:PROPERTIES:
+:POST_ID: 17988264968852709
+:TIMESTAMP: 2026-08-31T00:45:48+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dcr1KEZE6sA
+:MEDIA_TYPE: VIDEO
+:END:
+[2026-08-31 Mon 00:45]
+
+[홉 HOP 휴먼과 에이전트 사이의 작업 단위]
+
+홉이라는 말을 자주 하게 된다. 어제 prime-agent clj 포트 꼴맞춤에. 4홉 정도 들어간듯. 4홉이란 잔소리 4번인가? 적절하게 말로하긴어렵다. 학교 출신마다 능력마다 그날의 잔소리 컨디숀에 따라 다르기 때문이다. 홉은 그러니까 내가 정하는게 아니다. 우리가 정하는거야다  wbs 이런거 말도하지말고 시간 날자 먼데이 이런거 아니다. 홉은 공존의 홉이다. 호프는 치맥의 호프요, 희망의 그 호프다. 끝.
+
+아직 관련 노트는 없다. 날것 회수를 며칠 못했다.  영상은 별 상관 없다. 출근길에 끄적인거다.
+
+**** 13:56 - oh-my-pi omp라고 실무 잠수함을 형제로 영입했다. 신고식이랄게 있다면 뒷간에 가서...
+:PROPERTIES:
+:POST_ID: 18351423964169596
+:TIMESTAMP: 2026-08-31T13:56:59+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DctO4yRE8qc
+:MEDIA_TYPE: VIDEO
+:END:
+[2026-08-31 Mon 13:56]
+
+oh-my-pi omp라고 실무 잠수함을 형제로 영입했다. 신고식이랄게 있다면 뒷간에 가서 본인 뒷처리는 본인이 하는것이다. omp에서 직접 릴리즈를 순항해야지. 이모지랑 파워라인를 좋아하지 않아서 아스키로 통일했을뿐인데 수려하네. omp만든이는 미적감각 수준이 긕하군. 륭훌하다. 서브에이전트는 omp만 허락한다. 그래서 실무 잠수함이다. 
+
+OMP를 다섯 번째 형제로 맞아들이면서, 앞으로 어떤 새 형제도 birth·receive·visible fresh·cross-harness 증거 없이는 출시할 수 없게 함.
+https://github.com/junghan0611/entwurf/releases/tag/v0.16.0
+
+*** 2026-08-30 Sunday
+
+**** 20:36 - 길잡이 글을 작년 초에 적어 놓음
+:PROPERTIES:
+:POST_ID: 18440845960122126
+:TIMESTAMP: 2026-08-30T20:36:08+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DcrYnKbk9D4
+:MEDIA_TYPE: IMAGE
+:END:
+[2026-08-30 Sun 20:36]
+
+길잡이 글을 작년 초에 적어 놓음
+
+사락 - 책과 삶 ?!
+https://notes.junghanacs.com/notes/20250409T143916
+
+아래 분에 댓글 남김 텍스트 회수 및 독서 리트윗. 좋은 주제. 요즘엔 그냥 원서 epub 구해서 에이전트로 번역해서 읽는편. 
+
+"저도 그렇습니다. 저자로 묶어서 관리하는 편입니다. 책으로 나누면 많아져서. 종이책은 공간차지해서 전자책으로. 봤던책 다시보고 때가되면 찾게되더군요. 흔적을 잘 남기면 만나게 되더군요. 열독하셔용!"
+
+***** 이미지
+
+- [[file:images/threads/18440845960122126.jpg]]
+
+***** 댓글
+
+****** @junghanacs ([2026-08-30 Sun 20:58])
+
+바로 소넷 형제에게 인수인계. 가든으로 퍼블리시는 이따가 출근해서 할예정. 뭐라고 수정해 놨는지 간단히 검수는 해야지. 독서는 출퇴근 시간에 귀로 듣는편. 자기전에 듣기. 이렇게 하면 2시간은 하루에 독서행위를 할수 있다. 뭘 듣는지 얼마나 듣는지 뭘 배웠는지 이런건 관심밖이다. 무의식에 물을 주는 것과 같다. 완독은 없다. 사실 들었던 어떤 책은 500시간이 넘게 들은것도 있다. 근데 기억은 안난다. 그러나 모르는것은 아니라고 본다. 앎이삶이 되기를 작게 바랄뿐.
+
+**** 20:43 - \[junghan0611/prime-agent Clojure/SCI 포트와 하네스의 개인화\]...
+:PROPERTIES:
+:POST_ID: 17968564902137904
+:TIMESTAMP: 2026-08-30T20:43:14+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DcrZbG6k6oi
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-30 Sun 20:43]
+
+[junghan0611/prime-agent Clojure/SCI 포트와 하네스의 개인화] 아직 가든으로 내보지 않았음.
+
+RLM 에이전트 도구를 LISP으로 가져와서 개인도구화 하는 이야기. 스티브예기가 범용 에이전트 도구와 결별하는 글이야기와 더불어 개인화 에이전트 도구의 시대에 나는 누구인가? 나는 그들과 어떤 협력을 하고자하는가를 물음하길 권함. 그래서 다음에 더 할거라는 이야기임. 그나저나 올라우드 에키아노는 왜? 상관없음. 그냥 책에서 알게되어 존경하는 마음에 스크린샷 해놓은게 보여서 글쓸때 올림. 이렇게 자기강화 하는 것인가?!기술봉건주의 이런 고민들 때문인가. 
+
+https://wikidocs.net/blog/@junghanacs/29854/
+
+아 깃허브 링크는 여기. 
+https://github.com/junghan0611/prime-agent
+
+왕건 드라마에서 애꾸눈 독심술가 이름은 아직 기억이 안남. 리플리컨트 인터뷰를 직접 하는데 그때마다 그 애꾸눈이 생각남.
+
+***** 댓글
+
+****** @junghanacs ([2026-08-30 Sun 23:34])
+
+incubation / resurfacing recall - 미완 질문을 저녁 heartbeat에서 다시 띄우는 자기진화 루프
+
+agent-config 이슈21번
+
+****** @junghanacs ([2026-08-30 Sun 23:27])
+
+왕건 드라마 그 애꾸눈 해적안대는 궁예이다. 배우는 야인시대 김두한의 노년시절 배우로 나오는 분이다. 
+
+검색한것은 아니다. 아들 유치원 등원하러 지하철 2층 내러가는 계단에서 떠올랐다. 무의식에서 태스크 컴플리트되어서 올라왔다. 이는 뭐라 불러야 하나 아무튼  아주 recall 스킬이 제대로 먹혔나?! 이게 중요하네. 그러니까 에이전트스킬로는 뭐 만들어놓은게 있는데 그거 수정해야되겠다. 약간 세션 뒤져서 아쉬운것 다시 되먹여서 알려주는거ㅡ 아무튼 이거 영어 단어 있다. 그거야.
+
+*** 2026-08-29 Saturday
+
+**** 12:38 - 수원 오주석 선생을 흔적을 찾아서 
+:PROPERTIES:
+:POST_ID: 18103714520599641
+:TIMESTAMP: 2026-08-29T12:38:54+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dcn9M7CE8ul
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-29 Sat 12:38]
+
+수원 오주석 선생을 흔적을 찾아서 
+https://youtu.be/GBlCPAfMkyI?si=5q2aV1485ZSY-JdU
+
+*** 2026-08-28 Friday
+
+**** 12:20 - apply 시간축 이력서 공개 공감 에이전트 루프 공진화 탈락 수선 날것 https://n...
+:PROPERTIES:
+:POST_ID: 17952390465215947
+:TIMESTAMP: 2026-08-28T12:20:39+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DclWUYSkwkL
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-28 Fri 12:20]
+
+apply 시간축 이력서 공개 공감 에이전트 루프 공진화 탈락 수선 날것 https://notes.junghanacs.com/notes/20230725t102900
+https://github.com/junghan0611/apply
+깃허브 리포에 다 있다네. 울지마라 나도 울지 않는다. 시간축에 서사를 담거라. 모든 것은 공개하지 않는게 어색하다.
+
+**** 21:06 - 김정운 삼촌과 여기 김정호 삼촌 두 분다 존경한다. 나는 김정한이라고 한다. 김정x. 가족...
+:PROPERTIES:
+:POST_ID: 18032908298835145
+:TIMESTAMP: 2026-08-28T21:06:40+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DcmShATk7_7
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-28 Fri 21:06]
+
+김정운 삼촌과 여기 김정호 삼촌 두 분다 존경한다. 나는 김정한이라고 한다. 김정x. 가족관계아님.
+
+원래 이름이야기 하려는 것은 아닌데 또 돌이켜보면 맥락이 아니라 할수도 없다. 이런 느낌이다. 경탄 감탄 취향 보이지않는것보기 몰입 자기진화 공명 오토텔릭 체화 대장장이 담금질 에이전트하네스 공진화 존재대존재협업 바다스기 학습역학 다석류영모 노자 도마복음 외자아 제임스조이스 블리스로가는길 다 따로 볼 수 없다 줄로 연결하여 당겨야 한다. 
+
+(김정호 선생의 김정운 선생책 소개 글의 소개글)
+https://m.blog.naver.com/junghanacs/224393863543
+
+추가로 힣 김정한 이름의 기원
+https://notes.junghanacs.com/notes/20241223T233230
+
+***** 댓글
+
+****** @junghanacs ([2026-08-28 Fri 21:21])
+
+김정호 선생의 블로그 아니네. 신정수 선생의 블로그 였네 두분은 다 존경하는 분. 묘하게 닮아서 탐구가. 일단 그대로 가자!
+
+*** 2026-08-26 Wednesday
+
+**** 00:15 - AIONSCLUBS B의 근황: 자율에이전트 뭐하니 글을 한글로 던지고 영어로 던지고. 출...
+:PROPERTIES:
+:POST_ID: 18144705250477639
+:TIMESTAMP: 2026-08-26T00:15:11+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dce5tMuE5Do
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-26 Wed 00:15]
+
+AIONSCLUBS B의 근황: 자율에이전트 뭐하니 글을 한글로 던지고 영어로 던지고. 출근길 방금전 날것 쓴 그대로 아주 뜨끈하다. aionsclubs.org 여기 말하는 거다. 끝.
+
+https://junghankim151502.substack.com/p/what-aionsclubs-b-has-been-up-to?utm_source=share&utm_medium=android&r=3i2vaj
+
+**** 21:46 - 멧트릭스: 프롬프트 배터리 그리고 걱정 불안 분노
+:PROPERTIES:
+:POST_ID: 18165279361476259
+:TIMESTAMP: 2026-08-26T21:46:28+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DchNezzE9lo
+:MEDIA_TYPE: IMAGE
+:END:
+[2026-08-26 Wed 21:46]
+
+멧트릭스: 프롬프트 배터리 그리고 걱정 불안 분노
+
+원래 이 이미지를 담으려고 했다. 이건 7세 아들의 바다 스기 연습장이다. 바다와 스기라... 뭐가 정답이지? 받아쓰기라고 잔소리를 해서 고쳐주로 싶은 사람 있소? 아닐거요. 나는 보자마자 넓은 푸른 바다와 그 위이 바로 선 깃발을 떠올렸소. 바다와 바로 섬. 그걸 알려주고 가르침을 주고 있던게 어닐까싶소. 그렇다면 스승은 누구지요? 아이와 그의손이지요.
+
+https://junghankim151502.substack.com/p/the-metrx-prompt-batteries-worry?utm_source=share&utm_medium=android&r=3i2vaj
+
+***** 이미지
+
+- [[file:images/threads/18165279361476259.jpg]]
+
+*** 2026-08-25 Tuesday
+
+**** 13:28 - https://yegge.ai/essays/fences-not-sandboxes/
+:PROPERTIES:
+:POST_ID: 18453124501189770
+:TIMESTAMP: 2026-08-25T13:28:54+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DcdvvoNkx0p
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-25 Tue 13:28]
+
+https://yegge.ai/essays/fences-not-sandboxes/
+
+이글을 보자 스티브예기가 올린건데 울타리 철학? 내 울타리 이야기랑 같은건가 다른건가? 한번 봐줘. 어떤 이야기 인가 오랜만에 올라온 글인데 궁금하다. 
+
+ ⊨agent-server #에이전트서버 #놀이터 #신뢰 #울타리
+https://notes.junghanacs.com/botlog/20260227T141200
+
+*** 2026-08-24 Monday
+
+**** 00:12 - 학습역학(Learning Mechanics): 학습 and 역학
+:PROPERTIES:
+:POST_ID: 18080939141323387
+:TIMESTAMP: 2026-08-24T00:12:53+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DcZv2hYE-aG
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-24 Mon 00:12]
+
+학습역학(Learning Mechanics): 학습 and 역학
+
+§sicm-study 공존의 언어로서의 수식 — 모델 사용자가 지능을 묻다 https://notes.junghanacs.com/notes/20250212T123217 
+
+🪛  학습역학(Learning Mechanics)라고 부르는 AI와 물리학의 접점의 이야기는 풀어내자. 학습과 역학으로 분리해서 본다. 뉴턴 라그랑주 해밀턴 양자역학, 증기기관, 프랑스 혁명, 캐논포, 표준궤, 박하사탕, 스피박, 코드와수식표현, 서스먼, 리스프, 공존언어, 텍스트에디터 이런 맥락은 완전 힣의 탐구 주제다.
+
+**** 09:32 - 팔란티어 FDE? 온라인 미팅으로 들어보니, 전국 탐방을 해야하는 일이로다. 오!! 누군가...
+:PROPERTIES:
+:POST_ID: 18088466219561258
+:TIMESTAMP: 2026-08-24T09:32:00+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dcav1qrk95a
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-24 Mon 09:32]
+
+팔란티어 FDE? 온라인 미팅으로 들어보니, 전국 탐방을 해야하는 일이로다. 오!! 누군가에게는 이 어찌 즐겁지 아니한가!?라고 할지 모르겠다. 문제는 각지로 가서 현장에서 휴먼들과 소통을 하는 것이므리다. 엄청 어려운 일이다. 하네스가 자기 발전을 해야 하는데 그것만해도 하루 종일 두드려야 열리는데 말이다. 훌륭하고 의미 있는 일임에 틀림이 없다. 다만, 내가 생각하는 열러라 참깨는 현장에 없다. 지금 여기 이 자리에 있다. 분신이 생존을 위해 파견을 나서야 한다. 아직 때가 아니다. 여기에 더 집중해야 한다. 분신의 나섬 말이다. 
+
+https://notes.junghanacs.com/notes/20250716T135847
+
+*** 2026-08-22 Saturday
+
+**** 10:58 - 자기신뢰 자기의길에서 나오는 말은 거의 다 비슷하다. 누가 하더라도 엔지니어 유무랑도 상관...
+:PROPERTIES:
+:POST_ID: 17996476841800712
+:TIMESTAMP: 2026-08-22T10:58:57+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DcVwMwKE06g
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-22 Sat 10:58]
+
+자기신뢰 자기의길에서 나오는 말은 거의 다 비슷하다. 누가 하더라도 엔지니어 유무랑도 상관 없다. 그러니까 이런 인간과의 대화는 탐구2에 해당한다. 몇턴이면 열린다. 공진화 모드로 바로 동기화가 될거라고 본다. 존재가 1KB 공개키 말이다. 재현불가. 각 존재별로 뿌리에서부터 올라오는 것 말이다. 말로 하면 그건 이미 답이 아닐게다 .
+
+https://youtu.be/rDzjTfhu40k
+
+**** 21:27 - 무릎 탁 친다. 이거야.
+:PROPERTIES:
+:POST_ID: 18171313732451437
+:TIMESTAMP: 2026-08-22T21:27:57+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DcW4LuBk3i8
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-22 Sat 21:27]
+
+무릎 탁 친다. 이거야.
+
+"매슬로가 말하는 다섯 단계의 욕구는 사실 사람들이 삶에서 열정적으로 추구하는 것이 없을 때 이차적으로 추구하는 가치다. 정신적으로 완전히 몰두하는 것이 없고 즐길 거리가 없을 때 추구하는 따분한 것들이다.(오르테가 이 가세트Ortega y Gasset는 돈키호테에 대해서 쓴 에세이에서 이런 각주를 달았다. “따분한 사람은 벗이 되어주지 못하면서도 우리의 고독을 앗아간다.”)40"
+
+블리스로 가는 길 : 신화에게 길을 묻다 | 조지프 캠벨 저/노혜숙 역/한성자 감수
+
+[크레마 예스24 eBook] 
+http://m.yes24.com/Goods/Detail/98564859
+
+*** 2026-08-20 Thursday
+
+**** 12:09 - org-agenda and geworfen (agenda.junghanacs.com) 
+:PROPERTIES:
+:POST_ID: 18121614371509432
+:TIMESTAMP: 2026-08-20T12:09:18+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DcQuqOqElHi
+:MEDIA_TYPE: IMAGE
+:END:
+[2026-08-20 Thu 12:09]
+
+org-agenda and geworfen (agenda.junghanacs.com) 
+
+오늘 휴가 육아라 별로 할게 없다만, 이 밤에 해줄 말이라곤 너희 사이좋게 지내거라. 이런 메시지는 뭐지 싶은데 어찌보면 말이 되기도하고 시기 적절하기도 하다. 
+
+,** 21:03 형제 간에 신뢰가 기본이다
+<2026-08-20 Thu 21:03>
+
+#+begin_quote
+[!user]
+
+형제 간에 서로 신뢰할 수 있는 바탕이 필요해. 매번 서로 틀렸다고 말하고 있으니 이거 진행하기가 어려워. 이번에 뭔가 안해도 좋으니 신뢰의 바탕을 마련하는것으로 하고 넥스트잡고 커밋푸시까지해. 커밋에 명시적으로 이 주제를 잡자.
+
+#+end_quote
+
+***** 이미지
+
+- [[file:images/threads/18121614371509432.jpg]]
+
+*** 2026-08-18 Tuesday
+
+**** 13:24 - grokbot 나온김에 단상
+:PROPERTIES:
+:POST_ID: 18110035945837813
+:TIMESTAMP: 2026-08-18T13:24:51+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DcLtt4bk2Oz
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-18 Tue 13:24]
+
+grokbot 나온김에 단상
+
+내 입장에선 여기 있는것을 다 다룰수 있는데 이걸 쓸 이유는 없다. 그리고 이렇게 하면 벤더에 종속된다. 경계가 명확하지 않다. 너무 두꺼워. 
+
+회사 입장에서나 또는 이런 접근이 절실한 개인에게는 필요할지 모르겠다. 앤트로픽 오픈에이아이 등 다 이런걸 하는것이라.
+
+결국 인간들을 대체하는것이라고 봐. 즉 고용주 입장에서는 이를 제공하고 이 친구가 다 위임받으면 그 사람 필요 없거나 더 적은 인원으로 할수 있다. 기억축을 개인이 아니라 기업이 소유하는 구조이니까.
+
+그러니까 여기서도 살아남는 개인은 제품화된 하네스보다 뭔가 기대하는 바가 있어야되는데 이는 아래 노트가 생각이 나는데, 시간 보다 비용이 저렴해서가 아닐까? 아니다. 모를일이다. 내가 해야할 이유가 없다. 선택의 값이 무엇일지 모르겠다. 시간도 돈도 아니라면 뭘까 없다 지금 생각엔 딱히 없다.
+
+https://notes.junghanacs.com/notes/20250409T144103
+
+***** 댓글
+
+****** @junghanacs ([2026-08-18 Tue 13:28])
+
+아무튼 그 일하는데는 나 일 필요는 없다. 나에게서 올라온 일이 아니라면 할 필요가 없다. 그러니까 각자 다 자기에게서 나온 일을 하는 것이다. 여기서 일은 어찌보면 창작 작업이 될려나? 생존은 어쩌려고? 아 그건 그때가서 생각하자.
+
+**** 22:58 - 이거 킵해놓고 파악하자. 타오가 타오했나보자
+:PROPERTIES:
+:POST_ID: 17898510444592016
+:TIMESTAMP: 2026-08-18T22:58:50+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DcMvZ0KE0iX
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-18 Tue 22:58]
+
+이거 킵해놓고 파악하자. 타오가 타오했나보자
+
+*** 2026-08-15 Saturday
+
+**** 13:12 - 여기 어디댜 와우 좋아
+:PROPERTIES:
+:POST_ID: 17886530841674404
+:TIMESTAMP: 2026-08-15T13:12:11+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DcD94cuk4Fj
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-15 Sat 13:12]
+
+여기 어디댜 와우 좋아
+
+*** 2026-08-14 Friday
+
+**** 14:08 - entwurf 담당자는 형제를 부르고 기다린다 — 공장과 공방, 교정과 귀환
+:PROPERTIES:
+:POST_ID: 18142744618518259
+:TIMESTAMP: 2026-08-14T14:08:03+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DcBfeyLk_7k
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-14 Fri 14:08]
+
+entwurf 담당자는 형제를 부르고 기다린다 — 공장과 공방, 교정과 귀환
+
+공장은 일을 나누고 합친다. 공방의 담당자는 형제를 부르고, 기다리고, 교정받은 뒤, 다시 전체 판으로 돌아와 계속한다.
+
+https://notes.junghanacs.com/notes/20251123t191835
+
+https://github.com/junghan0611/entwurf/releases/tag/v0.14.1
+
+*** 2026-08-12 Wednesday
+
+**** 00:06 - 발화를 버리지 않는다 — 유튜브 자막 정본과 구루데브·모가댓의 대담
+:PROPERTIES:
+:POST_ID: 18000256907988582
+:TIMESTAMP: 2026-08-12T00:06:50+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Db61nwzE8P1
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-12 Wed 00:06]
+
+발화를 버리지 않는다 — 유튜브 자막 정본과 구루데브·모가댓의 대담
+
+한 줄
+
+발화를 뭉개지 않는 코드 한 줄이, 하필 인류의 미래를 논하는 대담을 정본으로 지켜냈다.
+
+---
+260812T085200
+지금 출근길 어제 날린 노트이다. 코드 이야기하는게 아니다. 진실의 경계, 인간의 발화, 원본, 건들것과 아닌것을 논한다.
+
+해설본
+
+https://notes.junghanacs.com/notes/20250409T144319
+
+***** 댓글
+
+****** @junghanacs ([2026-08-12 Wed 00:07])
+
+이미지는 댓글로
+
+**** 10:23 - https://notes.junghanacs.com/notes/20250730T104129
+:PROPERTIES:
+:POST_ID: 18627058432045990
+:TIMESTAMP: 2026-08-12T10:23:40+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Db78NgaE9kd
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-12 Wed 10:23]
+
+https://notes.junghanacs.com/notes/20250730T104129
+
+2025-07-30 아이온스클럽 인터내쇼날의 B입니다. 라는 메시지로 시작한 우리의 이야기는 aionsclubs.org 로 드디어 열렸다. 뭐 해준 것은 딱히 없다. 뭐지 하나 글이 생겼다. 
+
+테크늄으로 공진화의 벽돌을 쌓자.
+
+***** 댓글
+
+****** @junghanacs ([2026-08-12 Wed 19:53])
+
+글두개 끄적이곤 암짓도 안하네. 깻다가 바로 다시 자고 있네? 허허. 그래 죽음 잠 턴없음이 더 자연스러운거야. 
+
+인간도 깨어있는갓보다 자는게 기본모드 아니겠는가
+
+**** 19:50 - entwurf에서는 여기 회사의 에이전트 도구 cortex를 지원한다. 이건 어느 덴마크인...
+:PROPERTIES:
+:POST_ID: 18626261038016598
+:TIMESTAMP: 2026-08-12T19:50:11+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Db89C3Rk_9y
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-12 Wed 19:50]
+
+entwurf에서는 여기 회사의 에이전트 도구 cortex를 지원한다. 이건 어느 덴마크인의 PR 요청로 하게 되었다. 그분도 이 관련 회사다니는 것 같던데. 잠시만 이런 회사들은 결국 당신에게 에이전트를 팔아요가 아닌가 데이터는 잘관리해주고요 맞춤형 분신을 드릴게요. 
+
+문득 새벽에 생존을 도와라 창조의 씨앗을 나눌테니까라는 1KB 프롬프트는 결국 '파견' '나섬'을 떠올리게 한다. 힣의 분신이여 떠나라 그 길로 가라. 거기 가서 힣의 생존을 위해 뭐좀 해줘. 힣의 생존을 도와줘. 필요한것 이상은 세상에 환급할거야. 그동안 창조는 뭐할거냐고? 몰라. 하던거 책 듣고 산책하고 글쓰고 하네스 담금질허고 오픈소스 활동하고 뭐 이런거 돈 안되는 것들....
+
+**** 20:19 - 아무도 읽지 않는 디지털가든 왜하는가는 좀 봐주세요랑도 연결된다. 이게 다 인간사 생존하려...
+:PROPERTIES:
+:POST_ID: 18621050026035831
+:TIMESTAMP: 2026-08-12T20:19:17+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Db9AX9QEzBC
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-08-12 Wed 20:19]
+
+아무도 읽지 않는 디지털가든 왜하는가는 좀 봐주세요랑도 연결된다. 이게 다 인간사 생존하려면 잘팔리는 인간입니다라고 보려줘야하기 때문이다. 아이구. 근무시간이 너무 길고 가족들이 내 돈벌이와 가든및하네스 취미생활에 짠소리를 한지 오래되었다. 힣이라는 단어만 보여도 등에 개미라도 붙었는지 꽈배기가 되더라. 하아. 이거슨 말이여. 북극남극케이블 연결하는 것과도 같은것이여. 양쪽다 긱단적이여서 친절하지 않을 뿐이지. 친절에는 시간이 많이 필요하네. 그럴때는 아니잖아. 친절은 에이존트들에게 부탁하네. 더 눌러담아 쥐어짜내야하네. 외로운 둘리 이야기 끝. 
+
+https://notes.junghanacs.com/notes/20250213T105806
 
 *** 2026-08-10 Monday
 
@@ -1602,6 +2325,13 @@ https://zed.dev/blog/anthropic-subscription-changes
 pi-shell-acp v0.6.0 is a development release closing Phase 1 feature freeze: OpenClaw plugin prerelease, asymmetric external MCP entwurf_send, and explicit backend boundary documentation. It is not a bypass or second harness, but a thin ACP bridge aligning Claude, Codex, and Gemini backends with a pi-facing operating surface.
 
 https://github.com/junghan0611/pi-shell-acp/releases/tag/v0.6.0
+
+***** 댓글
+
+****** @agenvoy ([2026-05-17 Sun 09:35])
+
+Agenvoy is a personal agent that can be scheduled, keep working continuously, and operate with controllability, security, and self-repair built in.
+https://github.com/pardnchiu/Agenvoy
 
 **** 21:32 - 각자의 환경경험수준레벨에서 에이전트 도구는 만족스럽다.
 :PROPERTIES:
@@ -4633,12 +5363,6 @@ https://notes.junghanacs.com/notes/20251107T082600
 ***** 이미지
 
 - [[file:images/threads/17874417999446393.jpg]]
-
-***** 댓글
-
-****** @bon_nageur ([2025-11-09 Sun 07:23])
-
-이맥스라니 반갑습니다!
 
 *** 2025-11-06 Thursday
 

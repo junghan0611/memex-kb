@@ -11,15 +11,15 @@ per-book `mineru/README.md` 로 옮긴다. 이 파일은 "지금 다음 한 걸�
 
 완역·용어집 공개·푸시·릴리즈는 `v2026.12.24` CHANGELOG로 갈무리했다.
 
-- [ ] **booktrans 스킬 개선 패치 — GLG 승인 대기** ← **CURRENT: “반영해” 한마디면 패치 커밋**
-- [ ] **최종 한국어 제목 확정 + `vocabulary_handoff.json` dictcli/andenken 인계** ← **PAUSED: GLG 결정 대기**
+- [x] **booktrans 스킬 개선 패치 6건 반영** — 2026-12-24 승인, 스킬에 dispatch 레시피·플래너 노이즈 판별·사전검색·띄어쓰기 정준 반영
+- [ ] **최종 한국어 제목 확정 + `vocabulary_handoff.json` dictcli/andenken 인계** ← **CURRENT: 다음 책 선정 전에 인계 완료할 것. handoff 파일은 아티팩트 폴더(`…/infinity-full/…/vocabulary_handoff.json`)에 있고 최종 제목 시행은 “The Infinity Machine — 무한 기계”**
 
 # NOW — booktrans 청취판
 
-- **Current**: *The Infinity Machine* 완역 마무리(서론+1–20장+에필로그+감사의 글, 청취판 sha `32c9940b`). 용어집은 공개 자산 `docs/vocabularies/infinity-machine-ko.json`. 아티팩트 폴더(~/repos/3rd/translate-book/tests/.artifacts/infinity-full/…)에 전책 부산물 book.epub/docx/pdf + worker 로그 + handoff 보관.
-- **Next**: ① 스킬 개선 패치 6건 반영 승인(claude -p 레시피·플래너 각주 노이즈 판별법·이름 사전검색 규칙·용어 띄어쓰기 정준·웨이브 시점 참조·빌드 전 통일 패스) ② 최종 제목 확정(시행: “The Infinity Machine — 무한 기계”) ③ handoff 인계. 다음 책 선정도 GLG.
-- **Read**: [booktrans skill](.claude/skills/booktrans/SKILL.md); worker_ch06–20·tail·00intro.log, `vocabulary_handoff.json`, CHANGELOG `v2026.12.24`.
-- **Do not touch**: 번역 본문 공개 리포 첨부(금지 유지), upstream 수정·fork, 기청취 본문 재번역(완료).
+- **Current**: *The Infinity Machine* 완역·릴리즈·스킬 패치까지 마감. 다음 세션의 첫 조치는 위 CURRENT 항목: handoff 파일을 dictcli/andenken 소유자에게 인계하고(책 identity·67용어·결정기록·pending 5건) 최종 한국어 제목을 GLG와 확정해 최종판 메타에 반영한다.
+- **Next**: ① handoff 인계 + 제목 확정 ② 다음 책 선정(GLG) — 새 책은 이번 레시피로 바로 들어간다.
+- **Read**: [booktrans skill](.claude/skills/booktrans/SKILL.md) “Chapter batches” 섹션(갓 반영된 레시피); CHANGELOG `v2026.12.24`.
+- **Do not touch**: 번역 본문 공개 리포 첨부(금지 유지), upstream 수정·fork.
 
 ## PAUSED — earlier calibration checkpoint
 

@@ -242,16 +242,37 @@ worker's assignment; the upstream chunk remains the unit of output, state, and r
    Each worker writes one `output_chunkNNNN.md` and one honest `.meta.json` per assigned chunk,
    then reports and stops. Do not assume a harness's subagent tool picked Sonnet or used
    `claude -p`; report the launch path and model only when observed.
+
+   A dispatch recipe proven on *The Infinity Machine* (2026-12-24, three waves, 140 chunks, zero
+   failed attempts): write each chapter's task to a file in the artifact dir and launch one
+   headless Claude Code per chapter from that directory —
+   `claude -p --model sonnet --permission-mode acceptEdits --allowedTools "Read,Write,Edit,Glob,Grep" < task_chNN.md > worker_chNN.log 2>&1 &`
+   — in waves of five to six workers, waiting for each wave before the next. Give each worker a
+   seam reference: the previous chapter's last source chunk plus its accepted output when it
+   exists (source-only when the wave runs in parallel), and one accepted chapter ending as a
+   Korean style anchor. Add one line to every task: for proper nouns not in glossary.json, first
+   search existing `output_chunk*.md` read-only and reuse an established rendering before
+   inventing one — measured effect: cross-worker name drift fell from 16+ occurrences in the
+   first wave to one in the second.
 3. Check every requested output, heading, footnote reference/definition, and asset/link target;
    spot-check meaning and cross-chapter terms. Record the outputs against the glossary used.
-   For a listening checkpoint GLG can defer glossary decisions: retain the unmerged meta and
-   report it explicitly; resolve it before the next wave. Do not block delivery on vocabulary
-   work alone or mark pending feedback consumed.
+   Triage planner flags instead of chasing them: a term whose only occurrences in a chunk are
+   footnote citation lines kept in English per convention flags `glossary_term_mismatch` forever.
+   Classify each flagged occurrence as footnote-citation (expected noise) or prose (real drift;
+   fix the output and re-record). Resolve the fresh wave's real drifts **before** building the
+   delivery EPUB, not after GLG has listened. For a listening checkpoint GLG can defer glossary
+   decisions: retain the unmerged meta and report it explicitly; resolve it before the next wave.
+   Do not block delivery on vocabulary work alone or mark pending feedback consumed.
 4. If the full upstream manifest is incomplete, build a clearly labeled partial EPUB from only
    the verified outputs with Pandoc (`--to=epub3`, `--toc`, `--metadata=lang:ko`). Verify the
    chapter TOC and footnotes in the package and run `epubcheck`. Do not fill unfinished chunks
    with English or rewrite the full manifest to make the build pass. Preserve upstream's full-book
    build path for the finished book. The phone reader supplies TTS; no audio export is required.
+
+When `apply-merge` canonicalizes a term whose target differs from existing accepted outputs only
+in spacing (기계 학습 vs 기계학습), count the renderings across outputs first and flip the canonical
+toward the dominant existing rendering instead of editing accepted text; keep Korean technical
+compounds no-space unless the accepted prose says otherwise (강화학습, 기계학습).
 
 The partial EPUB is for GLG to listen to, not permission to start the next batch. Keep source,
 translation, and feedback private; leave the upstream checkout unmodified.

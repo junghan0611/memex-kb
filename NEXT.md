@@ -14,12 +14,19 @@ per-book `mineru/README.md` 로 옮긴다. 이 파일은 "지금 다음 한 걸�
 - [x] **1–10장 청취판 EPUB 전달** — EPUBCheck 0경고, 목차 10개, 각주 312쌍, sha256 `4e90d340…`
 - [x] **11–20장+에필로그+감사의 글 소넷 dispatch** — 100청크 2웨이브(6+5), 7분 소요
 - [x] **본문 전체 EPUB 전달** — `~/sync/man/shares/infinity-machine-ko-full.epub` 454K, EPUBCheck 0, TOC 22항목, 각주 633쌍, sha256 `d364f649…`
-- [ ] **일괄 변환·최종판 논의** ← **CURRENT: GLG 청취 피드백 + 스코프 결정 대기**
+- [x] **GLG 최종 스코프 결정 수령** — 서론 포함·1–5 통일 승인·merge_and_build 시험·워터마크 제거·기계학습 유지
+- [x] **서론(chunk0003–0006, `# 들어가며`) 소넷 번역·기록** — 각주 [^1]–[^6] 포함 무결
+- [x] **워터마크 23곳 제거 + 1–5 통일 4곳 적용** — 재기록 24+4청크 (14:14판 full.epub은 스테일 되어 shares에서 제거)
+- [x] **merge_and_build 전책 빌드 시험 PASS** — 234파일 merge → docx/epub/pdf 전 OK(Calibre book.epub EPUBCheck 0). 미번역 구간은 preserve_sections 시맨텍 원문 복사(0001–0002, 0183–0234, run_state 미기록 — 번역 아님)
+- [x] **최종 청취판 전달** — `~/sync/man/shares/infinity-machine-ko-final.epub` 464K, EPUBCheck 0, TOC 23항목, 각주 619쌍, 워터마크 0, sha256 `32c9940b…`
+- [x] **용어집 공개 커밋** — `290c18b` `docs/vocabularies/infinity-machine-ko.json` 67용어 (로컬, 푸시 대기)
+- [ ] **booktrans 스킬 개선 패치 — GLG 승인 대기** ← **CURRENT**
+- [ ] **푸시·최종 제목 확정** ← **PAUSED: GLG 결정 대기**
 
 # NOW — booktrans 청취판
 
-- **Current**: 본문 전체(제1–20장·에필로그·감사의 글, chunk0007–0182) 완역·기록·병합 완료. 용어집 67용어, `vocabulary_handoff.json` 생성(dictcli/andenken 건널 용어+결정기록+pending 5건). 서론(chunk0003–0006)·종이책 중복 총람 Notes(0183–0205)·색인(0206–0232)은 의도적 미번역. 1–5장 실 필자는 코디(pi-durable) subagent gpt-6.2-sol(소넷 직접분은 캘리브레이션 0007만), 6장부터 전부 소넷 `claude -p`.
-- **Next**: GLG 청취 후 ① 서론·Notes·색인 스코프 결정 ② 1–5장 본문 4곳 통일(싱귤래리티→특이점 정상회의, chunk0030×2/0033/0036) 승인 ③ 최종판 경로(pandoc 부분판 레시피 유지 vs upstream merge_and_build 전책 빌드) ④ 워터마크·을짓 표현 등 pending 5건 ⑤ booktrans 스킬 개선 패치 반영.
+- **Current**: 완역 마무리. 청취판=`infinity-machine-ko-final.epub`(pandoc, 서론 포함, 워터마크 0, sha `32c9940b`). 정식 전책 부산물=아티팩트 폴더 book.epub/docx/pdf(Calibre). 제목은 시행 “The Infinity Machine — 무한 기계”(title.txt) — 최종 한국어 제목 미정. 1–5장 실 필자는 코디(pi-durable) subagent gpt-6.2-sol, 6장·서론부터 전부 소넷 `claude -p`.
+- **Next**: ① 스킬 개선 패치 6건 반영 승인(claude -p 레시피·플래너 각주 노이즈 판별법·이름 사전검색 규칙·용어 띄어쓰기 정준·웨이브 시점 참조·빌드 전 통일 패스) ② glossary 커밋 푸시 여부 ③ 최종 제목 확정 ④ `vocabulary_handoff.json` dictcli/andenken 인계.
 - **Read**: [booktrans skill](.claude/skills/booktrans/SKILL.md); 이번 세션 worker_ch06–20·tail.log, verify 스크립트, `vocabulary_handoff.json`.
 - **Do not touch**: 1–5장 기청취 본문의 무허가 재번역, 공개 릴리즈에 책/번역 첨부, upstream 수정·fork.
 

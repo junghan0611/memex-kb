@@ -10,15 +10,18 @@ per-book `mineru/README.md` 로 옮긴다. 이 파일은 "지금 다음 한 걸�
 # RAIL — 현재 좌표
 
 - [x] **장 단위 배정으로 1–5장 검토용 EPUB 생성** — 목차·각주·EPUBCheck 통과
-- [ ] **휴대폰 리더 청취 피드백 반영** ← **CURRENT: GLG 피드백 대기**
-- [ ] **다음 장 배정** ← **PAUSED: 피드백·미병합 용어 관찰 검토 전에는 확장하지 않음**
+- [x] **1–5장 청취 피드백 수령(긍정) + 6–10장 소넷 dispatch** — 2026-12-24, `claude -p` 워커 5개 병렬
+- [x] **1–10장 청취판 EPUB 전달** — EPUBCheck 0경고, 목차 10개, 각주 312쌍, sha256 `4e90d340…`
+- [x] **11–20장+에필로그+감사의 글 소넷 dispatch** — 100청크 2웨이브(6+5), 7분 소요
+- [x] **본문 전체 EPUB 전달** — `~/sync/man/shares/infinity-machine-ko-full.epub` 454K, EPUBCheck 0, TOC 22항목, 각주 633쌍, sha256 `d364f649…`
+- [ ] **일괄 변환·최종판 논의** ← **CURRENT: GLG 청취 피드백 + 스코프 결정 대기**
 
 # NOW — booktrans 청취판
 
-- **Current**: 1–5장 부분 EPUB을 전달했다. 표본 교차검토에서 의미 반전은 발견하지 못했으나 전수 검토와 기기 청취는 미완료다.
-- **Next**: GLG의 원본 입수 경로 및 휴대폰 청취 피드백을 확인한다. 용어 혼용과 각주 낭독은 필요한 것만 고친 후 다시 EPUBCheck를 돌린다. 부분 EPUB/번역/검토 메타는 비공개 작업 폴더에 남긴다.
-- **Read**: [booktrans skill](.claude/skills/booktrans/SKILL.md), “Chapter batches for an early listening EPUB”; 이번 세션의 전달 경로와 교차검토.
-- **Do not touch**: 미승인 다음 장, 공개 릴리즈에 책/번역 첨부, 기존 용어 관찰 자동 병합.
+- **Current**: 본문 전체(제1–20장·에필로그·감사의 글, chunk0007–0182) 완역·기록·병합 완료. 용어집 67용어, `vocabulary_handoff.json` 생성(dictcli/andenken 건널 용어+결정기록+pending 5건). 서론(chunk0003–0006)·종이책 중복 총람 Notes(0183–0205)·색인(0206–0232)은 의도적 미번역. 1–5장 실 필자는 코디(pi-durable) subagent gpt-6.2-sol(소넷 직접분은 캘리브레이션 0007만), 6장부터 전부 소넷 `claude -p`.
+- **Next**: GLG 청취 후 ① 서론·Notes·색인 스코프 결정 ② 1–5장 본문 4곳 통일(싱귤래리티→특이점 정상회의, chunk0030×2/0033/0036) 승인 ③ 최종판 경로(pandoc 부분판 레시피 유지 vs upstream merge_and_build 전책 빌드) ④ 워터마크·을짓 표현 등 pending 5건 ⑤ booktrans 스킬 개선 패치 반영.
+- **Read**: [booktrans skill](.claude/skills/booktrans/SKILL.md); 이번 세션 worker_ch06–20·tail.log, verify 스크립트, `vocabulary_handoff.json`.
+- **Do not touch**: 1–5장 기청취 본문의 무허가 재번역, 공개 릴리즈에 책/번역 첨부, upstream 수정·fork.
 
 ## PAUSED — earlier calibration checkpoint
 

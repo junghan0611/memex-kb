@@ -559,30 +559,27 @@ cmd_para_splits() {
     run_cmd "python3 scripts/detect_para_splits.py --content-list '${cl}' --corrections 'scripts/corrections/${book}.json' $*"
 }
 
-# ── MinerU (VLM, 원격 vLLM) — 충실 전사 + 수식/그림 추출 ──────────────
+# ── MinerU 4.x — 충실 전사 + 수식/그림 추출 (로컬 CPU) ─────────────────
 #
-# 추론은 gpu2i RTX 5080의 vLLM이 한다(served-name: mineru). 로컬은 얇은 클라이언트.
-# - 서버: nixos 담당이 gpu2i tmux로 vllm 0.11.2 서빙 (MinerU2.5-Pro-2605-1.2B).
-# - thinkpad는 10G망 직접 못 닿아 SSH 터널로 붙는다(자동 보장).
-# - 로컬 NixOS 우회: PYTHONPATH 제거(nix Pillow 충돌) + opencv-python-headless.
-#   추론이 원격이라 로컬엔 torch/CUDA/triton 불필요(클라 venv ~480M).
-# 설치: nix develop --command uv sync --directory mineru-client
-#       그 뒤 opencv-python → headless 로 교체(uv pip).
+# VLM(MinerU2.5-Pro-2605-1.2B GGUF, llama.cpp)과 소형 ONNX 모델이 모두 이 기계에서 돈다.
+# 모델은 첫 실행 때 ~/.mineru 로 내려받는다(~1.4G). gpu2i 서버는 더 쓰지 않는다(2026-12-29).
+# OpenAI 호환 VLM 서버가 따로 있으면 MINERU_SERVER_URL 로 넘길 수 있다.
+# 로컬 NixOS 우회: PYTHONPATH 제거(nix Pillow 충돌) + opencv-python-headless.
 
 MINERU_VENV="mineru-client/.venv"
-MINERU_NIXLD="/run/current-system/sw/share/nix-ld/lib"
-MINERU_TUNNEL_HOST="${MINERU_TUNNEL_HOST:-gpu2i}"   # ssh alias (ProxyJump 포함)
-MINERU_PORT="${MINERU_PORT:-30000}"
+MINERU_SERVER_URL="${MINERU_SERVER_URL:-}"   # 비우면 로컬 추론
 
 cmd_mineru_setup() {
     # DESC: MinerU 클라이언트 설치(재현). uv sync 한 번 — opencv는 pyproject override로 headless 자동.
     # USAGE: mineru-setup
-    # NOTE: 추론 원격이라 로컬 torch/CUDA/vLLM 불필요. venv ~480M.
+    # NOTE: torch/CUDA/vLLM 불필요. venv ~700M + 첫 파싱 때 소형 ONNX 모델 다운로드.
+    # NOTE: nix 채널이 올라 .venv 파이썬이 GC 되면 이 명령으로 재생성한다.
     ensure_project_dir
-    run_cmd "nix develop --command uv sync --directory mineru-client"
+    # 관리형 CPython 금지 — nix 채널 파이썬에 붙인다(이중 저장 방지).
+    run_cmd "nix develop --command bash -c 'UV_PYTHON_DOWNLOADS=never uv sync --directory mineru-client --python \"\$(command -v python3)\"'"
     info "임포트 검증..."
     # LD_LIBRARY_PATH = flake shellHook 의 MINERU_LD_LIBRARY_PATH (manylinux 런타임 라이브러리).
-    if nix develop --command bash -c 'env -u PYTHONPATH LD_LIBRARY_PATH="$MINERU_LD_LIBRARY_PATH" mineru-client/.venv/bin/python -c "import cv2, magika"' 2>/dev/null; then
+    if nix develop --command bash -c 'env -u PYTHONPATH LD_LIBRARY_PATH="$MINERU_LD_LIBRARY_PATH" mineru-client/.venv/bin/python -c "import cv2, mineru.parser"' 2>/dev/null; then
         success "mineru 클라이언트 준비됨. 사용: ./run.sh mineru-parse <pdf>"
     else
         error "임포트 실패. flake MINERU_LD_LIBRARY_PATH 또는 opencv-headless 확인"
@@ -591,32 +588,31 @@ cmd_mineru_setup() {
 }
 
 cmd_mineru_parse() {
-    # DESC: PDF/이미지 → Markdown+LaTeX+그림추출 (MinerU VLM, 원격 gpu2i 5080)
-    # USAGE: mineru-parse <INPUT.pdf|DIR> [OUTPUT_DIR]
-    # EXAMPLE: mineru-parse scanpdf/물질생명인간001.pdf mineru-client/out
-    # ENV: MINERU_TUNNEL_HOST(기본 gpu2i) MINERU_PORT(기본 30000)
-    # NOTE: 터널 자동 보장. 클러스터 내부(192.168.2.x)면 MINERU_TUNNEL_HOST 비우고 직접 URL도 가능.
+    # DESC: PDF/이미지 → Markdown+LaTeX+그림추출 (MinerU 4.x, 로컬 CPU, 쪽당 ~1분)
+    # USAGE: mineru-parse <INPUT.pdf|DIR> [OUTPUT_DIR] [--pages 1-5] [--tier standard|advanced]
+    # EXAMPLE: mineru-parse scanpdf/물질생명인간001.pdf mineru-client/out --pages 1-20
+    # ENV: MINERU_SERVER_URL(선택) = OpenAI 호환 VLM 서버. 비우면 로컬.
+    # NOTE: 책 한 권은 몇 시간 걸린다 → tmux 에서. 산출물 배치·한글 제약은 scripts/mineru_parse.py 참조.
     ensure_project_dir
     local input="${1:?입력 PDF/이미지/디렉토리 필요}"
-    local outdir="${2:-mineru-client/out}"
-    if [[ ! -x "${MINERU_VENV}/bin/mineru" ]]; then
-        error "mineru 클라이언트 없음. 설치: nix develop --command uv sync --directory mineru-client (이후 opencv-headless 교체)"
+    shift
+    local outdir="mineru-client/out"
+    if [[ $# -gt 0 && "$1" != --* ]]; then outdir="$1"; shift; fi
+    # -x 는 깨진 심볼릭링크(채널 이관 뒤 GC 된 파이썬)도 걸러낸다
+    if [[ ! -x "${MINERU_VENV}/bin/python" ]]; then
+        error "mineru 클라이언트 없음/깨짐. 설치: ./run.sh mineru-setup"
         return 1
     fi
-    # 터널 보장: localhost:PORT 헬스 안 되면 ssh -fN 으로 띄운다
-    if ! curl -sf -m 3 "http://localhost:${MINERU_PORT}/health" >/dev/null 2>&1; then
-        info "터널 띄움: localhost:${MINERU_PORT} → ${MINERU_TUNNEL_HOST}:${MINERU_PORT}"
-        ssh -fN -o ExitOnForwardFailure=yes -L "${MINERU_PORT}:localhost:${MINERU_PORT}" "${MINERU_TUNNEL_HOST}" || {
-            error "터널 실패. ssh ${MINERU_TUNNEL_HOST} 확인"; return 1; }
-    fi
-    # mineru 바이너리를 nix develop 안에서 실행 → flake 의 MINERU_LD_LIBRARY_PATH 상속(manylinux 런타임 라이브러리).
-    run_cmd "nix develop --command bash -c 'env -u PYTHONPATH LD_LIBRARY_PATH=\"\$MINERU_LD_LIBRARY_PATH\" ${MINERU_VENV}/bin/mineru -p \"\$1\" -o \"\$2\" -b vlm-http-client -u \"\$3\"' _ '${input}' '${outdir}' 'http://localhost:${MINERU_PORT}'"
+    # nix develop 안에서 실행 → flake 의 MINERU_LD_LIBRARY_PATH 상속(manylinux 런타임 라이브러리).
+    nix develop --command bash -c 'env -u PYTHONPATH LD_LIBRARY_PATH="$MINERU_LD_LIBRARY_PATH" "$@"' _ \
+        "${MINERU_VENV}/bin/python" "${SCRIPTS_DIR}/mineru_parse.py" "${input}" "${outdir}" \
+        --server-url "${MINERU_SERVER_URL}" "$@"
 }
 
 # ── DeepSeek-OCR (VLM, 원격 vLLM) — OCR 다엔진 비교 (이슈 #3) ──────────
 #
 # 추론은 gpu1i RTX 5080의 vLLM(served-name: deepseek-ocr, OpenAI 호환)이 한다.
-# MinerU(gpu2i:30000)와 대칭이되, DeepSeek는 content_list.json을 안 준다 —
+# MinerU 와 대칭이되, DeepSeek는 content_list.json을 안 준다 —
 # grounding 모드의 label[[bbox]] 시맨틱 블록으로 구조를 부분 복원해 MinerU 호환 md를 만든다.
 # 클라이언트는 scripts/deepseek_ocr_client.py (PyMuPDF + urllib, 로컬 torch 불필요).
 
@@ -817,6 +813,13 @@ cmd_env_check() {
         error "gh: 설치되지 않음"
     fi
 
+    echo -e "\n${BOLD}[MinerU]${NC}"
+    if [[ -x "${MINERU_VENV}/bin/python" ]]; then
+        success "mineru-client venv: $("${MINERU_VENV}/bin/python" --version)"
+    else
+        warn "mineru-client venv: 없음/깨짐 → run.sh mineru-setup"
+    fi
+
     echo -e "\n${BOLD}[Threads API]${NC}"
     if [[ -f "${CONFIG_DIR}/.env" ]] && grep -q "THREADS_ACCESS_TOKEN=." "${CONFIG_DIR}/.env" 2>/dev/null; then
         success "THREADS_ACCESS_TOKEN: 설정됨"
@@ -829,7 +832,7 @@ cmd_env_check() {
             local days
             days=$(( ( $(date -d "${expires}" +%s) - $(date -d "$(date +%F)" +%s) ) / 86400 ))
             if (( days < 0 )); then
-                error "토큰 만료일 경과: ${expires} ($(( -days ))일 지남) → run.sh threads-token-refresh"
+                error "토큰 만료일 경과: ${expires} ($(( -days ))일 지남) → 갱신 불가, 단기 토큰 재발급 후 run.sh threads-token-exchange"
             elif (( days <= 14 )); then
                 warn "토큰 만료 임박: ${expires} (${days}일 남음) → run.sh threads-token-refresh"
             else

@@ -50,10 +50,10 @@ memex-kb is useful when you want to:
 | `templates/presentation-pptx/` | **org2pptx**: inject Org-mode content into an existing PPTX template while preserving layout/design |
 | `proposal-pipeline/` | Google Docs → Markdown → Org-mode → ODT/DOC proposal workflow |
 | `.claude/skills/syndicate/` + `scripts/syndicate.py` / `./run.sh syndicate` | **ROSSE syndication** (issue #4): one garden canonical note → one copy-paste bundle per surface (raw / full / summary classes) for Facebook, LinkedIn, Naver Blog, Tistory, Threads, X, Bluesky, Instagram. Copy-paste / browser-Claude first, not full API automation |
-| `.claude/skills/scanbook/` | Repo-local operating manual for scanned-book work. New agents should read this first for MinerU server checks, per-book config, correction strategy, and EPUB gotchas |
+| `.claude/skills/scanbook/` | Repo-local operating manual for scanned-book work. New agents should read this first for MinerU usage, per-book config, correction strategy, and EPUB gotchas |
 | [`booktrans` skill](.claude/skills/booktrans/SKILL.md) | Foreign-language books → private Korean EPUBs, with chapter-sized translation assignments and phone-reader listening checks |
 | [`org-rendering` skill](.claude/skills/org-rendering/SKILL.md) | Shared Org rendering rules for extracted PDF, EPUB, and HTML, including footnotes, figures, and indexes |
-| `./run.sh mineru-setup` / `mineru-parse` | Scanned PDF → MinerU VLM Markdown + `content_list.json` + images, using the remote gpu2i vLLM server through an SSH tunnel |
+| `./run.sh mineru-setup` / `mineru-parse` | Scanned PDF → MinerU 4.x Markdown + `content_list.json` + images, on the local CPU (about 1 min/page) |
 | `scripts/mineru2org.py` + `scripts/corrections/*.json` | MinerU Markdown → clean Org: structure recovery, footnotes, images, LaTeX, EPUB metadata, and book-specific corrections |
 | `./run.sh diff-review` | Engine-agnostic QA helper for comparing two transcriptions and surfacing only conflicts |
 | `./run.sh org2epub-build` | Org → clean **EPUB 3.0** using the maintained local `~/repos/gh/ox-epub` fork directly; supports images, LaTeX→SVG math, tables, footnotes, TOC, Korean, and `epubcheck` validation |
@@ -88,7 +88,7 @@ memex-kb/
 │   ├── md_to_gdocs_html.py
 │   ├── mineru2org.py
 │   └── naver_blog_crawler.py
-├── mineru-client/                 # Thin local client for remote gpu2i MinerU vLLM
+├── mineru-client/                 # Local MinerU 4.x environment (CPU, no GPU server)
 ├── templates/
 │   ├── arxiv-acm/
 │   ├── presentation/

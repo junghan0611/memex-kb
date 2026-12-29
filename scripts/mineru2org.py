@@ -787,6 +787,11 @@ def merge_paragraphs(md: str, content_list: list, struct: dict,
                 continue
             joint = tail + "\n\n" + head
             n = md.count(joint)
+            if n == 0:
+                # MinerU 4.x 는 쪽 경계 문단을 스스로 잇지만 한글도 항상 공백으로 잇는다
+                # ("생각하 는"). 이미 이어진 자리도 같은 규칙으로 이음새를 바로잡는다.
+                joint = tail + " " + head
+                n = md.count(joint)
             if n != 1:                          # 0=텍스트 불일치, 2+=모호 → 봉합 안 함
                 merges.append(f"MISS(n={n})     {label}")
                 miss += 1

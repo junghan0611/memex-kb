@@ -1,6 +1,6 @@
 ---
 name: scanbook
-description: "Turn a scanned Korean book PDF into a clean EPUB via the MinerU→post-process→org→ox-epub pipeline in ~/repos/gh/memex-kb. Use when working on any book under scanpdf/work/<book>/ — parsing a scan with MinerU, writing/extending a book correction config, fixing OCR misreads, reconstructing heading/footnote/paragraph structure, merging page-split paragraphs, building or validating the EPUB, or starting a NEW book (e.g. 물리학강의, 물리의정석, 자연철학강의, 인공지능시대). Triggers: 'scanbook', 'mineru', '물리학강의', '스캔책', '스캔북', 'epub 만들', 'epub 빌드', 'mineru-parse', 'mineru2org', '책 전사', 'OCR 책', 'org2epub', '용어집 만들', 'diff-review', 'para-splits', '문단 잘림', '문단 봉합', '감독형 봉합'. This skill carries the tribal knowledge run.sh and docs cannot: the remote GPU dependency, the correction strategy, the paragraph-merge judgment, and the hard-won gotchas."
+description: "Turn a scanned Korean book PDF into a clean EPUB via the MinerU→post-process→org→ox-epub pipeline in ~/repos/gh/memex-kb. Use when working on any book under scanpdf/work/<book>/ — parsing a scan with MinerU, writing/extending a book correction config, fixing OCR misreads, reconstructing heading/footnote/paragraph structure, merging page-split paragraphs, building or validating the EPUB, or starting a NEW book (e.g. 물리학강의, 물리의정석, 자연철학강의, 인공지능시대). Triggers: 'scanbook', 'mineru', '물리학강의', '스캔책', '스캔북', 'epub 만들', 'epub 빌드', 'mineru-parse', 'mineru2org', '책 전사', 'OCR 책', 'org2epub', '용어집 만들', 'diff-review', 'para-splits', '문단 잘림', '문단 봉합', '감독형 봉합'. This skill carries the tribal knowledge run.sh and docs cannot: the local MinerU constraints, the correction strategy, the paragraph-merge judgment, and the hard-won gotchas."
 user_invocable: true
 ---
 
@@ -8,7 +8,7 @@ user_invocable: true
 
 Repo: `~/repos/gh/memex-kb`. Book data + outputs live in the **nested private repo**
 `scanpdf/` (Forgejo `glg-bot/scanpdf`). This skill is the operating surface; `run.sh`
-covers the *local* commands, this file covers the rest (remote GPU server, per-book config,
+covers the commands, this file covers the rest (per-book config,
 correction + paragraph-merge judgment, gotchas).
 
 Mental model: **MinerU lays down ~95% (chars + layout). The last 5% is judgment** — char
@@ -18,45 +18,45 @@ never by blind blanket automation.
 ## Pipeline
 
 ```
-PDF ──①MinerU VLM (REMOTE gpu2i)──▶ md + content_list.json + images/
+PDF ──①MinerU 4.x (local CPU)────▶ md + content_list.json + images/
     ──②mineru2org.py (post-process)─▶ clean .org  (headings/footnotes/eq/images
     │                                  + corrections + supervised paragraph-merge)
     ──③ox-epub──────────────────────▶ .epub (epubcheck 0/0/0)
     QA: ④diff-review · para-splits        config: ⑤scripts/corrections/<book>.json
 ```
 
-- **Stage ① is the only non-local part**, not fully expressible in `run.sh`.
+- Everything runs on this machine. No GPU server (gpu2i dropped 2026-12-29).
 - vision/Opus full transcription is **retired**. Do not spin Opus agents on page images.
 - Two classes of last-5% work, each with a detect→supervise tool:
   - char misreads → `corrections/<book>.json` (`safe_regex`/`literal`/`candidate_regex`)
   - page-split paragraphs → `para-splits` detector + supervised merge (§Paragraph splits)
 
-## ⚠️ Stage ① — remote MinerU server (run.sh can't own this)
+## Stage ① — MinerU 4.5.6 on local CPU
 
-Inference runs on **gpu2i** (RTX 5080), a vLLM server serving `MinerU2.5-Pro` on port 30000.
-This is **nixos 담당's domain** — a tmux session, not a memex-kb artifact.
-
-```bash
-ssh gpu2i 'tmux ls | grep mineru-vllm'    # alive? do this FIRST every parse session
-# Missing → it is down. Ask GLG/nixos to bring it up. Do NOT start the vLLM from here.
-```
-
-- `run.sh mineru-parse` **auto-tunnels** `localhost:30000 → gpu2i:30000`; only needs the
-  server already running. Health = `curl -sf localhost:30000/health` (vLLM returns 200 with
-  empty body — the `-sf` exit code is truth, not the empty output).
-- Client install (one-time): `./run.sh mineru-setup` (uv sync; opencv-headless override).
-  The client (`mineru-client/`) is a thin http-client; weights live on gpu2i.
-- A 261-page book parses in **~3 min**. Background it for big books.
+- Install or repair: `./run.sh mineru-setup`. Re-run it when a nix channel bump breaks the venv
+  (`env-check` reports this).
+- Speed: **~1 min/page** (measured: 7 body pages in 417 s). A whole book takes hours, so run it in
+  tmux, in `--pages` ranges with a separate OUTPUT_DIR per range; a failed run saves nothing.
+- **Korean is read by the VLM only.** MinerU 4's small OCR (PP-OCRv6 `ch`) drops Hangul entirely, so
+  `scripts/mineru_parse.py` allows only `standard`/`advanced` and pins `ocr_mode=ocr`. Never use `basic`.
+- MinerU 4 joins page-split paragraphs itself, always with a space (`생각하 는`). The merge pass in
+  `mineru2org.py` repairs those seams, so keep `paragraph_merge` enabled for new books.
+- Finished books were parsed with 3.2.1 and their corrections match that output. Do not re-parse them.
+- If local speed is not enough, a paid API is the fallback, low priority. No provider is chosen.
 
 ```bash
 ./run.sh mineru-parse scanpdf/<book>001.pdf mineru-client/out
 # → out/<book>001/vlm/{<book>001.md, _content_list.json, images/}
 # MOVE useful artifacts under scanpdf/ for commit (Forgejo):
 #   <book>001.md, _content_list.json, images/ → scanpdf/work/<book>/mineru/
-#   DROP heavy *_origin.pdf / *_layout.pdf / *_model.json / *_middle.json
+#   DROP heavy *_middle.json
 ```
 
-## OCR engine choice — 4 engines, **model layer vs tool layer** (measured 2026-06)
+## OCR engine choice — **model layer vs tool layer** (measured 2026-06, historical)
+
+> **Decision (GLG, 2026-12-29): MinerU local is the engine. Upstage is not used.** The comparison
+> below ran against remote GPU servers and MinerU 3.2.1. Read it for how engines fail on Korean,
+> not as a list of available services.
 
 The single most important frame: an engine is **two layers**. Compare *within* a layer.
 
@@ -75,31 +75,12 @@ The single most important frame: an engine is **two layers**. Compare *within* a
 | spacing 공백비율 | 정상 | **0.12 붕괴** | 0.21 | 0.23 | 0.22 | **0.242 정상** |
 | 한국어 글자 | mosaic/焮 환각 | 보통(mobile-rec) | 우수 | 우수 | **최악 + 한자환각(磊嚣螽)** | **최상 · 텍스트층 환각 0**(물리학강의 샘플 한정) / **chart path 환각 확인** |
 
-> ⚠️ **이 표는 "2026-06-06 기록 기반 상대비교 + Upstage 1차 스크리닝"이다.** 앞 5열은 2026-06-06
-> 기록 인용이고 raw artifact 가 없다(정량 재현성 debt, 재측정은 `deferred` — `NEXT.md` 6번).
-> 정량 순위로 인용하지 말 것.
+> ⚠️ 이 표는 2026-06/07 기록의 상대비교이고 raw artifact 가 없다. 정량 순위로 인용하지 말 것.
+> Upstage 원자료는 `scanpdf/work/물리학강의/upstage/README.md`, 서사는 봇로그 `20260606T130306`.
 >
-> **gold 대조 진행분(2026-07-30)**: `물질생명인간` 1~4장 vision 전사 합본을 기준으로 Upstage vs
-> MinerU 정량 CER 산출 완료 — 단 이건 **vision silver 기준**이지 adjudicated 아니다. 그리고 그
-> 과정에서 `diff_review` 정규화 비대칭 4종을 발견해 고쳤다(그전 숫자는 전부 무효). 계측 규칙은
-> `scripts/diff_review.py` 의 "대칭 원칙" 주석이 SSOT, 정량 CER 은 `./run.sh cer-eval`.
-> **projection 3종을 함께 볼 것 — 각주 포함 여부로 순위가 뒤집힌다.**
->
-> 채택 판정 = **GitHub 이슈 #5**(체크리스트 SSOT), 포인터는 `NEXT.md`. 서사·판단 근거는
-> 봇로그 `20260606T130306`.
-
-**★ Upstage Document Parse (2026-07-30 측정, 6번째 엔진, 관리형 API)** — `POST /v1/document-digitization`,
-`model=document-parse`(→`document-parse-260128`), `ocr=force`, `base64_encoding=["figure"]`. 17p **12.4s**
-(0.73s/p). 키 = `~/.env.local`의 `UPSTAGE_API_KEY`(출력 금지). **글자 층 6엔진 중 1위**: 다섯 엔진이
-*서로 다르게* 깨먹던 고유명사(톰슨·돌턴·슈뢰딩거·찐빵)를 **전부 맞힌 유일 엔진**, MinerU 한자환각
-4건 자리 정확(`꺌岁月을`→`꿰뚫을`). **단 구조 층은 base 불가**: ① 수식 평문화 + `heading1` 오분류
-(문서상 `equation` 카테고리는 LaTeX 지원 → 기능부재 아닌 **분류 실패**), ② 2단 캡션이 본문 문장
-**한가운데를 가름**(`과학의 아버`+`그림 5-1: 돌턴`+`지라고`) — `caption` 카테고리 0건, ③ **인쇄 줄바꿈
-그대로 보존**(432줄 중 306 지점 어절 분할, `데카르\n트는` → grep 오판 유발; 단 한국어는 붙임표가 없어
-공백 없이 join 하면 대개 복원 = 후처리 흡수 가능), ④ heading1 오탐 7건 중 5건(본문조각·수식·캡션).
-`mode=enhanced`는 **구조 개선 0**(카테고리·오탐 동일), 대신 figure에 **영문 VLM 설명** 부착(텍스트
-12.8k→23.5k) — 정본 금지, 검색색인/alt 용도. 원자료 = `scanpdf/work/물리학강의/upstage/README.md`.
-입력 포맷에 **HWP/HWPX 포함**(미측정, 후속 대상).
+> 정량 CER 은 `./run.sh cer-eval`. `물질생명인간-epub.org` 는 **vision silver** 지 absolute gold 가
+> 아니다. 사람이 쪽 이미지로 판정한 구간만 adjudicated 라 부른다. projection 3종을 함께 볼 것
+> (각주 포함 여부로 순위가 뒤집힌다). 정규화 규칙은 `scripts/diff_review.py` "대칭 원칙" 주석이 SSOT.
 
 **Measured on 물리학강의 5강 (PDF p121–137).** Proper-noun failures **DON'T overlap** —
 this is the key: 톰슨 = MinerU `톈슨`(+mosaic환각)·Paddle 4변형·PP `통슨`·GLM `통속` / **DeepSeek ✓**;
@@ -114,33 +95,17 @@ this is the key: 톰슨 = MinerU `톈슨`(+mosaic환각)·Paddle 4변형·PP `�
 - **도구 모드** (PaddleX `/layout-parsing`, gpu3i:8119, `ppstructure_client.py --url …:8119`):
   **모델+도구 동시** — 텍스트 우수+띄어쓰기 보존(0.202)+asset 12개+구조 9종(vision_footnote/
   display_formula/reference_content). 돌턴·볼츠만·굽은 ✓(GLM/DeepSeek/MinerU가 깨먹은 곳 맞힘).
-  약점: 느림(8.5s/p), 톰슨→통슨. **현 시점 단일 최강 base.**
+  약점: 느림(8.5s/p), 톰슨→통슨. 당시 측정으론 단일 최강 base 였다(GPU 서버 필요).
 
-**현재 최선 (decision rule, the method):**
-- **Tool base = PaddleOCR-VL 도구모드(:8119)** — MinerU 환각도 PP mobile-rec 띄어쓰기붕괴(0.12)도
-  둘 다 회피하는 단일 최강. **MinerU = 빠른 대안 base**(asset+content_list, 속도 ↑; 텍스트는
-  oracle 교정). PP-StructureV3(mobile-rec)는 **kime 띄어쓰기 복원 전제**라 후순위
-  (scanbook ↔ textlint-ko 연결점).
-- **Body char oracle = Upstage `ocr`** (2026-07-30 갱신, **잠정 — 이슈 #5 gold 검증 전**). 역할 분리:
-  - **`ocr`**($0.0015/p) = **저가 글자 oracle + word confidence 기반 후보 생성.** DP와 글자 결과
-    사실상 동일(유사도 0.979)한데 1/6.7 가격, 구조는 없음. confidence 최저값이 자기 이물질
-    (`볼Bal츠만`·`�`)을 지목 → candidate 자동생성 축. **이 자리의 1순위.**
-  - **`document-parse`**($0.01/p) = **산문 문서의 구조+텍스트**(heading·각주·목록·표). 산문책
-    단독 base 후보. 수식·2단 도판 책에서는 구조 base 불가.
-  - **`chart_recognition=false` 필수** — 도식/개념도 문서에서 **없는 수치를 생성**(칸트 도식
-    → `0.08/0.28/0.47`). 기본 true이고 `mode=enhanced`에서는 강제 활성이라 enhanced 자체를 피한다.
-  - 유료 API이므로 책 전체가 아니라 **깨진 span 의 해당 쪽만** 뽑아 호출
-    (`mutool merge -o span.pdf <book>.pdf N-M`). 대안(무료·로컬) = DeepSeek(고유명사 강, 단 돌턴✗)
-    또는 PaddleOCR-VL(환각 없고 본문 깨끗).
-  → 정확 토큰 → `corrections/<book>.json`. Proven: Guq은→굽은, mosaic→톰슨, 짧빵→찐빵, 꺌岁月→꿰뚫.
+**현재 규칙:**
+- **Base = MinerU 4.x 로컬.** asset crop, 수식 LaTeX, `content_list` 구조를 함께 준다.
+- **글자 오독 = 쪽 이미지를 직접 보고** `corrections/<book>.json` 에 정확 토큰을 넣는다.
+  Proven: Guq은→굽은, mosaic→톰슨, 짧빵→찐빵, 꺌岁月→꿰뚫.
 - **고유명사 = multi-engine voting.** 엔진 불일치 토큰 = 오독 의심점 → 교정후보 자동생성
   (차기 `engine_vote.py`). 한 엔진의 *반복* 오독은 못 잡지만(예: 시간펼침→시간필침 ×14),
   엔진 *불일치* 는 그 자체로 신호. consistency≠accuracy 의 역(逆)활용.
 - **MEASURE first** on one chapter — predictions were wrong repeatedly. 점수표(OmniDocBench)
   ≠ 한국어 스캔책 고유명사 충실도.
-
-DeepSeek serving: `ssh gpu1i 'tmux ls | grep deepseek-ocr'`; `deepseek-parse` auto-tunnels
-`localhost:8000 → gpu1i:8000`. grounding prompt = `<image>\n<|grounding|>Convert the document to markdown.`
 
 ## Stage ② — post-process: `scripts/mineru2org.py`
 
@@ -396,9 +361,9 @@ the exact recipe + inventory. Before committing: delete org/epub/ltximg, re-run 
 
 ## 🚀 New book checklist (e.g. 물리학강의 — equation-heavy)
 
-1. `ssh gpu2i 'tmux ls | grep mineru-vllm'` — server up? else ask GLG/nixos.
+1. `./run.sh env-check` — mineru venv alive? else `./run.sh mineru-setup`.
 2. `pdfinfo`/`mutool info scanpdf/<book>001.pdf` — page count sanity.
-3. `./run.sh mineru-parse scanpdf/<book>001.pdf mineru-client/out` (background big books).
+3. `./run.sh mineru-parse scanpdf/<book>001.pdf mineru-client/out` (tmux; ~1 min/page).
 4. Move artifacts → `scanpdf/work/<book>/mineru/` (md + content_list + images; drop heavy files).
 5. **Read the md** → write `scripts/corrections/<book>.json` (meta + chapters + first corrections).
 6. `python3 scripts/mineru2org.py …` → inspect `.changes.log` (heading/footnote counts) + `.candidates.log`.
@@ -412,6 +377,21 @@ the exact recipe + inventory. Before committing: delete org/epub/ltximg, re-run 
 > 물리학강의: **many equations + figures**. Expect `image.sub_type == text_image` math crops.
 > Per GPT review P4, low-confidence `text_image` OCR should be *suppressed/isolated* (keep the
 > image, drop the noisy auto-OCR). Extend `mineru2org.py` if needed.
+
+## Book status (5 books, EPUB 0/0/0)
+
+| Book | Structure | Paragraph merge |
+|---|---|---|
+| 물질생명인간 | chapters 2단(장/절) | page+samepage |
+| 물리학강의 | 3level(부/강/소절) | page+samepage (skip 규칙) |
+| 자연철학강의 | chapsec(장/고정마커절/소절) | page only (운문·한문이 samepage 를 오염) |
+| 물리의정석 | 강+막간(부 없음) | page+samepage |
+| 인공지능시대 | chapters 2단, heading 파편 극심 | off |
+
+- 새 책은 핸들러를 늘리지 말고 config + 소규모 일반규칙으로 푼다. 공통 규칙을 바꾸면
+  **모든 책의 org 가 byte-identical 인지** 확인한다.
+- heading 이 줄 단위로 부서진 책(인공지능시대)은 범용 변환기에 넣지 않고 책 전용
+  `scanpdf/work/<book>/assemble.py` 로 목차를 정본 삼아 맞춘다.
 
 ## Where the durable facts live (not docs that rot)
 

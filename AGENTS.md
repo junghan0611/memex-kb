@@ -132,11 +132,11 @@ Google Docs → Markdown → Org-mode → ODT → DOC/HWP-oriented deliverables
 
 #### Scan-to-EPUB pipeline — **see the `scanbook` skill**
 
-Primary path (2026-06): **MinerU VLM → `scripts/mineru2org.py` → Org → ox-epub**.
-The full operating procedure (remote gpu2i MinerU server, per-book config authoring,
+Primary path: **MinerU 4.x (local CPU) → `scripts/mineru2org.py` → Org → ox-epub**.
+The full operating procedure (local MinerU parsing, per-book config authoring,
 correction strategy, gotchas, new-book checklist) lives in the repo-local skill
 **`.claude/skills/scanbook/SKILL.md`** — read it before any scanbook work. run.sh alone
-does not cover the remote server orchestration or the correction judgment.
+does not cover the correction judgment.
 
 - **MinerU** is the primary transcription engine. Vision/Opus full transcription is **retired**
   (kept only as a gold oracle for books that already have a `scanpdf/work/<book>/org/` vision draft).

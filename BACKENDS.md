@@ -28,46 +28,25 @@ Memex-KB는 다양한 Backend 소스를 지원합니다. 각 Backend별 설정, 
 
 ## 스캔 책 → Org/EPUB 변환 툴체인
 
-현재 기준선(2026-06)은 **MinerU VLM → `scripts/mineru2org.py` → Org → ox-epub**이다.
+현재 기준선은 **MinerU 4.x(로컬 CPU) → `scripts/mineru2org.py` → Org → ox-epub**이다.
 새 세션에서 `물리학강의`, `mineru`, `스캔책`, `epub 만들` 같은 작업을 시작하면 먼저
 repo-local skill **`.claude/skills/scanbook/SKILL.md`** 를 읽는다. run.sh는 로컬 명령만 담고,
-스킬은 원격 GPU 서버, 책별 config 작성법, 교정 판단, EPUB 함정을 담는다.
+스킬은 파싱 운영, 책별 config 작성법, 교정 판단, EPUB 함정을 담는다.
 
 ### 경계와 진입점
 
 | 구성요소 | 역할 | 메모 |
 |----------|------|------|
-| `.claude/skills/scanbook/SKILL.md` | 운영 절차 SSOT | gpu2i 서버 확인, 5단계 파이프라인, 교정 전략, 새 책 체크리스트 |
-| `mineru-client/` | 로컬 얇은 클라이언트 | 추론은 원격 gpu2i vLLM; 로컬은 HTTP client |
-| `./run.sh mineru-setup` | MinerU client 설치 | `uv sync`; opencv-headless override |
-| `./run.sh mineru-parse <PDF> [OUT]` | PDF → Markdown + `content_list.json` + images | SSH tunnel 자동 생성. 서버 자체는 nixos 담당 영역 |
+| `.claude/skills/scanbook/SKILL.md` | 운영 절차 SSOT | 5단계 파이프라인, 교정 전략, 새 책 체크리스트 |
+| `mineru-client/` | 로컬 MinerU 4.x 환경 | VLM(llama.cpp)과 소형 ONNX 모델 모두 CPU. 모델은 `~/.mineru` |
+| `./run.sh mineru-setup` | MinerU client 설치 | `uv sync`; opencv-headless override. nix 채널이 올라 venv 가 깨지면 재실행 |
+| `./run.sh mineru-parse <PDF> [OUT]` | PDF → Markdown + `content_list.json` + images | `scripts/mineru_parse.py`(4.x 어댑터) 경유. 쪽당 ~1분. `MINERU_SERVER_URL` 로 외부 VLM 서버 지정 가능 |
 | `scripts/mineru2org.py` | MinerU Markdown → clean Org | headings/footnotes/equations/images/HTML residue/EPUB header 처리 |
 | `scripts/corrections/<book>.json` | 책별 구조·교정 SSOT | `meta`, `structure`, `safe_regex`, `literal`, `candidate_regex` |
 | `./run.sh diff-review <a> <b>` | 전사본 충돌점 추출 | 엔진 무관 QA. marker 전용 명령이 아님 |
 | `./run.sh org2epub-build <book.org>` | Org → EPUB3 + epubcheck | `~/repos/gh/ox-epub` fork를 직접 로드 |
 | `scanpdf/` | nested private repo | PDF, MinerU outputs, EPUB 등 책 데이터는 여기서 추적 |
 | `scanpdf2org/` | 이전 vision 전사 표면 | 이미 있는 vision본은 oracle로 쓸 수 있지만 새 책 primary는 아님 |
-
-### 원격 MinerU 서버
-
-- 서버: `gpu2i` tmux session **`mineru`**, vLLM `MinerU2.5-Pro-2605-1.2B`, port `30000`, served-name `mineru`.
-  - ⚠️ 세션명은 `mineru-vllm` **이 아니다**. 2026-06-06 범용 런처(`vllm-serve.sh`)로 흡수되면서 **프로파일명 = 세션명**이 됐다. 옛 이름으로 grep 하면 빈 결과가 나와 "서버 죽었네" 로 오판한다.
-- 새 parse 전 먼저 확인 (health 가 tmux 이름보다 확실하다):
-
-```bash
-ssh gpu2i 'curl -sf localhost:30000/health && echo OK'
-ssh gpu2i 'tmux ls'          # 참고용. 세션명 = mineru
-```
-
-- 없으면 GLG / nixos 담당에게 요청한다. 기동 절차는 `~/repos/work/hej-nixos-cluster`:
-
-```bash
-./scripts/vllm-serve.sh gpu2i mineru {start|status|stop|logs}
-```
-
-  - 프로파일 `scripts/vllm-models/mineru.env` 에 함정이 캡처돼 있다(`--max-model-len 8192` 필수 — 16384 는 모델 `max_position_embeddings` 초과로 기동 실패). 구 `serve-mineru.sh` 는 deprecated.
-  - ⚠️ **GPU 16GB 배타적**: 상주 `vllm-api`(Qwen2.5-7B-AWQ, :8000)가 ~15GB 를 점유하면 런처가 `exit 1` 로 거부한다. `sudo systemctl stop vllm-api` 로 스왑해야 하고 **sudo 는 패스워드가 필요해 에이전트가 못 한다** — GLG 또는 nixos 담당의 손이 필요.
-- `./run.sh mineru-parse`는 `localhost:30000 → gpu2i:30000` SSH tunnel만 자동 보장한다.
 
 ### 교정 전략
 

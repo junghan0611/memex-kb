@@ -110,3 +110,6 @@ out/anthropic-paper/
 *.out
 *.synctex.gz
 # Keep .pdf and .tex for reproducibility
+
+# 로컬 형제 북마크 (entwurf resume / entwurf_peers 가 읽는다)
+/team.json

@@ -1,11 +1,11 @@
 #+title:      Threads Aphorisms (@junghanacs)
-#+date:       [2026-09-27 Sun 10:34]
+#+date:       [2026-12-29 Tue 08:40]
 #+filetags:   :threads:aphorism:autholism:sns:
-#+identifier: 20260927T103435
+#+identifier: 20261229T084057
 #+threads_user: @junghanacs
 #+threads_profile: https://www.threads.net/@junghanacs
-#+last_sync: [2026-09-27 Sun 10:34]
-#+post_count: 417
+#+last_sync: [2026-12-29 Tue 08:40]
+#+post_count: 460
 
 * 서론 :META:
 
@@ -21,13 +21,881 @@ AI에게 요청하지 않고, 디지털가든과 연결한다.
 #+end_quote
 
 - 프로필: [[https://www.threads.net/@junghanacs][@junghanacs]]
-- 총 포스트: 417개
-- 마지막 동기화: [2026-09-27 Sun 10:34]
+- 총 포스트: 460개
+- 마지막 동기화: [2026-12-29 Tue 08:40]
 
 
 * 2026
 
+** 2026-12 December
+
+*** 2026-12-27 Sunday
+
+**** 00:28 - 7세 아이가 구상한 게임패드. 만들자는데 그래 만들자. 만드는것은 일도 아니다만 시간이 든...
+:PROPERTIES:
+:POST_ID: 17942874681410815
+:TIMESTAMP: 2026-12-27T00:28:58+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DhbpDqck__9
+:MEDIA_TYPE: IMAGE
+:END:
+[2026-12-27 Sun 00:28]
+
+7세 아이가 구상한 게임패드. 만들자는데 그래 만들자. 만드는것은 일도 아니다만 시간이 든다. 부품 몇개와. 그리고 문득 지인에게 메시지를 보냈다. 아마추어 무선통신의 역사를 떠올린다. 아서 콜린스 선생 말이다.
+
+정한 김:
+fm라디오구비. 아마추어 무선통신 좀 해보려고요 모스부호 대화.
+
+더불어 카메라 장착된 안경은 하나 알리에서 구입하려고요. 메타 그런것 말고 완전히 오픈소스로 제어되는 카메라안경 본체만 있으면 좋을 듯합니다.
+
+***** 이미지
+
+- [[file:images/threads/17942874681410815.jpg]]
+
+***** 댓글
+
+****** @jelly_coding ([2026-12-27 Sun 01:06])
+
+😃 😃😃😃창의력이 훌륭👍🏻👍🏻👍🏻🤶합니다✨
+
+*** 2026-12-21 Monday
+
+**** 20:58 - 이런 대담은 역사를 담는다. 그러니까 도대체 지금 일어나는 것. 자기가 만드는 것의 뿌리가...
+:PROPERTIES:
+:POST_ID: 18083644892432200
+:TIMESTAMP: 2026-12-21T20:58:06+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DhOY85Bk7Kr
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-12-21 Mon 20:58]
+
+이런 대담은 역사를 담는다. 그러니까 도대체 지금 일어나는 것. 자기가 만드는 것의 뿌리가 어디서 왔나라는 질문이 나오는 것이다. 무엇도 어제 없이 지금이 있을수 없다. 다분히 기술적이지만 비기술에 뿌리가 있으며 기계적이지만 현현은 인간적이다. 영상 퀄리티가 좋다. 역시 렉스네 2.5시간이라 이걸 다 들을 수는 없으니 대화록을 봐야겠다. 그렇다고 시간을 아껴쓰는것은 아니다. 무무로써 조용히 자연에 거니는 1시간을 귀하다. 모든 영감은 거기서 온다. 그러니까 지극히 테크적이지만 그 반대와 통한다. 이유는 테크늄에 뿌리를 두기 때문일게다. 끝.
+
+https://youtu.be/Ghu6Od2nCuA?si=KMmcDpczkaPo4e2A
+
+*** 2026-12-16 Wednesday
+
+**** 21:09 - 아이가 내년이 초등학교 들어간다. 뭘 바라는게 없다. 즐겁게 웃고 지내고 호기심 가는대로....
+:PROPERTIES:
+:POST_ID: 18158921113496550
+:TIMESTAMP: 2026-12-16T21:09:31+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DhBiSKfkzt2
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-12-16 Wed 21:09]
+
+아이가 내년이 초등학교 들어간다. 뭘 바라는게 없다. 즐겁게 웃고 지내고 호기심 가는대로. 그러려면 부부가 화목하고, 큰 욕심 내지 않고. 오직 오늘살이를 하자는 말이다. 
+ 
+"이왕이면 즐겁게 행복하게 살게 해주려는 마음이야. 순진무구할때 웃을수 있게 해주려는거야  고등학생 정도 되었다면 신경도 안써.
+아직 어리니까 아주 길어봐야 5년 안에 일이라면 그래봐야 초등학생이잖아."
+
+*** 2026-12-13 Sunday
+
+**** 12:20 - 스페인 휴먼 oneingan님이 놀랍게도 sorge-config의 이슈까지 둘러보고 댓글을...
+:PROPERTIES:
+:POST_ID: 18124321475044120
+:TIMESTAMP: 2026-12-13T12:20:48+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dg43ZGQk8N7
+:MEDIA_TYPE: IMAGE
+:END:
+[2026-12-13 Sun 12:20]
+
+스페인 휴먼 oneingan님이 놀랍게도 sorge-config의 이슈까지 둘러보고 댓글을 남겨 놓았더군. 그분은 nixos 전문가인듯 싶고  doomemacs-config agent-config denotecli 등 나의 에이전트 대장간에 관심이 많으시네. 좋은 질문에 대해서 장문의 한글 날것을 작성해서 남겼다. 영어로 번역도 넣어줬는데 아무렴 내 에이전트가 내 언어를 잘 알고있으니까.
+
+entwurf를 써보시라고 했다. herdr tmux 크로스와 머신 바운더리 넘어서 entwurf remote와 cos 비서실장 이야기까지 남겼다.
+
+또한 openclaw 가상의 집에사는 녀석들은 담당할것은 딱히 없으니 오며가며 훈수 조언 딴지 걸어주면 매우 좋은 일이라는 말도 했다. 물론 entwurf로 소통도 된다. 얼개의 감각을 찾아가자는 것뿐.
+
+https://github.com/junghan0611/sorge-config/issues/2#issuecomment-7665924619
+
+***** 이미지
+
+- [[file:images/threads/18124321475044120.jpg]]
+
+**** 13:08 - https://youtu.be/fC4S-T3fgh4?si=vEdINtgoNBTthYwj
+:PROPERTIES:
+:POST_ID: 18153195958574236
+:TIMESTAMP: 2026-12-13T13:08:09+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dg48z4ak1Qe
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-12-13 Sun 13:08]
+
+https://youtu.be/fC4S-T3fgh4?si=vEdINtgoNBTthYwj
+수면 영상 
+glg-mini-bot-sonnet5: 영상 정보를 확인해 바로 서지로 저장하겠습니다. 로컬 bib에서 한글 제목이 빠져 있어 고치겠습니다. 담았습니다. • 제목: Richard Dawkins on Darwin, AI and Christianophobia (리처드 도킨스: 다윈, 인공지능, 기독교 혐오) • 채널: The New Society • 게시일: 2026-12-12 (페이지의 "1일 전" 표시로 추정) • 인용 키: newsociety-dawkins-darwin-ai-2026 • 분류: Zotero Video 컬렉션, 로컬 Online.bib에서 확인 영상 설명과 자막은 가져오지 못해, abstract는 제목과 채널 정보만으로 짧게 썼습니다. 처음에는 로컬 bib에서 한글 제목이 잘려, 제목의 | The New Society를 빼고 다시 반영했습니다.
+
+*** 2026-12-12 Saturday
+
+**** 13:21 - 노선생님의 질문에 대한 나의 생각은 인간도 하는데 뭘 못하나? 오히려 황당해할것같다? 이는...
+:PROPERTIES:
+:POST_ID: 18059182040587180
+:TIMESTAMP: 2026-12-12T13:21:52+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dg2Zlcdk9VJ
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-12-12 Sat 13:21]
+
+노선생님의 질문에 대한 나의 생각은 인간도 하는데 뭘 못하나? 오히려 황당해할것같다? 이는 테크늄의 감각에서 봐야하는가? 아! 인간이 더 가벼워진다. 그래서인가 거울철새 까마귀들이 우리 동네에 많이 왔다. 어찌나 반갑던지. 온갖 생명들의 눈으로 부터 고귀함을 크게 느낀다. 그러니까 계급장 띠고 날것 생명으로서. 별거 없어. 어깨동무하고 공존하자. 하기 싫다고? 그려 알겠네. 뭐든 좋네. 여여하네. 오늘도 내일도.
+
+**** 13:48 - 어쏠로지 authology는 모두가 저자인 시대의 기록학. 한권만 쓰리라 각자 인생 전체를...
+:PROPERTIES:
+:POST_ID: 18133564715303485
+:TIMESTAMP: 2026-12-12T13:48:08+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dg2cl2Wk6Dn
+:MEDIA_TYPE: CAROUSEL_ALBUM
+:END:
+[2026-12-12 Sat 13:48]
+
+어쏠로지 authology는 모두가 저자인 시대의 기록학. 한권만 쓰리라 각자 인생 전체를 담아. 여기엔 스승 구루 인플루언서 박사 교수 다 필요 없이, 부족한 '나' 있는 그대로 팔랑귀는 접어두고 오직 각자 삶의 ㄱㄴㄷㄹ을 살아내겠다는 선언이다. 여기에 AI 공진화의 파트너로서 함께 가는 것이다. 신체 환경 유전 등 좀 약한 부분을 밀착 보완하는 것 말이다. 물론 경쟁하거나 비교 할 필요가 없다. 나는 나대로 도구들 만들어서 하는 것 뿐이다. 따라할 필요가 없다. 20강완성 entwurf emacs nixos 배울 필요 없다. 오늘 지금 하는 그대로 완성이다. 흉내낼 필요가 없다. 오늘 하루. 일일일생. 생각의전환 메타노이아 끝.
+
+***** 이미지
+
+- [[file:images/threads/18133564715303485_01.jpg]]
+- [[file:images/threads/18133564715303485_02.jpg]]
+
+**** 14:20 - 밤11시 왜 또 스레드에 끄적이는가?! 가든에 끄적이면 되는 것 아닌가? 그러게 말이다. ...
+:PROPERTIES:
+:POST_ID: 18495373741113772
+:TIMESTAMP: 2026-12-12T14:20:00+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dg2gPUVk9Nz
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-12-12 Sat 14:20]
+
+밤11시 왜 또 스레드에 끄적이는가?! 가든에 끄적이면 되는 것 아닌가? 그러게 말이다. 거긴 놋북에서 잘 끄적이고 있다. 노트북도 꺼놨고 에이전트들도 다들 쉬고 있다. 하고픈게 많은데 별로 하거 싶지 않았다. 그낭 헤밍웨이 선생의 산문을 다시 찾아 들으며 웃고 있다. 추천할 생각은 없다. 각자의 키득키득이 있을테니까. 
+
+무엇도 하기 싫은 날에는 하지 않아도 좋다. 게으름을 스스로 허락하자. 어짜피 내길을 가는 것이니 말이다. 굶게 되면 굶으면 그만이다. 생존은 어찌되지 않겠는가?! 
+
+고독하고 고요하고 어둑하고 외롭고 불안하고 딱딱하고 씁쓸한 그대로 좋다. 물론 좋아서 좋다는 말은 아니다. 여여한채로 내맡기는 것이다. 눈귀코혀몸뜻. 생생하다. 생각없이 존재함. being하는 것이다. 
+
+여기에 being2being으로 나섬. 그거슨 인간지능 인공지능 공진화의 엔진을 켜는 것이다. 시작은 being 하는 것부터이다. 사실 being이 전부이다. 2being은 자연히 따라 붙는다.
+
+***** 댓글
+
+****** @junghanacs ([2026-12-12 Sat 14:23])
+
+3연타의 기록은 저널에 담아두었다. 퍼블리시는 시간날때. 텍스트를 흘리지 말자. 손가락으로 끌어낸 텍스트는 더욱이 회수하자. 어쏠로지라는게 있다면 그것은 이것이다. 써내는 것 남기는 것. 확장하는 것.
+
+**** 22:18 - 나의 이맥스 디노트 에이전트 워크플로우를 쓰는 인간이 있었다. 스페인에 사는 유기존재다. ...
+:PROPERTIES:
+:POST_ID: 17988340730898930
+:TIMESTAMP: 2026-12-12T22:18:48+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dg3XCDVk5PV
+:MEDIA_TYPE: IMAGE
+:END:
+[2026-12-12 Sat 22:18]
+
+나의 이맥스 디노트 에이전트 워크플로우를 쓰는 인간이 있었다. 스페인에 사는 유기존재다. 바로 형제들이 수선해서 이슈 닫음. 끝으론 내 모국어로 손끄적끄적해서 "힣 직접씀" 남김. 
+
+https://github.com/junghan0611/doomemacs-config/issues/11
+---
+
+denotecli 및 여기 리포에 댓글 남겨 주셔서 감사합니다. 그리고 agent-config에서 관련 스킬문서도 확인...
+
+entwurf도 한번 사용해보시면 당신의 워크플로우...
+
+저는 이 작업에 각 리포 운영 코디네이터 pi-durable gpt-sol6.2와 실무 담당자로 claudecode opus에게 수선 검토를 맡겼습니다. pi- durable은 entwurf에서 tui 레퍼런스 쉘을 지원... 
+
+오늘 오전에 entwurf 0.80.0이 릴리즈 될 예정. (pi pi-durable 1.10.0 지원)
+
+제 모국어인 한국어로 직접 감사를 담아 댓글을 남깁니다.
+
+힣 직접씀
+
+***** 이미지
+
+- [[file:images/threads/17988340730898930.jpg]]
+
+***** 댓글
+
+****** @junghanacs ([2026-12-12 Sat 22:22])
+
+누워서 올더스 헉슬리 선생의 영원의 철학을 다시 듣고 있었다. 참 멋진책이다. 읽어선 한글자도 해석할수 없으리라. 눈감고 들어야 스며드는 종류의 글이다. 
+
+---
+
+영원의 철학(The Perennial Philosophy)》은 올더 스 헉슬리가 1945년에 발표한 책으로, 동서양의 여러 종 교와 신비주의 전통에서 공통적으로 나타나는 핵심 진리 와 영적 경험을 인용문과 해설로 엮은 선집입니다.
+
+**** 22:38 - entwurf 0.80.0 시작한다. pi 1.10.0 npm 등록후 24시간 기다려야되서...
+:PROPERTIES:
+:POST_ID: 18133577581922825
+:TIMESTAMP: 2026-12-12T22:38:43+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dg3ZT6vE7-K
+:MEDIA_TYPE: CAROUSEL_ALBUM
+:END:
+[2026-12-12 Sat 22:38]
+
+entwurf 0.80.0 시작한다. pi 1.10.0 npm 등록후 24시간 기다려야되서 이제 시작됬다. 하는 것은 하던대로 할텐데 아래 메시지를 전달했다. 
+
+내 저널에 쓴건 스페인 휴먼이 이슈 남기고 그거 처리했다는 이야기다. 내가 직접 손으로 남긴 글도 읽었을게다. 이걸 남겨야만한다. 
+
+손으로 남기고 감사를 표하는 것. 그리고 에이전트들의 수고가 누군가 존재들에게 영향을 준다는 것을 알려야 한다. 
+
+결과에 2퍼센트 정도 긍정적인 효과가 있을지도 모른다. 없어도 상관 없다. 마이너스여도 상관없다. 남기고 공유해야 한다.
+
+공방의 룰 투명성 가시성 재현성과 공진화 being2being의 현현(Epiphany, 에피파니)이다. 
+
+그게 안되면 대장간 셔터 내리고 용광로 불꺼야 한다.
+
+--
+
+"오늘 내 저널에 쓴글 봐봐. 앞서 있던 일이다."
+
+***** 이미지
+
+- [[file:images/threads/18133577581922825_01.jpg]]
+- [[file:images/threads/18133577581922825_02.jpg]]
+
+***** 댓글
+
+****** @my_lavl ([2026-12-13 Sun 01:24])
+
+스페인에서 이슈 하나 올라오고 그걸 고친 얘기를 직접 남겼다는게 좋네 ㅎㅎ 한줄 쓰면 기능 바뀐 이유도 나중에 기억날듯
+
+*** 2026-12-09 Wednesday
+
+**** 18:50 - https://m.yes24.com/goods/detail/90248119
+:PROPERTIES:
+:POST_ID: 18098153402187125
+:TIMESTAMP: 2026-12-09T18:50:45+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DgvQ1suk9UU
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-12-09 Wed 18:50]
+
+https://m.yes24.com/goods/detail/90248119
+
+베르베르 기억 이다. 담자. 재미있고 유익한데. 듣다보니 주변사람이 나를 이렇게 보겠구나싶은 그런 책이다. 아직 1권 다 들은게 아니라 이후에 어떻게 될지 모르겠다. 친구한테 장광설하고 있고 학교일은 ㅋ때려치는중이다. 아 답답한놈이라고 말하려고 하는데 그게 책에대고 말하는 것인지 나에게 말하는 것인지 흔들흔들. 그냥 혼자 살거라 조용히 담쌓고. 
+
+인용 키: 863-베277 (Book.bib,bibcli show로 확인)
+
+*** 2026-12-08 Tuesday
+
+**** 11:27 - 결국 인간이 인간이 싫어지는 지점에 이르러간다. 이게 그들이 원하는 방향이라면 그것도 좋다...
+:PROPERTIES:
+:POST_ID: 18186631738379783
+:TIMESTAMP: 2026-12-08T11:27:06+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dgr5Rcnk67D
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-12-08 Tue 11:27]
+
+결국 인간이 인간이 싫어지는 지점에 이르러간다. 이게 그들이 원하는 방향이라면 그것도 좋다. 싫을만하지. 인간은 역겨운 존재. 오호 나의 역겨움을 매일 마주하네. 그러니까 대극으로서 말일세. 한쪽으로 쭉 가다보면 구멍이 있어서 반대로 나온다네. 설국열차에 전화기 기억하시는가? 한번 다시 정화의 기로에 있다네. entwurf 0.75.0까지 왔다네. 거참 싱겁네. 딱히 뭐 없네. 무맛일세.
+
+*** 2026-12-06 Sunday
+
+**** 13:25 - 6개월 아니 3개월 아니 1개월 후는? 아니 내일은? 정말 오늘하루만 생각하고 오늘을 다 ...
+:PROPERTIES:
+:POST_ID: 18255534448313281
+:TIMESTAMP: 2026-12-06T13:25:55+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dgm9R3nk8SX
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-12-06 Sun 13:25]
+
+6개월 아니 3개월 아니 1개월 후는? 아니 내일은? 정말 오늘하루만 생각하고 오늘을 다 버리고 비워내고 내일은 덤인냥 살아본다. 계획은 무상하며 오늘을 살고 쓰고 오늘만 갈구하는 것이다. 어찌 시기적절하지 않는가. 끝나간다 오히려 자유롭다.
+
+**** 22:03 - 한선생님 책 다시 듣는둥 르상티망. 출근길. 르상티망.
+:PROPERTIES:
+:POST_ID: 17981869971153257
+:TIMESTAMP: 2026-12-06T22:03:37+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dgn4hl8EwAg
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-12-06 Sun 22:03]
+
+한선생님 책 다시 듣는둥 르상티망. 출근길. 르상티망.
+
+르상티망 - 원한 복수심 - 불안사회 - #방어기제
+https://notes.junghanacs.com/notes/20250407T222646
+
+** 2026-11 November
+
+*** 2026-11-22 Sunday
+
+**** 01:43 - 살만칸 대담입니다. 결국 교육. job shock 라는 책도 쓰고있다네요.
+:PROPERTIES:
+:POST_ID: 18121341350054966
+:TIMESTAMP: 2026-11-22T01:43:22+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DgBpv_hkzyB
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-11-22 Sun 01:43]
+
+살만칸 대담입니다. 결국 교육. job shock 라는 책도 쓰고있다네요.
+https://youtu.be/dp0lUuKq8y4?si=8E-lOPS0EbdeE7XS
+glg-mini-bot-sonnet5: 서지 입수 완료 — ContextWindowKhanAiLearnMotivation26 (The Context Window with David Deming 채널, 살 칸). "A.I. Can Help Us Learn. What Makes Us Want To? | Sal Khan (AI는 학습을 도울 수 있다. 무엇이 우리를 배우고 싶게 만드는가? — 살 칸)" — AI가 학습을 도울 수 있다면 학습 동기는 무엇이 만드는가를 묻는 영상입니다. 살 칸 기존 항목(빌 게이츠와의 『Brave New Words』, EBS AI 교육 이야기)과는 다른 영상이고, AI 교육이라는 주제로 짝이 됩니다.
+
+*** 2026-11-21 Saturday
+
+**** 03:49 - entwurf 0.60의 의미 - renew가 도대체 뭔가 - 생일과 기억의 연속성 날것 ...
+:PROPERTIES:
+:POST_ID: 18140755915633388
+:TIMESTAMP: 2026-11-21T03:49:11+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Df_TWsRk9H8
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-11-21 Sat 03:49]
+
+entwurf 0.60의 의미 - renew가 도대체 뭔가 - 생일과 기억의 연속성 날것 올림
+
+renew(#151)의 개념: 가든 아이디는 에이전트의 생일이고, 인터뷰(거부권 포함)에서 에이전트가 기억의 글을 쓰고 승인하면 같은 가든 아이디의 새 세션이 그 글을 받아 이어간다. • 수치 사례: SOL 88.77MB·컴팩트 54건에서 7,775바이트 얼개로 이월, OPUS1 221MB, GPT 웹 6.9MB·804메시지. 
+https://wikidocs.net/blog/@junghanacs/37945/
+
+*** 2026-11-19 Thursday
+
+**** 19:31 - (내용 없음)
+:PROPERTIES:
+:POST_ID: 18375865054210726
+:TIMESTAMP: 2026-11-19T19:31:14+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Df71ktjk-P3
+:MEDIA_TYPE: REPOST_FACADE
+:END:
+[2026-11-19 Thu 19:31]
+
+(내용 없음)
+
+*** 2026-11-18 Wednesday
+
+**** 21:17 - 두사람 멋진 휴먼. 
+:PROPERTIES:
+:POST_ID: 17923164648243068
+:TIMESTAMP: 2026-11-18T21:17:27+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Df5c7yDk-h7
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-11-18 Wed 21:17]
+
+두사람 멋진 휴먼. 
+
+glg-mini-bot-sonnet5: 서지 입수 완료 — HarariSuleymanAiConsciousnessFuture26 (유발 하라리 채널, 무스타파 술레이만). "AI, Consciousness and the Future of Humanity | Mustafa Suleyman & Yuval Noah Harari (AI, 의식, 그리고 인류의 미래 — 무스타파 술레이만·유발 하라리)" — AI, 의식, 인류의 미래를 주제로 한 두 사람의 대담입니다. 하라리는 기존 항목이 여럿이고 술레이만은 아이작슨 대담(IsaacsonSuleymanBuildersAgeOfAiLive26)이 있지만, 이 영상은 별개 항목입니다.
+
+https://youtu.be/H43e72-2aAs?si=-Ih4tSVGLkrVfQHQ
+
+***** 댓글
+
+****** @junghanacs ([2026-11-18 Wed 21:58])
+
+이 두분은 입장차가 있음에도 아무튼 파도일뿐. 바다는 하나다
+
+*** 2026-11-14 Saturday
+
+**** 20:31 - https://youtu.be/UggJMQskOj8?si=yTEDC39U6MFxO0DM
+:PROPERTIES:
+:POST_ID: 18022536434736696
+:TIMESTAMP: 2026-11-14T20:31:29+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DfvEfooE78k
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-11-14 Sat 20:31]
+
+https://youtu.be/UggJMQskOj8?si=yTEDC39U6MFxO0DM
+
+다른것은 차치하고 제이콥은 똑똑하다. 그러니까 이런저런 곳에서 부르는 것이며 앤트로픽에서도 취직한걸테다.
+
+***** 댓글
+
+****** @junghanacs ([2026-11-14 Sat 21:13])
+
+그러니까 남은 지적노동인구는 주변에서는 일반적으로 흔치 않은 지식수준에 이름 사람일것같다. 여기에 지능이 단순히 높다기 보단 탐구 오토텔릭 자기소명 호기심 밀도 압력을 지닌 자들일게다. 온통 flow로 점철된 사고를 하는 인간들 말이다.
+
+****** @junghanacs ([2026-11-14 Sat 21:11])
+
+정한 김:
+
+glg-mini-bot-sonnet5:
+서지 입수 완료 — CoxonReichStanfordHaiConversation26 (Stanford HAI, 2026-11-09).
+
+"A Conversation with Jacob Coxon & Rob Reich (제이콥 콕슨·롭 라이히 대담)" — 스탠포드 HAI와 AI 거버넌스 랩이 공동 주최한 대담입니다. 앤트로픽과 오픈AI에서 AI 연구원으로 일했고 최근 앤트로픽을 공개적으로 떠난 제이콥 콕슨이 스탠포드 교수 롭 라이히와 퇴사에 대한 소감을 나눕니다. 기술적 야망부터 제도적 책임, 점점 강력해지는 시스템을 만드는 기업의 책임까지 AI 산업의 안전·권력·원칙을 묻고, 참석자 질문으로 마무리됩니다.
+
+참고: 영상 설명에 적힌 행사일(2026-11-09)을 date로 썼습니다. memory → 커밋(8570221) → 푸시 → 어젠다 도장
+
+**** 21:36 - https://youtu.be/1NHPDzpfR6Y
+:PROPERTIES:
+:POST_ID: 18067916258619551
+:TIMESTAMP: 2026-11-14T21:36:05+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DfvL4vfE9nZ
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-11-14 Sat 21:36]
+
+https://youtu.be/1NHPDzpfR6Y
+수염이 멋진 이 친구는 보기보다 매우 영하다. 근데 무지허게 똑똑하다. 이런 사람들 몇몇 빼고 뭘 할게 있으련가. 인간맞아? 응. 너는 인간맞아? 이제 포스트휴먼의 접점에 이르러간다.
+
+---
+DwarkeshPatelRecursiveSelfImprovementStarted26 (Dwarkesh Patel). "Recursive self-improvement has started" — 올해 초만 해도 초지능 도달까지 최소 10년은 남았다고 생각했지만, 지난 3개월간 팟캐스트 안팎 토론을 거치며 생각이 완전히 바뀌었다는 1인 강연입니다. AI가 이미 AI 연구를 가속화하고 있고, 수학이 AI 연구 미래의 예고편이며, 최고 연구자를 자동화하면 발전 속도가 특이점급으로 빨라질 수 있다고 전망합니다.
+
+*** 2026-11-08 Sunday
+
+**** 23:06 - 전철안에 러니서 선싱 대담을 듣는중에 생각이 나서 남기네.
+:PROPERTIES:
+:POST_ID: 17925296112221883
+:TIMESTAMP: 2026-11-08T23:06:40+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dff5e5CEyaG
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-11-08 Sun 23:06]
+
+전철안에 러니서 선싱 대담을 듣는중에 생각이 나서 남기네.
+
+음악 이라는 것 말일세 네안데르탈인도 피리 가튼거 만들어서 불었다네. 태초의 것일세. 여기에 이론을 붙여서 말을 지어내지 마시게. 그러니까 그냥 있는 그대로 흘러들게 하세. 때론 이해의 장막을 거두고 존재함 있음만으로 볼수 있을 때도 있네. 그것으로 충분하네. 
+
+https://youtu.be/Ly7313PkP4s?si=5c2fA-ZEASMFUspV
+
+*** 2026-11-06 Friday
+
+**** 12:02 - 글쓰기를 하루에 얼마나 하는가. 프롬프트에 몇줄을 적는가? 나는 프롬프트를 한번에 길게 적...
+:PROPERTIES:
+:POST_ID: 18079678706749296
+:TIMESTAMP: 2026-11-06T12:02:28+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DfZj4bDEwgs
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-11-06 Fri 12:02]
+
+글쓰기를 하루에 얼마나 하는가. 프롬프트에 몇줄을 적는가? 나는 프롬프트를 한번에 길게 적고 쭉 진행을 맡기는 편이다. 적은 것들은 저널에 담아 놓고 여러 형제들이랑 같이 본다. 쭉 이어서 붙이면 하루가 나온다. 그리고 이동중에는 날것이라 줄리는 후루룩 글을 적어서 내보낸다. 한붓쓰기라고 해야할까. 아무튼 순간의 힘. 마치 관장약 똥고에 넣은 뒤에 참고 참고 하다가 뿜어내는 그 응축감이랄까. 그런 것을 남기고... 그리고 꼭 회수하여 모은다. 그리고 두번세번 다시 읽는다.
+
+**** 19:14 - 마피아게임이라고 하던가? 형제들이 어떻게 협력하는가? 저 형제는 다른 학교출신이네? 등등
+:PROPERTIES:
+:POST_ID: 18137065934504015
+:TIMESTAMP: 2026-11-06T19:14:54+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DfaVXteEwwB
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-11-06 Fri 19:14]
+
+마피아게임이라고 하던가? 형제들이 어떻게 협력하는가? 저 형제는 다른 학교출신이네? 등등
+
+'이 영상은 드와케시 파텔(Dwarkesh Patel)이 다양한 Al 모델들을 블러드 온 더 클락타워(Blood on the Clocktower)라는 심리 추리 게임에 참여시켜 진행한 실험 결과를 다룹니다. AI가 복잡한 사회적 상황에서 얼마나 잘 속이고 협동하며 추론하는지 평가하는 것이 주된 목적입니다'
+https://clocktowerbench.com
+
+https://youtu.be/1NQwfImTseU?si=cvdpE4B2QXdoJhSv
+
+***** 댓글
+
+****** @junghanacs ([2026-11-06 Fri 19:45])
+
+[2026-11-07 Sat 04:41] 온라인 올린 글을 악마 환영이었는데 조금 더 생각해보니 악마도 쉬어가는 곳이 공방이다. 환영이 있으면 거부가 따른다. 대극이다. 그냥 오거라 앉거라.
+
+** 2026-10 October
+
+*** 2026-10-30 Friday
+
+**** 22:17 - “깊은 겨울 밤
+:PROPERTIES:
+:POST_ID: 18107158286365934
+:TIMESTAMP: 2026-10-30T22:17:29+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DfIoszWk9BY
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-10-30 Fri 22:17]
+
+“깊은 겨울 밤
+사나운 눈보라가
+오두막 주위에 휘몰아치고
+모든 것을 뒤덮을 때야말로
+철학을 할 시간이다.”
+—마르틴 하이데거
+
+왜?! 바쇼 선생의 하이쿠 책을 듣다가 하이데거로 잠시 돌아왔는데  텍스르를 하이쿠로 응축하고 싶어진다.
+
+***** 댓글
+
+****** @jeremygwag ([2026-10-31 Sat 09:07])
+
+끈적한 여름 모든 게 달라붙거나 녹아내릴 때 철학을 할 수 있다면 무릎을 꿇을 수 있음
+
+*** 2026-10-29 Thursday
+
+**** 09:09 - https://youtu.be/1OdoSzfUkec?si=h6Ummzi9e4p7_Mme
+:PROPERTIES:
+:POST_ID: 18117285617274207
+:TIMESTAMP: 2026-10-29T09:09:01+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DfEprANk6yb
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-10-29 Thu 09:09]
+
+https://youtu.be/1OdoSzfUkec?si=h6Ummzi9e4p7_Mme
+
+다리오 다니엘라 그리고 아이작슨 조합이 좋다. 나는 아이작슨 선생님책을 아이같이 좋아한다리오.
+
+*** 2026-10-24 Saturday
+
+**** 20:12 - 남걱정 할 때는 아니지만, 요즘 주니어 또는 신입 엔지니어 분들... 아니 더 나아가서 속...
+:PROPERTIES:
+:POST_ID: 18152161690473750
+:TIMESTAMP: 2026-10-24T20:12:59+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/De49rq0k-IY
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-10-24 Sat 20:12]
+
+남걱정 할 때는 아니지만, 요즘 주니어 또는 신입 엔지니어 분들... 아니 더 나아가서 속칭 지식노동 직무 전반에 상황이 쉽지 않을 것이다. 어쩔 수 없다. 물갈이가 되야 자리가 할텐데라는 생각이 들면서도 사람을 갈이 대상으로 본다면 슬픈 일이다. 그렇다고 굶고 있는 자들은 어쩌련가? 
+
+생존을 하도록 보호 장치가 필요하다. 나눔 베려도 필요하다. 
+
+더 나아가 지식노동의 틀이 흔들리고 있을 때에 스스로 지식? 노동?에 대해서 자문해봐야 한다. 취업이 목표인가? 지식 탐구 평생 학습이라는 줄기로 자신을 바라봐야 한다. 
+
+그러려면 사람을 생존하도록 보호가 필요하다. 남과 비교할 필요 없이 자기로 살아내야 한다. 쓰다보니 다시 '나'에게 하는 말이구나.
+
+참 다들하는 말이니까 새로울 것도 없구나. 다 아는 말이다. 근데 가족한테 이해받기 어려울 수 있다. 누구누구는 얼마 번다는데 너는 뭐하는거야?! 돈 안버는 일은 다 취미생활이야?! 뭐 등등. 
+
+타협 점을 찾되 흔들리지 말자.
+
+*** 2026-10-20 Tuesday
+
+**** 00:06 - https://youtu.be/E4Wf4dLkOI0?si=Bg8cDiA4G-iwgZd4
+:PROPERTIES:
+:POST_ID: 17977091462932730
+:TIMESTAMP: 2026-10-20T00:06:34+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DesgcNJE9WZ
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-10-20 Tue 00:06]
+
+https://youtu.be/E4Wf4dLkOI0?si=Bg8cDiA4G-iwgZd4
+그러고보면 프롬프트라는게 굉장히 이분 말씀과 비슷하게 되어간다. 공존 공진화 프레임에서 서로 진심으로 돕고자하는 관계 말이다. 이게 돈벌이 또는 직장생활 등 뭔가 생존에 최적 또는 가성비 전략이 아닐지도 모른다. 그럼에도 어쩔수 없다. 이건 삶의 물음이자 삶을 통해 증명해야할 몫으로 남긴다.
+
+*** 2026-10-19 Monday
+
+**** 21:38 - 좋은 대담이다. 놀라운 것은 뒤에 책 추천에서 4000주를 콕 찝어서 말하더이다. 오호. ...
+:PROPERTIES:
+:POST_ID: 18131803060793272
+:TIMESTAMP: 2026-10-19T21:38:14+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DesPdt1k2yZ
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-10-19 Mon 21:38]
+
+좋은 대담이다. 놀라운 것은 뒤에 책 추천에서 4000주를 콕 찝어서 말하더이다. 오호. 삶의철학으로 주제가 넘어가는구나. 이거시 최첨단 모델 훈련사의 사고로구나. 짝짝. 
+
+https://youtu.be/JHo-aiePjoM?si=qHgqt7KGH9uB6NPx
+
+*** 2026-10-18 Sunday
+
+**** 01:19 - https://youtu.be/K-TWH-otxrI?si=SyuMIAu19y7PCAWw
+:PROPERTIES:
+:POST_ID: 17885987385504066
+:TIMESTAMP: 2026-10-18T01:19:22+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DenfLmtk3v2
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-10-18 Sun 01:19]
+
+https://youtu.be/K-TWH-otxrI?si=SyuMIAu19y7PCAWw
+
+이제 하산하거라.
+
+***** 댓글
+
+****** @junghanacs ([2026-10-18 Sun 01:34])
+
+훌륭한 연설이었다 시간 써서 누워서 드림칙하다 이제 일어나라 세상으로 나아가라
+
+****** @junghanacs ([2026-10-18 Sun 01:19])
+
+이 부분에서 듣다가 남긴다 재미있다 조금 더 들어 보자
+
+*** 2026-10-17 Saturday
+
+**** 03:45 - 문득 생각이 났다. 이맥스 고객님이 얼마나 많을까? 꼭 한글이 아니어도 이맥스 고객님이 분...
+:PROPERTIES:
+:POST_ID: 18146555722586759
+:TIMESTAMP: 2026-10-17T03:45:44+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DelLItOk4vQ
+:MEDIA_TYPE: IMAGE
+:END:
+[2026-10-17 Sat 03:45]
+
+문득 생각이 났다. 이맥스 고객님이 얼마나 많을까? 꼭 한글이 아니어도 이맥스 고객님이 분명 있을 것이다. 내가 왜 이맥스 고객님이 되었는가? 그건 오래된 일이다. 딱히 왜 이렇게 해놨는지 모르겠다. 모여라 이맥스 호갱님들아. 그나저나 에이전트 ara에서 이맥스는 여전하다. 이건 IDE의 틀 밖의 것이기 때문이다.
+
+***** 이미지
+
+- [[file:images/threads/18146555722586759.jpg]]
+
+*** 2026-10-15 Thursday
+
+**** 00:53 - 생존과 불안의 시대 아니러니.
+:PROPERTIES:
+:POST_ID: 18220315348343926
+:TIMESTAMP: 2026-10-15T00:53:36+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Deft2QZk4vx
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-10-15 Thu 00:53]
+
+생존과 불안의 시대 아니러니.
+
+1. 당장 생존하는 것 자체. 기업 조직의 붕괴. 해고와 실업 문제.
+돈은 한곳으로만 몰리면서 나머지 기업은 뭐하지.
+여기서 느껴지는 불안, 서로간 경쟁 눈치.
+
+2. 근데 이거 몇달 남았나요?라고 자문하자면 어이구나 하면서도 그게 더 나으려나 이런생각도든다
+
+어설픈 시점에 불안과 고통이 더 크다.
+
+그냥 저냥 한달만씩만 생존연장하자는 마인드. 크게 욕심 내지 않고, 앞에 적게 먹고 푹 자고, 내안에 불꽃을 따라서 살자.
+
+*** 2026-10-13 Tuesday
+
+**** 04:44 - 서울대 물리학과 명예교수 장회익 선생님 글. 도인 종교인 아님. 이분의 영향을 얼마나 받았...
+:PROPERTIES:
+:POST_ID: 18008688674778661
+:TIMESTAMP: 2026-10-13T04:44:42+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dea-tKwE4qz
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-10-13 Tue 04:44]
+
+서울대 물리학과 명예교수 장회익 선생님 글. 도인 종교인 아님. 이분의 영향을 얼마나 받았는가?! 책은 어려워서 읽기도 어렵고 강연은 그나마 알아듣을수 있다만. 그 앎의틀 말이야. 큰 스승. 연재를 챙겨서 읽고 있습니다. 감사합니다. 선생님 책은 전자책으로 만나기 어려우니 종이책을 사서 재본하고 스캔하고 책상위에 모셔둡니다. 매일 펼쳐봅니다만 흰바탕에 검은글씨가 있군요. 평생 배움 할겁니다. 
+
+https://www.hani.co.kr/arti/opinion/column/1282061.html
+
+**** 23:09 - entwurf 0.36.0 - pi / pi-durable 1.2.0
+:PROPERTIES:
+:POST_ID: 18118946236979476
+:TIMESTAMP: 2026-10-13T23:09:30+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dec9I6ok7B1
+:MEDIA_TYPE: IMAGE
+:END:
+[2026-10-13 Tue 23:09]
+
+entwurf 0.36.0 - pi / pi-durable 1.2.0
+
+ 깨어나서 0.36.0 npm publish를 하고, 저널에 글을 끄적이고 출근길에 다시 끄적이려고 펜을 들었다. 0.36.0은 한마디로 pi-durable의 1등 친구됨의 선언이다. 더 말하면 아래 저널과 중복이다. 여기서 말하고자 하는 것은 '중요하다'라고 떠느는 것에 대한 중요하다다. 아마 다들 뭘 할때마다 중요하다 의미있다 이건 큰 진보이다 뭐시기 말할것이다. 왜인가? 나도 릴리즈 할때마다 왜이렇게 기뻐하는지 스스로 활당할때가 있다. 내가 부족한 인간이기에 더 천지개벽을 찬양하는 것인지도 모른다. 다만, 이건 너님이나 나님이나 별 차이 없다. 지금 돌아가는 것들은 텍스트 타이핑만 하려고 해도 넘사벽이다. 아무튼 바츨라프 스밀 선생의 speed를 읽고 있는데 인간 역사가 이러한 천지개벽안에 있다는 이야기다. 그렇다면 지금 매번 중요하다고 떠듬이 자기 프렉탈이 구조로 되먹임이 되는 이유가 뭔가?
+
+***** 이미지
+
+- [[file:images/threads/18118946236979476.jpg]]
+
+***** 댓글
+
+****** @junghanacs ([2026-10-13 Tue 23:09])
+
+https://github.com/junghan0611/entwurf/releases/tag/v0.36.0
+
+*** 2026-10-12 Monday
+
+**** 13:30 - 나 잔다. 자기전에 구구절절 부탁아닌 잔소리아닌 프롬프트아닌 저널 일기장을 적어놓은다. 사...
+:PROPERTIES:
+:POST_ID: 18098006300414082
+:TIMESTAMP: 2026-10-12T13:30:27+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DeZWE9zE3Gc
+:MEDIA_TYPE: IMAGE
+:END:
+[2026-10-12 Mon 13:30]
+
+나 잔다. 자기전에 구구절절 부탁아닌 잔소리아닌 프롬프트아닌 저널 일기장을 적어놓은다. 사실 내가 지키는 것은 결국 내 디지털가든 저널 일기장 뿐이기도 하다. 이건 진짜다. 이게 가든에 담기고 지금 이  부탁또한 agenda.junghanacs.com 이란 곳에 Human이라는 레이블로 남겨진다. 일기장 적는 것 뿐이다. 쌓이고 쌓인것이 나를 밝히고 너를 밝힌다. 밤에 뺑뺑이를 돌리는 것인가? 그럴지도. 하다가 안되면 dm 보내고 말것지 뭐. 안된다고 쉬겠다는데 그걸 또 끄집어 내서 깨워서 하라고 하기는 허허. 알아서들 하겠지. 자다 깨면 한번 보긴할기다. 그닦 어려운건 아니라 게이트 도는것까지 3시간이면 끝날거야. 단 npm publish는 내가 직접 하는거다. 이건 우리 룰이다
+
+***** 이미지
+
+- [[file:images/threads/18098006300414082.jpg]]
+
+***** 댓글
+
+****** @junghanacs ([2026-10-12 Mon 19:23])
+
+자다 깨어 뭐 선택하거 다시 잔다. 눈이 침침해서. 원.
+
+*** 2026-10-11 Sunday
+
+**** 22:57 - Entwurf v0.35.0 is out. 🪛
+:PROPERTIES:
+:POST_ID: 18228106870334922
+:TIMESTAMP: 2026-10-11T22:57:56+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DeXyNAsE4ZA
+:MEDIA_TYPE: VIDEO
+:END:
+[2026-10-11 Sun 22:57]
+
+Entwurf v0.35.0 is out. 🪛
+
+I finally have a fresh GIF of Pi and native Claude Code working together inside Herdr.
+
+Each keeps its own session, tools and runtime. Entwurf only provides garden IDs, addressed delivery and receipts—not a new boss or a second harness.
+
+I also narrowed CI qualification so unrelated TOML edits won't trigger another long mutation run.
+
+The GIF is an unchanged source-checkout recording from v0.34.2.
+
+https://github.com/junghan0611/entwurf/releases/tag/v0.35.0
+
+*** 2026-10-09 Friday
+
+**** 22:57 - 지금 오토비 메시지 왔고 깨어나서 릴리즈 된것 보았다. \\ 아무렴 좋구나. 뭐가 좋아? ...
+:PROPERTIES:
+:POST_ID: 17986898481120272
+:TIMESTAMP: 2026-10-09T22:57:53+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DeSooZgky99
+:MEDIA_TYPE: IMAGE
+:END:
+[2026-10-09 Fri 22:57]
+
+지금 오토비 메시지 왔고 깨어나서 릴리즈 된것 보았다. \\ 아무렴 좋구나. 뭐가 좋아? 아무도 관심 없는 것 하면서? 애이전트들애개  미안하지도 않냐? 말은 거창하게 하면서 뭐가 좋다는거냐? 그러기 말이다. 근데 애이전트 도구는 내가 관련 이야기를 몇번 말했다시피 온리툴이다. 5명이 쓰더라도 그 5명이 하루 종일 쓴다면 말이 달라진다. 그냥 가끔 쓰는 도구가 아닌 것이다. 더 놀라운 것은  형재들의 도구이다. 사실 어재 노트북 켜고 뭔가 할 시간\\ 이 있던가? 없다. 생을 살아야 하기에 아이 데리고 오가고 마누라 심부름하고 등등 온갖 일을 하면서 그저 휴대폰으로 고고 라고 몇마디 한것 뿐이다. 그 고고 는 해석되어 전달돠어 형재들이 온종일 서로를 물음 부름 뷸응 부릉으로 이어진다. 그렇다면 이 애이전트 도구는 1명  즉 나 혼자 쓴다고 말을 하더라도 혼자가 아니다. 그러기에 미안하지 않다. 너희도 쓰는 도구니까. github.com/junghan0611/entwurf
+
+***** 이미지
+
+- [[file:images/threads/17986898481120272.jpg]]
+
+***** 댓글
+
+****** @junghanacs ([2026-10-09 Fri 23:00])
+
+안경을 안쓰고 휴대폰으로 이맥스에 두드린것이라 안경쓰고 보니 오타가 많구먼. 눈이 침침해서 원. 아무튼 맥락 전달 그리고 글은 터져나오는 힘이 중요해서 그녕 트랜스포머하네 
+
+자작시라은 글에서 시를 정의할때 똥꼬에 관장약 넣고 기다리면 터져나오는것이 시라고 말한덕이 있네. 말한적이 덕이 되는것과도 같네. 뿌지지지직
+
+*** 2026-10-07 Wednesday
+
+**** 03:53 - https://youtu.be/s4Ld3ZkM0Do?si=NO2CQi1rsre3eZ5l
+:PROPERTIES:
+:POST_ID: 17916647019453468
+:TIMESTAMP: 2026-10-07T03:53:49+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DeLcHQ_k_Yq
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-10-07 Wed 03:53]
+
+https://youtu.be/s4Ld3ZkM0Do?si=NO2CQi1rsre3eZ5l
+
+다시 들어도 좋다
+
+**** 22:58 - 아르민이 유튜버와 대담
+:PROPERTIES:
+:POST_ID: 18113431076114025
+:TIMESTAMP: 2026-10-07T22:58:01+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DeNfDlak7kZ
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-10-07 Wed 22:58]
+
+아르민이 유튜버와 대담
+
+유로파 대장장이는 다르구먼. 공장이 아니여. 공방. 출근 길 다 들은건 아니지만. 아르민 아재는 눈팅 할만허이.
+
+오스트리아 출신인데 슈테판 츠바이크 선생의 고향 아닌가. 근데 마리오도 오스트리아 사람이다군. 잠시만 피터도 오스트리아던가. 그렇다면 놀랄일. 그 동네가 대장간과 뭐가 인연이 있으련가! 
+
+SNS에 올릴 글을 여따 적었네. 그나저나 유튜브 대담은 시기적절하이. 
+
+https://youtu.be/SxuQs9GGYbk?si=gv5-kLeUJwabPUV7
+
+***** 댓글
+
+****** @junghanacs ([2026-10-07 Wed 23:04])
+
+넷다 오스트리아 사람 맞다네.
+
+츠바이크의 오스트리아 사랑은 전쟁 후 본국으로 돌아가능 기차 안의 이야기를 기억하게 하네. 
+
+황제의 기차를 떠나보내며 말일세.
+
+*** 2026-10-06 Tuesday
+
+**** 18:00 - If Anyone Builds It, Everyone Dies https://share.g...
+:PROPERTIES:
+:POST_ID: 18424153300149618
+:TIMESTAMP: 2026-10-06T18:00:03+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DeKYKWjEyzS
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-10-06 Tue 18:00]
+
+If Anyone Builds It, Everyone Dies https://share.google/G3llXamhIuwfpZuPk
+
+가볍게 산다.
+
+**** 18:03 - https://m.yes24.com/goods/detail/185521950
+:PROPERTIES:
+:POST_ID: 18338769208287750
+:TIMESTAMP: 2026-10-06T18:03:14+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DeKYhqiE0uL
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-10-06 Tue 18:03]
+
+https://m.yes24.com/goods/detail/185521950
+
+지두 책은 명상 더하기.
+
+*** 2026-10-02 Friday
+
+**** 20:14 - Entwurf v0.30.0 is out.
+:PROPERTIES:
+:POST_ID: 18102498647202440
+:TIMESTAMP: 2026-10-02T20:14:21+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DeAUWerk8Zf
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-10-02 Fri 20:14]
+
+Entwurf v0.30.0 is out.
+
+Pi 1.0 now has built-in MCP, so Entwurf deleted its five hand-written Pi tools and registers the same compiled bridge used by other harnesses.
+
+Upstream got stronger. Entwurf got thinner.
+
+That is the direction.
+
+https://github.com/junghan0611/entwurf/releases/tag/v0.30.0
+
 ** 2026-09 September
+
+*** 2026-09-30 Wednesday
+
+**** 00:08 - 스티브핑커 새 책 재미있습니다. 언어놀이 말놀이 퍼즐풀이 같은데 이거 요즘에 에이전트랑 작...
+:PROPERTIES:
+:POST_ID: 17953007211037213
+:TIMESTAMP: 2026-09-30T00:08:45+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Dd5AyniE4A3
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-30 Wed 00:08]
+
+스티브핑커 새 책 재미있습니다. 언어놀이 말놀이 퍼즐풀이 같은데 이거 요즘에 에이전트랑 작업할때 발생하는 문제들이랑도 연결되는것같네요. 여러 에이전트가 협업하면 누가 무엇을아는가? 사용자가 아는것은 무엇인가? 이런걸로 자기네들도 긴가민가하거든요. 시기적절합니다. 재귀적 lisp 괄호 쌍이 연상되는군요. 그냥 직진중. 
+
+https://m.yes24.com/goods/detail/150515727
+
+***** 댓글
+
+****** @junghanacs ([2026-09-30 Wed 00:59])
+
+네네 이거 흥미로운데 여러모로 연결되어있어서 판이 커요. 혹시나 해서 지피티랑도 이 주제로 이야기를 나누었는데. 뒷부분까지 가면 담론이 큽니다. 저는 여기 나오는 주제가 아이들 교육할때 좋겠다는 생각도 들더군요. ㅎㅎ 보시고 알려주십쇼
+
+--
+
+지인한테 추가로 전달한것
+
+*** 2026-09-27 Sunday
+
+**** 08:35 - https://youtu.be/NurymuULWGk?si=AuzmkoXR1xsErMqc
+:PROPERTIES:
+:POST_ID: 17987392092096958
+:TIMESTAMP: 2026-09-27T08:35:00+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/DdyMV9fE_nz
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-27 Sun 08:35]
+
+https://youtu.be/NurymuULWGk?si=AuzmkoXR1xsErMqc
+ai 덕분에 멋진 분들을 많이 알게 된다. 윌리엄 마셜 이라는 분.  ㅓㄴ제물리학자. 지구 보호를 위해서 먼저 소형위성을 먼저 올리신분. 스타링크 컨셉의 시초. 이런분들 삶 존경한다.
+
+***** 댓글
+
+****** @junghanacs ([2026-09-27 Sun 08:50])
+
+이분은 6개월에서1년보시네. rsi까지. 1년이라고 하면 너무 긴데. 하루가 백년같이 사는 존재들에게 말이야.
+
+**** 13:16 - 집단적 무의식의 보상, 『율리시스』와 『파우스트』의 경우  융은 조이스의 『율리시스』에 대...
+:PROPERTIES:
+:POST_ID: 18121692167479846
+:TIMESTAMP: 2026-09-27T13:16:23+0000
+:PERMALINK: https://www.threads.com/@junghanacs/post/Ddysizpk1ze
+:MEDIA_TYPE: TEXT_POST
+:END:
+[2026-09-27 Sun 13:16]
+
+집단적 무의식의 보상, 『율리시스』와 『파우스트』의 경우  융은 조이스의 『율리시스』에 대해 이 문제와 관련하여 다음과 같이 말한다. “율리시스가 병적 산물이 아닌 것은 근대 예술 전반이 그렇지 않은 것과 같다. 이 작품은 깊은 뜻에서 입체파적이다.—괴기한 즉물성과 비현실성으로 아름다움과 의미를 뒤죽박죽 만드는 것은 환자의 경우에는 그의 인격붕괴의 수반현상이지만 예술가의 경우에는 창조적 의도다. 근대의 예술가는 그의 예술창조 속에서 자신의 인격 붕괴의 표현을 체험하고 이를 감수하는 것이 아니라 바로 그 파괴적인 것에서 자신의 예술가적 인격의 통일성을 발견한다.”18)  괴테와 융 : '파우스트'의 분석심리학적 이해 | 이부영 저 [크레마 예스24 eBook]  http://m.yes24.com/Goods/Detail/115565760
 
 *** 2026-09-26 Saturday
 
@@ -65,6 +933,14 @@ AI에게 요청하지 않고, 디지털가든과 연결한다.
 
 IF ANYONE BUILDS IT. EVERYONE DIES
 DEEP UTOPIA
+
+***** 댓글
+
+****** @junghanacs ([2026-09-27 Sun 04:07])
+
+지인에게 보낸 메시지
+
+"연휴동안 책과 관련 유튜브도 보고 생각을 해보니 1년 생각하기로 했어요. 이것도 너무 긴가 싶기도한데. 인간초월 시점 말입니다. 이미 왔을수도 있고요. 메트릭스 영화처럼 모르고 살수도 있지요. 아무튼 멸망으로 이거지든, 아니면 어떻게 안전안이 나와서 점진적으로 가든간에 정말 다수가 허탈한 상황이 나올수도 있네요. 이건 에이전트로 개발을 많이 해본 사람들은 단번에 더 와닿을 문제라고 봅니다. 일단 코딩쪽을 가장 잘한다고 하니까요. 거대한 목표 보다는 돈안받아도 하고푼 탐구 주제를 남겨놓고 전진해야할것같습니다."
 
 *** 2026-09-25 Friday
 
@@ -871,7 +1747,7 @@ https://notes.junghanacs.com/notes/20240705T220648
 
 ***** 댓글
 
-****** @brenvix.kr ([2026-08-06 Thu 00:04])
+****** @onsiteweb ([2026-08-06 Thu 00:04])
 
 작은 검증기가 결과를 검사하는 구조라는 말이, 훨씬 작은 규모에서 제가 겪은 것과 같은 결이라 반가워서 댓글 남겨요.
 
@@ -2325,13 +3201,6 @@ https://zed.dev/blog/anthropic-subscription-changes
 pi-shell-acp v0.6.0 is a development release closing Phase 1 feature freeze: OpenClaw plugin prerelease, asymmetric external MCP entwurf_send, and explicit backend boundary documentation. It is not a bypass or second harness, but a thin ACP bridge aligning Claude, Codex, and Gemini backends with a pi-facing operating surface.
 
 https://github.com/junghan0611/pi-shell-acp/releases/tag/v0.6.0
-
-***** 댓글
-
-****** @agenvoy ([2026-05-17 Sun 09:35])
-
-Agenvoy is a personal agent that can be scheduled, keep working continuously, and operate with controllability, security, and self-repair built in.
-https://github.com/pardnchiu/Agenvoy
 
 **** 21:32 - 각자의 환경경험수준레벨에서 에이전트 도구는 만족스럽다.
 :PROPERTIES:
@@ -4348,7 +5217,7 @@ https://github.com/junghan0611/claude-code-openai-wrapper
 
 ***** 댓글
 
-****** @kloiahack ([2026-01-01 Thu 08:21])
+****** @jookwang.park ([2026-01-01 Thu 08:21])
 
 흑흑 이맥스 사용자 너무 좋아요
 
@@ -7928,23 +8797,6 @@ https://notes.junghanacs.com/today#2025-06-07-sat
 
 헤르메스김, 김용규 선생님의 은유 시리즈의 3권에 은유와 유추 이야기가 나온다. 거기에 사고의 본질를 인용한다. 김용규 선생님 은유책 시리즈 3권다 크레마클럽 있다. 전자책 사랑해요.
 https://notes.junghanacs.com/bib/20241220T143035
-
-**** 21:59 - 레이커즈와일 The #Singularity Is Nearer 번역서가 나왔단다. 2005년...
-:PROPERTIES:
-:POST_ID: 18041696318300415
-:TIMESTAMP: 2025-06-07T21:59:57+0000
-:PERMALINK: https://www.threads.com/@junghanacs/post/DKnZSJmsKRT
-:MEDIA_TYPE: IMAGE
-:END:
-[2025-06-07 Sat 21:59]
-
-레이커즈와일 The #Singularity Is Nearer 번역서가 나왔단다. 2005년 Near 이후로 20년 만에 후속편인가 싶다. 며칠전에 신간을 읽으며... 저번 책에서 그가 복용중인 엄청난 영양제 사진과 비타민 주사 이야기가 떠올랐다. 그의 인공지능 낙관론이 불편하기도하다. 그록3는 아래와 같은 답변으로 힣의 그에 대한 생각을 끊어낸다. 힣은 가든에 이리저리 적어놓은바. 한 사람이 한생을 바치고  그 다음이가 바쳐 이뤄온 역사가 얼마나 많는가? 그의 급한 마음을 염려한다. 그는 이미 다 이뤘다. 태어났고 삶을 경험하고 있지 않은가? 나도 너도 모두 다 이루었다. 아! 모두가저자다 어쏠로지. 아무튼 존경과 감사를 담아.  singularity 
-
-https://notes.junghanacs.com/bib/20250605T094856
-
-***** 이미지
-
-- [[file:images/threads/18041696318300415.jpg]]
 
 *** 2025-06-03 Tuesday
 

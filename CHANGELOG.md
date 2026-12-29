@@ -4,6 +4,17 @@ All notable changes, tracked by CalVer date tags.
 
 ## Unreleased
 
+## v2026.12.29 — MinerU 4 on local CPU + NEXT cleanup
+
+- Moved scanned-book parsing from MinerU 3.2.1 on the gpu2i vLLM server to MinerU 4.5.6 on the local CPU, at about one minute per page. `MINERU_SERVER_URL` remains as an optional external VLM endpoint; the SSH tunnel is gone.
+- Added `scripts/mineru_parse.py`, which keeps the existing output layout (`<book>.md`, `_content_list.json`, JPEG crops) now that the MinerU 4 CLI no longer writes it, and refuses the `basic` tier because its small OCR model cannot read Hangul.
+- Taught the paragraph merge pass in `mineru2org.py` to repair the spaces MinerU 4 inserts when it joins Korean paragraphs across pages. Output for the five existing books is byte-identical.
+- Repaired the MinerU environment for Python 3.14 (NixOS 26.11) and made `env-check` report a broken one.
+- Corrected the `env-check` advice for an expired Threads token: it needs a new short-lived token and an exchange, not a refresh. Refreshed the Threads aphorisms archive to 460 posts.
+- Closed the Upstage evaluation without adopting it.
+- Folded the Infinity Machine chapter-dispatch lessons into the `booktrans` skill, and closed the book after its read-through.
+- Reduced `NEXT.md` to the current step; durable notes moved to the `scanbook` skill and `textlint-ko/README.md`.
+
 ## v2026.12.24 — Infinity Machine Korean translation completed
 
 - Published the first booktrans vocabulary asset: the Korean glossary for Sebastian Mallaby's *The Infinity Machine* (67 terms, `docs/vocabularies/`), a reusable public term list covering person names, organizations, and recurring technical terms with full/short surface-form pairs preserved.

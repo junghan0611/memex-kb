@@ -277,6 +277,43 @@ compounds no-space unless the accepted prose says otherwise (강화학습, 기�
 The partial EPUB is for GLG to listen to, not permission to start the next batch. Keep source,
 translation, and feedback private; leave the upstream checkout unmodified.
 
+## Linked footnotes and the Org harvest
+
+A translated chapter can carry real, tappable footnotes and also be harvested into one Org file,
+without changing upstream. `./run.sh booktrans-bridge` wraps `scripts/booktrans_bridge.py`, which has
+four steps and writes only beside upstream's chunks. Measured on *The Information* (Gleick, 2026-01-02):
+
+1. **`align <epub> <temp_dir> <chunks>`** — Some EPUBs mark notes with a bare symbol superscript
+   (`^♦^`) after conversion, so the chunk has no note number or link. The original EPUB still has
+   an `<a href>` from every marker to its note. Pair each marker with that link, in order, using the
+   text right before the marker. Position alone is not reliable: the prologue had 20 markers and
+   19 notes under its heading. Result: `marker_alignment.json`. Read the unaligned count it prints;
+   unaligned markers keep their symbol until someone pairs them by hand (`inject` refuses the
+   range unless you pass `--allow-unresolved`).
+2. **`extract <epub> <temp_dir> <chunks> <name>`** — Write the source notes in marker order as
+   numbered blocks (`notes_<name>_src.md`). Give those blocks to a translation worker as a small
+   separate assignment. Note conventions that worked: translate the leading anchor phrase (the
+   quoted passage) into Korean italics; keep author names, titles and URLs in English; translate
+   connecting words and dates.
+3. **`inject <temp_dir> <chunks> <name>`** — Replace the markers in the *translated* chunks with
+   pandoc footnote references and append the translated definitions to the range's last chunk, then
+   record those chunks with upstream `run_state.py record`. Injection must be re-run whenever a
+   chunk of that range is translated again; it refuses a chunk that already holds footnotes.
+4. **`org <temp_dir> <chunks> <out.org>`** — Concatenate the range's translated chunks and convert
+   them with pandoc in one pass, prepending a four-line header. One pass matters: per-chunk
+   conversion drops every footnote whose reference sits in another chunk. Pass `--media` to copy
+   referenced images beside the Org file; pandoc writes `file:` links relative to the Org file.
+
+What to check when the next EPUB differs: how notes are marked and whether the original links them
+(numbered `[^N]` needs none of this — *The Infinity Machine* carried its notes at chapter tails);
+whether notes sit in a back-matter section; which trailing artifacts a note slice picks up
+(page-break divs, watermark links, the next heading). The script strips the ones seen so far; add
+new ones rather than hand-editing a worker's notes. Validate the Org with
+`org-element-parse-buffer` and compare footnote references with definitions.
+
+The reading EPUB still comes from the pandoc recipe above. A refined Org → EPUB edition through
+`~/repos/gh/ox-epub` is a separate later task; do not delay the reading EPUB for it.
+
 ## Acceptance — enough to take home
 
 ### Mechanical gate

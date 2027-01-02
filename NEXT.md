@@ -9,7 +9,7 @@
 
 # NOW
 
-- **Current**: 열린 구현 작업 없음. GLG 가 다음 책을 고르면 시작한다.
+- **Current**: *The Information*(Gleick) 번역 진행 중(2026-01-02). 프롤로그 파일럿 완료: 번역 4청크 + 각주 20개, 읽기용 EPUB과 공부용 Org을 `~/sync/man/books/information/`에 둠. GLG 청취 피드백 대기. 책 헌장과 결정 사항은 같은 폴더의 `CANONICAL.md`에 있다. 작업 폴더는 `~/repos/3rd/translate-book/tests/.artifacts/information-full/`이다. 각주 연결·주입과 Org 수확은 `./run.sh booktrans-bridge`로 하고, 책마다 다른 점은 booktrans 스킬의 “Linked footnotes and the Org harvest”에 적는다.
 - **Next — 스캔책이면**: 첫 20쪽만 `./run.sh mineru-parse <PDF> <OUT> --pages 1-20` 으로 돌려 4.5.6 출력과
   속도를 확인한 뒤 나머지를 tmux 로 돌린다. 책 한 권 전체를 4.5.6 으로 돌린 적은 아직 없다.
 - **Next — 번역서면**: booktrans 스킬의 "Chapter batches" 레시피로 바로 들어간다.

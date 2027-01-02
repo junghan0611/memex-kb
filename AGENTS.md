@@ -188,6 +188,14 @@ dictcli/andenken owners. Their tuple/ontology design and an optional Org output 
 follow-ups and must not delay a listenable EPUB. Live work axis: **issue #6** (RAIL, measured
 figures, recovery trigger, prohibitions).
 
+When a source EPUB marks notes with bare symbols, or a translated section should also be harvested
+into Org, use `./run.sh booktrans-bridge` (`scripts/booktrans_bridge.py`): `align` pairs each note
+marker with the link the original EPUB has on it, `extract` writes the source notes for a small
+translation assignment, `inject` puts the translated notes into the translated chunks as real
+footnotes, and `org` converts a range of translated chunks into one Org file. It writes only beside
+upstream's chunks. The reading EPUB still comes from the pandoc recipe in the skill; a refined Org →
+EPUB edition is a separate task.
+
 #### `orgadoc2odt/`
 Org + AsciiDoc merged-cell tables → ODT. This is the entry point for Korean HWP deliverables:
 **Org → ODT → DOC → open in 한글 → save as HWP**.

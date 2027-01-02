@@ -57,6 +57,7 @@ memex-kb is useful when you want to:
 | `scripts/mineru2org.py` + `scripts/corrections/*.json` | MinerU Markdown → clean Org: structure recovery, footnotes, images, LaTeX, EPUB metadata, and book-specific corrections |
 | `./run.sh diff-review` | Engine-agnostic QA helper for comparing two transcriptions and surfacing only conflicts |
 | `./run.sh org2epub-build` | Org → clean **EPUB 3.0** using the maintained local `~/repos/gh/ox-epub` fork directly; supports images, LaTeX→SVG math, tables, footnotes, TOC, Korean, and `epubcheck` validation |
+| `./run.sh booktrans-bridge` | Pairs a translated book's note markers with the original EPUB's note links, injects translated notes as real footnotes, and harvests translated chunks into one Org file; used beside the `booktrans` skill |
 | `scanpdf2org/` | Older page-render + vision-transcription surface; kept as a fallback/oracle path, not the primary scanned-book pipeline |
 
 ---

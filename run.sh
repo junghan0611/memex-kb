@@ -744,6 +744,19 @@ cmd_org2epub_build() {
     success "EPUB 생성: $final"
 }
 
+# ── Book translation side products ───────────────────────────────────
+
+cmd_booktrans_bridge() {
+    # DESC: 번역 조각의 각주 연결과 Org 수확 (translate-book 산출물 위에서 동작, 원문은 건드리지 않음)
+    # USAGE: booktrans-bridge <align|extract|inject|org> ...
+    # EXAMPLE: ./run.sh booktrans-bridge align <원본.epub> <작업폴더> 0003-0006
+    # EXAMPLE: ./run.sh booktrans-bridge org <작업폴더> 0003-0006 <나올파일.org> --media --title "..." --author "..."
+    ensure_project_dir
+    local cmd="nix develop --command python ${SCRIPTS_DIR}/booktrans_bridge.py" a
+    for a in "$@"; do cmd+=" $(printf '%q' "$a")"; done
+    run_cmd "$cmd"
+}
+
 # ── Utility ──────────────────────────────────────────────────────────
 
 cmd_env_check() {
@@ -956,6 +969,8 @@ COMMANDS=(
     "ppstructure-parse:cmd_ppstructure_parse"
     "--- Org→EPUB"
     "org2epub-build:cmd_org2epub_build"
+    "--- Book translation"
+    "booktrans-bridge:cmd_booktrans_bridge"
     "--- Utility"
     "env-check:cmd_env_check"
     "secret-scan:cmd_secret_scan"

@@ -33,7 +33,11 @@ from html import unescape
 from pathlib import Path
 from zipfile import ZipFile
 
-MARKER = re.compile(r"\^([♦‡†])\^")
+# Note-marker superscripts. The default is the one symbol this has been verified on; other EPUBs may
+# use other symbols, and some books use the same glyphs as content (The Information prints a cipher
+# whose dagger and double-dagger became superscripts), so pass --symbols only after checking the EPUB.
+MARKER_SYMBOLS = "♦"
+MARKER = re.compile(r"\^([" + MARKER_SYMBOLS + r"])\^")
 ANCHOR_LINK = re.compile(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', re.S)
 NOTE_ANCHOR = '<p\\b[^>]*id="{tid}"'
 NEXT_NOTE_ANCHOR = re.compile(r'<p\b[^>]*id="filepos\d+"')
@@ -82,6 +86,8 @@ def tail_strip(md: str) -> str:
 def cmd_align(args) -> None:
     temp_dir = Path(args.temp_dir)
     numbers = chunk_range(args.chunks)
+    global MARKER
+    MARKER = re.compile(r"\^([" + re.escape(args.symbols) + r"])\^")
     with ZipFile(args.epub) as z:
         names = z.namelist()
         opf = next(n for n in names if n.endswith(".opf"))
@@ -97,7 +103,7 @@ def cmd_align(args) -> None:
         for n in spine:
             x = z.read(n).decode("utf-8", "ignore")
             for m in ANCHOR_LINK.finditer(x):
-                syms = re.findall(r"[♦‡†]", re.sub(r"<[^>]+>", "", m.group(2)))
+                syms = [ch for ch in re.sub(r"<[^>]+>", "", m.group(2)) if ch in args.symbols]
                 if not syms:
                     continue
                 pre = re.sub(r"<[^>]+>", "", x[max(0, m.start() - 700):m.start()])
@@ -119,6 +125,25 @@ def cmd_align(args) -> None:
         if hit is not None:
             j = hit + 1
         rows.append({"index": idx, "chunk": k, "sym": sym, "href": links[hit][0] if hit is not None else None})
+    # Hand-paired markers: {"<marker index in book order>": "<href from the EPUB>"}. Use when the text before a
+    # marker cannot be compared (for example a digit string broken up by glyph images).
+    overrides = temp_dir / "marker_overrides.json"
+    if overrides.exists():
+        with ZipFile(args.epub) as z:
+            for idx, href in json.loads(overrides.read_text()).items():
+                try:
+                    number = int(idx)
+                except (TypeError, ValueError):
+                    fail(f"invalid override index: {idx!r}")
+                if not 0 <= number < len(rows) or rows[number]["href"]:
+                    fail(f"override index {idx} is out of range or already aligned")
+                filename, sep, target = href.partition("#")
+                if not sep or not filename or not target or filename not in z.namelist():
+                    fail(f"override {idx} must name an existing EPUB file and anchor")
+                content = z.read(filename).decode("utf-8", "ignore")
+                if not re.search(r'\bid=["\']' + re.escape(target) + r'["\']', content):
+                    fail(f"override {idx} anchor does not exist in {filename}")
+                rows[number]["href"] = href
     done = sum(1 for r in rows if r["href"])
     if not done:
         fail(f"no marker in chunks {numbers[0]:04d}..{numbers[-1]:04d} paired with an EPUB link; "
@@ -217,23 +242,31 @@ def cmd_inject(args) -> None:
              "resolve them or pass --allow-unresolved to keep their symbol markers")
     used: list[int] = []
     for k in numbers:
+        chapter_rows = [row for row in rows if row["chunk"] == k]
+        symbols = {row["sym"] for row in chapter_rows}
+        marker = re.compile(r"\^([" + re.escape("".join(sorted(symbols))) + r"])\^") if symbols else None
+        matches = list(marker.finditer(bodies[k])) if marker else []
+        if [m.group(1) for m in matches] != [row["sym"] for row in chapter_rows]:
+            fail(f"output_chunk{k:04d}.md marker sequence differs from alignment; no files written")
+        cursor = iter(chapter_rows)
         def rep(m: re.Match) -> str:
-            row = rows[len(used)]
+            row = next(cursor)
             tid = (row["href"] or "").partition("#")[2]
             if tid not in distinct:
                 return m.group(0)
             used.append(distinct.index(tid) + 1)
             return f"[^{note_label(args.name, used[-1])}]"
-        bodies[k] = MARKER.sub(rep, bodies[k])
+        if marker:
+            bodies[k] = marker.sub(rep, bodies[k])
     missing = [n for n in range(1, len(distinct) + 1) if n not in used]
     if missing:
         fail(f"notes never referenced by a marker: {missing}")
     last = bodies[numbers[-1]].rstrip("\n") + "\n\n"
-    last += "\n\n".join(f"[^{note_label(args.name, n)}]: {notes[n]}" for n in sorted(used)) + "\n"
+    last += "\n\n".join(f"[^{note_label(args.name, n)}]: {notes[n]}" for n in sorted(set(used))) + "\n"
     bodies[numbers[-1]] = last
     for k in numbers:
         (temp_dir / f"output_chunk{k:04d}.md").write_text(bodies[k])
-    print(f"injected {len(used)} footnote references and {len(used)} definitions; "
+    print(f"injected {len(used)} footnote references and {len(set(used))} definitions; "
           f"now record chunks {numbers[0]:04d}..{numbers[-1]:04d} with upstream run_state.py")
 
 
@@ -272,6 +305,8 @@ def main() -> None:
     a = sub.add_parser("align", help="pair note markers with the EPUB's note anchors")
     a.add_argument("epub"); a.add_argument("temp_dir"); a.add_argument("chunks", help="e.g. 0003-0006")
     a.add_argument("--window", type=int, default=6, help="look-ahead when pairing markers (default 6)")
+    a.add_argument("--symbols", default=MARKER_SYMBOLS,
+                   help="superscript characters that are note markers in this EPUB (default ♦)")
     a.set_defaults(fn=cmd_align)
     e = sub.add_parser("extract", help="write source notes in marker order")
     e.add_argument("epub"); e.add_argument("temp_dir"); e.add_argument("chunks"); e.add_argument("name")

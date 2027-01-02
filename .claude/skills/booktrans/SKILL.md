@@ -100,11 +100,14 @@ invent a second glossary system before the book is complete.
 
 ### GLG source-anchor display
 
-GLG reads Korean technical and philosophical terms more confidently when their source form is
-visible once. Within **each assigned translation turn/chunk**, render a glossary-backed term at its
-first meaningful occurrence as `한국어(source form)`; render later occurrences in that same chunk as
-Korean only. Preserve the source spelling/case/abbreviation inside the parentheses. Apply this to
-meaning-bearing terms, not routine prose; person-name romanization remains a separate judgment.
+GLG reads translated terms more confidently when their source form is visible. Agree the unit and
+breadth with GLG in the book charter and pass them to every worker. The default is first meaningful
+occurrence per assigned chunk, `한국어(source form)`; when GLG asks for chapter-level display,
+use first occurrence per chapter, including across its chunks. Later occurrences in that unit use
+Korean only. Preserve source spelling, case and abbreviation. General terms, quotation text and
+adjectives can also be annotated when GLG asks, as in *The Information*; do not silently narrow
+that choice. Person names are a separate decision. Avoid adding a second parenthetical when it
+would duplicate an author's own wording.
 
 The glossary's `target` remains Korean only. The parenthetical is an output-display policy carried
 in every worker prompt, not a second target or an alias. This keeps the EPUB readable while the
@@ -252,8 +255,8 @@ worker's assignment; the upstream chunk remains the unit of output, state, and r
    exists (source-only when the wave runs in parallel), and one accepted chapter ending as a
    Korean style anchor. Add one line to every task: for proper nouns not in glossary.json, first
    search existing `output_chunk*.md` read-only and reuse an established rendering before
-   inventing one — measured effect: cross-worker name drift fell from 16+ occurrences in the
-   first wave to one in the second.
+   inventing one. This is a practical consistency check, not evidence of a measured causal reduction
+   in drift; the PM still compares cross-chapter usage.
 3. Check every requested output, heading, footnote reference/definition, and asset/link target;
    spot-check meaning and cross-chapter terms. Record the outputs against the glossary used.
    Triage planner flags instead of chasing them: a term whose only occurrences in a chunk are
@@ -269,10 +272,12 @@ worker's assignment; the upstream chunk remains the unit of output, state, and r
    with English or rewrite the full manifest to make the build pass. Preserve upstream's full-book
    build path for the finished book. The phone reader supplies TTS; no audio export is required.
 
-When `apply-merge` canonicalizes a term whose target differs from existing accepted outputs only
-in spacing (기계 학습 vs 기계학습), count the renderings across outputs first and flip the canonical
-toward the dominant existing rendering instead of editing accepted text; keep Korean technical
-compounds no-space unless the accepted prose says otherwise (강화학습, 기계학습).
+When glossary proposals differ in wording or spacing, compare source meaning and existing usage;
+show consequential alternatives to GLG rather than assuming the most frequent form is canonical.
+Imported standard glossaries are candidate evidence, not GLG-approved decisions. Keep the original
+terms and proposed alternatives traceable. A post-translation term index and reviewable, reversible
+replacement workflow remain a separate follow-up; upstream's selective retranslation planner is not
+an established safe bulk text-replacement tool.
 
 The partial EPUB is for GLG to listen to, not permission to start the next batch. Keep source,
 translation, and feedback private; leave the upstream checkout unmodified.
@@ -287,14 +292,21 @@ four steps and writes only beside upstream's chunks. Measured on *The Informatio
    (`^♦^`) after conversion, so the chunk has no note number or link. The original EPUB still has
    an `<a href>` from every marker to its note. Pair each marker with that link, in order, using the
    text right before the marker. Position alone is not reliable: the prologue had 20 markers and
-   19 notes under its heading. Result: `marker_alignment.json`. Read the unaligned count it prints;
-   unaligned markers keep their symbol until someone pairs them by hand (`inject` refuses the
-   range unless you pass `--allow-unresolved`).
+   19 notes under its heading. Result: `marker_alignment.json`. This bridge is a source-specific
+   starting point, not proof every match is correct: verify original anchors and ambiguous matches.
+   Inspect symbols first; some are content, not notes. The default is `♦`; pass `--symbols` only
+   after checking the source. Read the unaligned count; unresolved markers remain visible only
+   when explicitly using `--allow-unresolved` after review. Otherwise `inject` refuses the range.
+   For a verified manual match, `marker_overrides.json` maps a zero-based alignment index to the
+   original EPUB `file#anchor`. The bridge checks the target exists and refuses to override an
+   already matched marker. Indices depend on the exact range, marker policy and chunk contents:
+   regenerate and recheck evidence if any changes; a valid anchor alone does not prove a match.
 2. **`extract <epub> <temp_dir> <chunks> <name>`** — Write the source notes in marker order as
    numbered blocks (`notes_<name>_src.md`). Give those blocks to a translation worker as a small
-   separate assignment. Note conventions that worked: translate the leading anchor phrase (the
-   quoted passage) into Korean italics; keep author names, titles and URLs in English; translate
-   connecting words and dates.
+   separate assignment. Extraction currently assumes the tested EPUB's `filepos` paragraph
+   anchors; check it against each source, rather than assuming arbitrary EPUB support. Note
+   conventions that worked: translate the leading anchor phrase into Korean italics; keep author
+   names, titles and URLs in English; translate connecting words and dates.
 3. **`inject <temp_dir> <chunks> <name>`** — Replace the markers in the *translated* chunks with
    pandoc footnote references and append the translated definitions to the range's last chunk, then
    record those chunks with upstream `run_state.py record`. Injection must be re-run whenever a
@@ -310,6 +322,23 @@ whether notes sit in a back-matter section; which trailing artifacts a note slic
 (page-break divs, watermark links, the next heading). The script strips the ones seen so far; add
 new ones rather than hand-editing a worker's notes. Validate the Org with
 `org-element-parse-buffer` and compare footnote references with definitions.
+
+### Reading-edition checks: empty quote artifacts and cover
+
+Some EPUB-to-Markdown conversions leave a standalone `> [ ]` or `> []` line before quoted
+passages. In *The Information* this produced 190 visible empty-bracket paragraphs in the reading
+EPUB. Compare representative occurrences with the source before classifying them as conversion
+artifacts: an actual empty checkbox, link, image alt (`![](...)`) or meaningful bracket is not a
+removal target. For confirmed artifacts only, remove the standalone quote-marker line in a private
+build staging copy, keeping the quote content and original chunks. Rebuild both Org and EPUB from
+the same cleaned chunks; compare quote-block counts, note references/definitions and image links,
+then run EPUBCheck. This is a documented agent-applied pattern, not an automatic bridge feature.
+
+For a reading EPUB, inspect the source EPUB's package metadata for an identified cover image and,
+when appropriate, use that local, user-provided image with pandoc `--epub-cover-image=FILE`. Verify
+that the output package marks it as the cover; a body image alone does not establish cover
+metadata. Keep the source image and reading editions private. If no cover is identified, report that
+rather than assuming a filename.
 
 The reading EPUB still comes from the pandoc recipe above. A refined Org → EPUB edition through
 `~/repos/gh/ox-epub` is a separate later task; do not delay the reading EPUB for it.

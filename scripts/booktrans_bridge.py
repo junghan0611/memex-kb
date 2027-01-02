@@ -119,9 +119,12 @@ def cmd_align(args) -> None:
         if hit is not None:
             j = hit + 1
         rows.append({"index": idx, "chunk": k, "sym": sym, "href": links[hit][0] if hit is not None else None})
+    done = sum(1 for r in rows if r["href"])
+    if not done:
+        fail(f"no marker in chunks {numbers[0]:04d}..{numbers[-1]:04d} paired with an EPUB link; "
+             "align pairs markers in book order, so run it on the whole body range, not a part of it")
     out = temp_dir / "marker_alignment.json"
     out.write_text(json.dumps(rows, ensure_ascii=False, indent=1) + "\n")
-    done = sum(1 for r in rows if r["href"])
     print(f"markers {len(rows)}  aligned {done}  unaligned {len(rows) - done}  -> {out.name}")
     bad: dict[int, int] = {}
     for r in rows:
